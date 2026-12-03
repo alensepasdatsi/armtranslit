@@ -1,0 +1,2293 @@
+{
+ "vowels": [
+  "ա",
+  "ե",
+  "է",
+  "ը",
+  "ի",
+  "ո",
+  "օ"
+ ],
+ "punctuation": {
+  "։": ".",
+  "՝": ",",
+  "֊": "-",
+  "՚": "'"
+ },
+ "strip": [
+  "՛",
+  "՜",
+  "՞"
+ ],
+ "schemes": [
+  {
+   "id": "hmb",
+   "name": "Hübschmann-Meillet-Benveniste",
+   "short": "HMB",
+   "group": "Scholarly",
+   "orthography": "Classical Armenian, Eastern & Western (both spellings)",
+   "description": "Linguistic standard (Hübschmann 1897, Meillet 1913, Benveniste). One Latin letter per Armenian letter, aspirates marked with ʿ. Used in Armenology and the Revue des Études Arméniennes.",
+   "url": "https://en.wikipedia.org/wiki/Romanization_of_Armenian#H%C3%BCbschmann-Meillet",
+   "map": {
+    "ա": "a",
+    "բ": "b",
+    "գ": "g",
+    "դ": "d",
+    "ե": "e",
+    "զ": "z",
+    "է": "ē",
+    "ը": "ə",
+    "թ": "tʿ",
+    "ժ": "ž",
+    "ի": "i",
+    "լ": "l",
+    "խ": "x",
+    "ծ": "c",
+    "կ": "k",
+    "հ": "h",
+    "ձ": "j",
+    "ղ": "ł",
+    "ճ": "č",
+    "մ": "m",
+    "յ": "y",
+    "ն": "n",
+    "շ": "š",
+    "ո": "o",
+    "չ": "čʿ",
+    "պ": "p",
+    "ջ": "ǰ",
+    "ռ": "ṙ",
+    "ս": "s",
+    "վ": "v",
+    "տ": "t",
+    "ր": "r",
+    "ց": "cʿ",
+    "ւ": "w",
+    "փ": "pʿ",
+    "ք": "kʿ",
+    "օ": "ō",
+    "ֆ": "f",
+    "և": "ew",
+    "ու": "u"
+   },
+   "punctuation": {
+    "ʻ": "ʰ"
+   },
+   "sample": "grabar"
+  },
+  {
+   "id": "hmb_dot",
+   "name": "Hübschmann-Meillet (dot above)",
+   "short": "HMB-D",
+   "group": "Obsolete",
+   "orthography": "Classical Armenian, Eastern & Western (both spellings)",
+   "sample": "grabar",
+   "description": "Variant of the original Hübschmann-Meillet system: aspirates marked with a dot above (ṫ, č̇, ċ, ṗ, k̇); ռ r̄.",
+   "url": "https://en.wikipedia.org/wiki/Romanization_of_Armenian#H%C3%BCbschmann-Meillet",
+   "map": {
+    "ա": "a",
+    "բ": "b",
+    "գ": "g",
+    "դ": "d",
+    "ե": "e",
+    "զ": "z",
+    "է": "ē",
+    "ը": "ə",
+    "թ": "ṫ",
+    "ժ": "ž",
+    "ի": "i",
+    "լ": "l",
+    "խ": "x",
+    "ծ": "c",
+    "կ": "k",
+    "հ": "h",
+    "ձ": "j",
+    "ղ": "ł",
+    "ճ": "č",
+    "մ": "m",
+    "յ": "y",
+    "ն": "n",
+    "շ": "š",
+    "ո": "o",
+    "չ": "č̇",
+    "պ": "p",
+    "ջ": "ǰ",
+    "ռ": "r̄",
+    "ս": "s",
+    "վ": "v",
+    "տ": "t",
+    "ր": "r",
+    "ց": "ċ",
+    "ւ": "w",
+    "փ": "ṗ",
+    "ք": "k̇",
+    "օ": "ō",
+    "ֆ": "f",
+    "և": "ew",
+    "ու": "u"
+   }
+  },
+  {
+   "id": "hmb_comma",
+   "name": "Hübschmann-Meillet (comma above)",
+   "short": "HMB-C",
+   "group": "Obsolete",
+   "orthography": "Classical Armenian, Eastern & Western (both spellings)",
+   "sample": "grabar",
+   "description": "Original Hübschmann-Meillet form: aspirates marked with a comma (rough breathing, U+0314) above the letter: t̔, č̔, c̔, p̔, k̔; ռ r̄. Benveniste later moved the mark to the right (ʿ).",
+   "url": "https://en.wikipedia.org/wiki/Romanization_of_Armenian#H%C3%BCbschmann-Meillet",
+   "map": {
+    "ա": "a",
+    "բ": "b",
+    "գ": "g",
+    "դ": "d",
+    "ե": "e",
+    "զ": "z",
+    "է": "ē",
+    "ը": "ə",
+    "թ": "t̔",
+    "ժ": "ž",
+    "ի": "i",
+    "լ": "l",
+    "խ": "x",
+    "ծ": "c",
+    "կ": "k",
+    "հ": "h",
+    "ձ": "j",
+    "ղ": "ł",
+    "ճ": "č",
+    "մ": "m",
+    "յ": "y",
+    "ն": "n",
+    "շ": "š",
+    "ո": "o",
+    "չ": "č̔",
+    "պ": "p",
+    "ջ": "ǰ",
+    "ռ": "r̄",
+    "ս": "s",
+    "վ": "v",
+    "տ": "t",
+    "ր": "r",
+    "ց": "c̔",
+    "ւ": "w",
+    "փ": "p̔",
+    "ք": "k̔",
+    "օ": "ō",
+    "ֆ": "f",
+    "և": "ew",
+    "ու": "u"
+   }
+  },
+  {
+   "id": "iso9985_2026",
+   "name": "ISO 9985 (2026)",
+   "short": "ISO",
+   "group": "Standards",
+   "orthography": "Classical Armenian, Eastern & Western (both spellings)",
+   "description": "Second edition of the international standard (2026). Letter-by-letter and reversible like the 1996 edition, but every aspirated letter now takes a plain apostrophe (tʼ → t', čʼ → č'), and four letters change: ծ c, ճ č, չ č', օ ō. ու becomes ow, և becomes ew.",
+   "url": "https://www.iso.org/standard/87132.html",
+   "map": {
+    "ա": "a",
+    "բ": "b",
+    "գ": "g",
+    "դ": "d",
+    "ե": "e",
+    "զ": "z",
+    "է": "ē",
+    "ը": "ë",
+    "թ": "t'",
+    "ժ": "ž",
+    "ի": "i",
+    "լ": "l",
+    "խ": "x",
+    "ծ": "c",
+    "կ": "k",
+    "հ": "h",
+    "ձ": "j",
+    "ղ": "ġ",
+    "ճ": "č",
+    "մ": "m",
+    "յ": "y",
+    "ն": "n",
+    "շ": "š",
+    "ո": "o",
+    "չ": "č'",
+    "պ": "p",
+    "ջ": "ǰ",
+    "ռ": "ṙ",
+    "ս": "s",
+    "վ": "v",
+    "տ": "t",
+    "ր": "r",
+    "ց": "c'",
+    "ւ": "w",
+    "փ": "p'",
+    "ք": "k'",
+    "օ": "ō",
+    "ֆ": "f",
+    "և": "ew"
+   },
+   "sample": "ea_classical"
+  },
+  {
+   "id": "iso9985",
+   "name": "ISO 9985 (1996, withdrawn)",
+   "short": "ISO96",
+   "group": "Obsolete",
+   "orthography": "Classical Armenian, Eastern & Western (both spellings)",
+   "description": "First edition of the international standard (1996), withdrawn in January 2026 and replaced by ISO 9985:2026. Strictly letter-by-letter and reversible: no digraphs, no context rules. ծ ç, ճ č̣, չ č, օ ò; ու becomes ow, և becomes ew.",
+   "url": "https://www.iso.org/standard/17893.html",
+   "map": {
+    "ա": "a",
+    "բ": "b",
+    "գ": "g",
+    "դ": "d",
+    "ե": "e",
+    "զ": "z",
+    "է": "ē",
+    "ը": "ë",
+    "թ": "tʼ",
+    "ժ": "ž",
+    "ի": "i",
+    "լ": "l",
+    "խ": "x",
+    "ծ": "ç",
+    "կ": "k",
+    "հ": "h",
+    "ձ": "j",
+    "ղ": "ġ",
+    "ճ": "č̣",
+    "մ": "m",
+    "յ": "y",
+    "ն": "n",
+    "շ": "š",
+    "ո": "o",
+    "չ": "č",
+    "պ": "p",
+    "ջ": "ǰ",
+    "ռ": "ṙ",
+    "ս": "s",
+    "վ": "v",
+    "տ": "t",
+    "ր": "r",
+    "ց": "cʼ",
+    "ւ": "w",
+    "փ": "pʼ",
+    "ք": "kʼ",
+    "օ": "ò",
+    "ֆ": "f",
+    "և": "ew"
+   },
+   "sample": "ea_classical"
+  },
+  {
+   "id": "bgn",
+   "name": "BGN/PCGN (1981)",
+   "short": "BGN",
+   "group": "Obsolete",
+   "orthography": "Reformed (Eastern)",
+   "description": "US Board on Geographic Names / UK PCGN system for place names (1981), now considered obsolete. Digraphs, aspirates marked with ʼ. ե → ye at word start and after vowels; ո → vo at word start; և → yev at start or after vowels.",
+   "url": "https://en.wikipedia.org/wiki/Romanization_of_Armenian#BGN/PCGN",
+   "map": {
+    "ա": "a",
+    "բ": "b",
+    "գ": "g",
+    "դ": "d",
+    "ե": "e",
+    "զ": "z",
+    "է": "e",
+    "ը": "y",
+    "թ": "tʼ",
+    "ժ": "zh",
+    "ի": "i",
+    "լ": "l",
+    "խ": "kh",
+    "ծ": "ts",
+    "կ": "k",
+    "հ": "h",
+    "ձ": "dz",
+    "ղ": "gh",
+    "ճ": "ch",
+    "մ": "m",
+    "յ": "y",
+    "ն": "n",
+    "շ": "sh",
+    "ո": "o",
+    "չ": "chʼ",
+    "պ": "p",
+    "ջ": "j",
+    "ռ": "rr",
+    "ս": "s",
+    "վ": "v",
+    "տ": "t",
+    "ր": "r",
+    "ց": "tsʼ",
+    "ւ": "w",
+    "փ": "pʼ",
+    "ք": "kʼ",
+    "օ": "o",
+    "ֆ": "f",
+    "և": "ev",
+    "ու": "u"
+   },
+   "rules": [
+    {
+     "match": "ե",
+     "value": "ye",
+     "when": {
+      "pos": "initial"
+     }
+    },
+    {
+     "match": "ե",
+     "value": "ye",
+     "when": {
+      "prev": "vowel"
+     }
+    },
+    {
+     "match": "ո",
+     "value": "vo",
+     "when": {
+      "pos": "initial",
+      "notWords": [
+       "ով"
+      ]
+     }
+    },
+    {
+     "match": "և",
+     "value": "yev",
+     "when": {
+      "pos": "initial"
+     }
+    },
+    {
+     "match": "և",
+     "value": "yev",
+     "when": {
+      "prev": "vowel"
+     }
+    }
+   ],
+   "sample": "ea_reformed"
+  },
+  {
+   "id": "alalc",
+   "name": "ALA-LC 2022 (Eastern, reformed)",
+   "short": "LC-E",
+   "group": "Standards",
+   "orthography": "Reformed (Eastern)",
+   "description": "Library of Congress / American Library Association table, 2022 version, used for library catalogues. Aspirates marked with ʻ, ռ ṛ. A soft sign ʹ separates letters that would otherwise read as a digraph (գհ gʹh, դզ dʹz, կհ kʹh, սհ sʹh, տս tʹs); lowercase եվ is eʹv to keep it apart from և ev. « » become “ ”.",
+   "url": "https://www.loc.gov/catdir/cpso/romanization/armenian-2022.pdf",
+   "map": {
+    "ա": "a",
+    "բ": "b",
+    "գ": "g",
+    "դ": "d",
+    "ե": "e",
+    "զ": "z",
+    "է": "ē",
+    "ը": "ě",
+    "թ": "tʻ",
+    "ժ": "zh",
+    "ի": "i",
+    "լ": "l",
+    "խ": "kh",
+    "ծ": "ts",
+    "կ": "k",
+    "հ": "h",
+    "ձ": "dz",
+    "ղ": "gh",
+    "ճ": "ch",
+    "մ": "m",
+    "յ": "y",
+    "ն": "n",
+    "շ": "sh",
+    "ո": "o",
+    "չ": "chʻ",
+    "պ": "p",
+    "ջ": "j",
+    "ռ": "ṛ",
+    "ս": "s",
+    "վ": "v",
+    "տ": "t",
+    "ր": "r",
+    "ց": "tsʻ",
+    "ւ": "w",
+    "փ": "pʻ",
+    "ք": "kʻ",
+    "օ": "ō",
+    "ֆ": "f",
+    "և": "ev",
+    "ու": "u"
+   },
+   "prime": {
+    "char": "ʹ",
+    "digraphs": [
+     "zh",
+     "kh",
+     "ts",
+     "dz",
+     "gh",
+     "ch",
+     "sh"
+    ]
+   },
+   "sample": "ea_reformed",
+   "rules": [
+    {
+     "match": "եվ",
+     "value": "eʹv"
+    }
+   ],
+   "caseFix": {
+    "Eʹv": "Ev",
+    "EʹV": "EV"
+   },
+   "punctuation": {
+    "«": "“",
+    "»": "”"
+   }
+  },
+  {
+   "id": "alalc_ca",
+   "name": "ALA-LC 2022 (Eastern, classical)",
+   "short": "LC-EC",
+   "group": "Standards",
+   "orthography": "Classical (Eastern pronunciation)",
+   "description": "ALA-LC 2022 for Eastern Armenian in classical spelling: initial ե before a vowel → y, initial յ → ḥ (Ḥakob), և → ew, ռ ṛ. Soft sign ʹ splits false digraphs. « » become “ ”.",
+   "url": "https://www.loc.gov/catdir/cpso/romanization/armenian-2022.pdf",
+   "map": {
+    "ա": "a",
+    "բ": "b",
+    "գ": "g",
+    "դ": "d",
+    "ե": "e",
+    "զ": "z",
+    "է": "ē",
+    "ը": "ě",
+    "թ": "tʻ",
+    "ժ": "zh",
+    "ի": "i",
+    "լ": "l",
+    "խ": "kh",
+    "ծ": "ts",
+    "կ": "k",
+    "հ": "h",
+    "ձ": "dz",
+    "ղ": "gh",
+    "ճ": "ch",
+    "մ": "m",
+    "յ": "y",
+    "ն": "n",
+    "շ": "sh",
+    "ո": "o",
+    "չ": "chʻ",
+    "պ": "p",
+    "ջ": "j",
+    "ռ": "ṛ",
+    "ս": "s",
+    "վ": "v",
+    "տ": "t",
+    "ր": "r",
+    "ց": "tsʻ",
+    "ւ": "w",
+    "փ": "pʻ",
+    "ք": "kʻ",
+    "օ": "ō",
+    "ֆ": "f",
+    "և": "ew",
+    "ու": "u"
+   },
+   "rules": [
+    {
+     "match": "ե",
+     "value": "y",
+     "when": {
+      "pos": "initial",
+      "next": "vowel"
+     }
+    },
+    {
+     "match": "յ",
+     "value": "ḥ",
+     "when": {
+      "pos": "initial"
+     }
+    }
+   ],
+   "prime": {
+    "char": "ʹ",
+    "digraphs": [
+     "zh",
+     "kh",
+     "ts",
+     "dz",
+     "gh",
+     "ch",
+     "sh"
+    ]
+   },
+   "sample": "ea_classical",
+   "punctuation": {
+    "«": "“",
+    "»": "”"
+   }
+  },
+  {
+   "id": "alalc_wa",
+   "name": "ALA-LC 2022 (Western)",
+   "short": "LC-W",
+   "group": "Standards",
+   "orthography": "Classical (Western pronunciation)",
+   "description": "ALA-LC 2022, Western variant: swaps b/p, g/k, d/t, dz/ts, ch/j to match Western Armenian sounds; initial յ → ḥ, initial ե before a vowel → y. « » become “ ”.",
+   "url": "https://www.loc.gov/catdir/cpso/romanization/armenian-2022.pdf",
+   "map": {
+    "ա": "a",
+    "բ": "p",
+    "գ": "k",
+    "դ": "t",
+    "ե": "e",
+    "զ": "z",
+    "է": "ē",
+    "ը": "ě",
+    "թ": "tʻ",
+    "ժ": "zh",
+    "ի": "i",
+    "լ": "l",
+    "խ": "kh",
+    "ծ": "dz",
+    "կ": "g",
+    "հ": "h",
+    "ձ": "ts",
+    "ղ": "gh",
+    "ճ": "j",
+    "մ": "m",
+    "յ": "y",
+    "ն": "n",
+    "շ": "sh",
+    "ո": "o",
+    "չ": "chʻ",
+    "պ": "b",
+    "ջ": "ch",
+    "ռ": "ṛ",
+    "ս": "s",
+    "վ": "v",
+    "տ": "d",
+    "ր": "r",
+    "ց": "tsʻ",
+    "ւ": "w",
+    "փ": "pʻ",
+    "ք": "kʻ",
+    "օ": "ō",
+    "ֆ": "f",
+    "և": "ew",
+    "ու": "u"
+   },
+   "rules": [
+    {
+     "match": "ե",
+     "value": "y",
+     "when": {
+      "pos": "initial",
+      "next": "vowel"
+     }
+    },
+    {
+     "match": "յ",
+     "value": "ḥ",
+     "when": {
+      "pos": "initial"
+     }
+    }
+   ],
+   "prime": {
+    "char": "ʹ",
+    "digraphs": [
+     "zh",
+     "kh",
+     "ts",
+     "dz",
+     "gh",
+     "ch",
+     "sh"
+    ]
+   },
+   "sample": "wa_classical",
+   "punctuation": {
+    "«": "“",
+    "»": "”"
+   }
+  },
+  {
+   "id": "wiki",
+   "name": "Wikipedia (Eastern)",
+   "short": "WIKI",
+   "group": "Informal",
+   "orthography": "Reformed (Eastern)",
+   "sample": "ea_reformed",
+   "url": "https://en.wikipedia.org/wiki/Wikipedia:Manual_of_Style/Romanization_of_Armenian",
+   "description": "The “normal transcription” of the English Wikipedia Manual of Style: based on BGN/PCGN, close to common English spelling, with ’ for aspirates and ռ (t’, ch’, ts’, p’, k’, r’) and ը = ë. ե → ye and ո → vo at word start, և → yev at word start and after vowels.",
+   "map": {
+    "ա": "a",
+    "բ": "b",
+    "գ": "g",
+    "դ": "d",
+    "ե": "e",
+    "զ": "z",
+    "է": "e",
+    "ը": "ë",
+    "թ": "t’",
+    "ժ": "zh",
+    "ի": "i",
+    "լ": "l",
+    "խ": "kh",
+    "ծ": "ts",
+    "կ": "k",
+    "հ": "h",
+    "ձ": "dz",
+    "ղ": "gh",
+    "ճ": "ch",
+    "մ": "m",
+    "յ": "y",
+    "ն": "n",
+    "շ": "sh",
+    "ո": "o",
+    "չ": "ch’",
+    "պ": "p",
+    "ջ": "j",
+    "ռ": "r’",
+    "ս": "s",
+    "վ": "v",
+    "տ": "t",
+    "ր": "r",
+    "ց": "ts’",
+    "ւ": "v",
+    "փ": "p’",
+    "ք": "k’",
+    "օ": "o",
+    "ֆ": "f",
+    "ու": "u",
+    "և": "ev"
+   },
+   "rules": [
+    {
+     "match": "ե",
+     "value": "ye",
+     "when": {
+      "pos": "initial"
+     }
+    },
+    {
+     "match": "ո",
+     "value": "vo",
+     "when": {
+      "pos": "initial",
+      "notWords": [
+       "ով",
+       "ովքեր"
+      ]
+     }
+    },
+    {
+     "match": "և",
+     "value": "yev",
+     "when": {
+      "pos": "initial"
+     }
+    },
+    {
+     "match": "և",
+     "value": "yev",
+     "when": {
+      "prev": "vowel"
+     }
+    }
+   ]
+  },
+  {
+   "id": "it_rf",
+   "name": "Wikipedia, simplified (Eastern)",
+   "short": "WIKI-S",
+   "group": "Informal",
+   "orthography": "Reformed (Eastern)",
+   "sample": "ea_reformed",
+   "url": "https://en.wikipedia.org/wiki/Wikipedia:Manual_of_Style/Romanization_of_Armenian",
+   "description": "The “simplified transcription” of the English Wikipedia Manual of Style, used for names and article titles: like Wikipedia (Eastern) but without apostrophes and with ը = e (Mer Hayrenik, Khachatur).",
+   "map": {
+    "ա": "a",
+    "բ": "b",
+    "գ": "g",
+    "դ": "d",
+    "ե": "e",
+    "զ": "z",
+    "է": "e",
+    "ը": "e",
+    "թ": "t",
+    "ժ": "zh",
+    "ի": "i",
+    "լ": "l",
+    "խ": "kh",
+    "ծ": "ts",
+    "կ": "k",
+    "հ": "h",
+    "ձ": "dz",
+    "ղ": "gh",
+    "ճ": "ch",
+    "մ": "m",
+    "յ": "y",
+    "ն": "n",
+    "շ": "sh",
+    "ո": "o",
+    "չ": "ch",
+    "պ": "p",
+    "ջ": "j",
+    "ռ": "r",
+    "ս": "s",
+    "վ": "v",
+    "տ": "t",
+    "ր": "r",
+    "ց": "ts",
+    "ւ": "v",
+    "փ": "p",
+    "ք": "k",
+    "օ": "o",
+    "ֆ": "f",
+    "ու": "u",
+    "և": "ev"
+   },
+   "rules": [
+    {
+     "match": "ե",
+     "value": "ye",
+     "when": {
+      "pos": "initial"
+     }
+    },
+    {
+     "match": "ո",
+     "value": "vo",
+     "when": {
+      "pos": "initial",
+      "notWords": [
+       "ով",
+       "ովքեր"
+      ]
+     }
+    },
+    {
+     "match": "և",
+     "value": "yev",
+     "when": {
+      "pos": "initial"
+     }
+    },
+    {
+     "match": "և",
+     "value": "yev",
+     "when": {
+      "prev": "vowel"
+     }
+    }
+   ]
+  },
+  {
+   "id": "it_ca_ea",
+   "name": "Simplified (Eastern, classical spelling)",
+   "short": "S-EC",
+   "group": "Informal",
+   "orthography": "Classical (Eastern pronunciation)",
+   "sample": "ea_classical",
+   "description": "Simple romanization for running text in classical spelling, modelled on common English usage (Hovhannes Tumanian, Yerevan). Spelling-aware: handles initial ե/ո/յ, իւ, ու before vowels, ոյ and silent final այ.",
+   "map": {
+    "ա": "a",
+    "բ": "b",
+    "գ": "g",
+    "դ": "d",
+    "ե": "e",
+    "զ": "z",
+    "է": "e",
+    "ը": "y",
+    "թ": "t",
+    "ժ": "zh",
+    "ի": "i",
+    "լ": "l",
+    "խ": "kh",
+    "ծ": "ts",
+    "կ": "k",
+    "հ": "h",
+    "ձ": "dz",
+    "ղ": "gh",
+    "ճ": "ch",
+    "մ": "m",
+    "յ": "y",
+    "ն": "n",
+    "շ": "sh",
+    "ո": "o",
+    "չ": "ch",
+    "պ": "p",
+    "ջ": "j",
+    "ռ": "r",
+    "ս": "s",
+    "վ": "v",
+    "տ": "t",
+    "ր": "r",
+    "ց": "ts",
+    "ւ": "v",
+    "փ": "p",
+    "ք": "k",
+    "օ": "o",
+    "ֆ": "f",
+    "և": "ev",
+    "ու": "u",
+    "իւ": "iu",
+    "ոյ": "uy",
+    "ոյե": "oy"
+   },
+   "rules": [
+    {
+     "match": "և",
+     "value": "yev",
+     "when": {
+      "pos": "standalone"
+     }
+    },
+    {
+     "match": "ե",
+     "value": "y",
+     "when": {
+      "pos": "initial",
+      "next": "vowel",
+      "notWords": [
+       "եմ",
+       "ենք",
+       "են"
+      ]
+     }
+    },
+    {
+     "match": "ե",
+     "value": "ye",
+     "when": {
+      "pos": "initial",
+      "notWords": [
+       "եմ",
+       "ենք",
+       "են"
+      ]
+     }
+    },
+    {
+     "match": "ո",
+     "value": "vo",
+     "when": {
+      "pos": "initial"
+     }
+    },
+    {
+     "match": "յ",
+     "value": "h",
+     "when": {
+      "pos": "initial"
+     }
+    },
+    {
+     "match": "ե",
+     "value": "i",
+     "when": {
+      "pos": "notInitial",
+      "next": "vowel"
+     }
+    },
+    {
+     "match": "իւ",
+     "value": "iv",
+     "when": {
+      "next": "vowel"
+     }
+    },
+    {
+     "match": "իւ",
+     "value": "iv",
+     "when": {
+      "pos": "final"
+     }
+    },
+    {
+     "match": "իւ",
+     "value": "yu",
+     "when": {
+      "pos": "initial"
+     }
+    },
+    {
+     "match": "ու",
+     "value": "v",
+     "when": {
+      "next": "vowel"
+     }
+    },
+    {
+     "match": "յե",
+     "value": "y",
+     "when": {
+      "pos": "notInitial",
+      "next": "vowel"
+     }
+    },
+    {
+     "match": "ոյ",
+     "value": "o",
+     "when": {
+      "pos": "final"
+     }
+    },
+    {
+     "match": "ոյ",
+     "value": "oy",
+     "when": {
+      "next": "vowel"
+     }
+    },
+    {
+     "match": "այ",
+     "value": "a",
+     "when": {
+      "pos": "final",
+      "notWords": [
+       "վայ",
+       "ճայ",
+       "բայ",
+       "մակբայ",
+       "չայ",
+       "նանայ",
+       "օհայ",
+       "օխայ",
+       "հարայ",
+       "սամուրայ",
+       "սարայ",
+       "արայ",
+       "*հայ"
+      ]
+     }
+    }
+   ],
+   "words": {
+    "խոյ": "khoy",
+    "նոյ": "noy"
+   },
+   "punctuation": {
+    "ʻ": "ʰ"
+   }
+  },
+  {
+   "id": "it_wa",
+   "name": "Simplified (Western)",
+   "short": "S-W",
+   "group": "Informal",
+   "orthography": "Classical (Western pronunciation)",
+   "sample": "wa_classical",
+   "description": "Simple romanization of Western Armenian for running text (b/p, g/k, d/t etc. swapped). Same spelling rules as S-EC.",
+   "map": {
+    "ա": "a",
+    "բ": "p",
+    "գ": "k",
+    "դ": "t",
+    "ե": "e",
+    "զ": "z",
+    "է": "e",
+    "ը": "e",
+    "թ": "t",
+    "ժ": "zh",
+    "ի": "i",
+    "լ": "l",
+    "խ": "kh",
+    "ծ": "dz",
+    "կ": "g",
+    "հ": "h",
+    "ձ": "ts",
+    "ղ": "gh",
+    "ճ": "j",
+    "մ": "m",
+    "յ": "y",
+    "ն": "n",
+    "շ": "sh",
+    "ո": "o",
+    "չ": "ch",
+    "պ": "b",
+    "ջ": "ch",
+    "ռ": "r",
+    "ս": "s",
+    "վ": "v",
+    "տ": "d",
+    "ր": "r",
+    "ց": "ts",
+    "ւ": "v",
+    "փ": "p",
+    "ք": "k",
+    "օ": "o",
+    "ֆ": "f",
+    "և": "ev",
+    "ու": "u",
+    "իւ": "iu",
+    "ոյ": "uy",
+    "ոյե": "oy"
+   },
+   "rules": [
+    {
+     "match": "և",
+     "value": "yev",
+     "when": {
+      "pos": "standalone"
+     }
+    },
+    {
+     "match": "ե",
+     "value": "y",
+     "when": {
+      "pos": "initial",
+      "next": "vowel",
+      "notWords": [
+       "եմ",
+       "ենք",
+       "են"
+      ]
+     }
+    },
+    {
+     "match": "ե",
+     "value": "ye",
+     "when": {
+      "pos": "initial",
+      "notWords": [
+       "եմ",
+       "ենք",
+       "են"
+      ]
+     }
+    },
+    {
+     "match": "ո",
+     "value": "vo",
+     "when": {
+      "pos": "initial"
+     }
+    },
+    {
+     "match": "յ",
+     "value": "h",
+     "when": {
+      "pos": "initial"
+     }
+    },
+    {
+     "match": "ե",
+     "value": "i",
+     "when": {
+      "pos": "notInitial",
+      "next": "vowel"
+     }
+    },
+    {
+     "match": "իւ",
+     "value": "iv",
+     "when": {
+      "next": "vowel"
+     }
+    },
+    {
+     "match": "իւ",
+     "value": "iv",
+     "when": {
+      "pos": "final"
+     }
+    },
+    {
+     "match": "իւ",
+     "value": "yu",
+     "when": {
+      "pos": "initial"
+     }
+    },
+    {
+     "match": "ու",
+     "value": "v",
+     "when": {
+      "next": "vowel"
+     }
+    },
+    {
+     "match": "յե",
+     "value": "y",
+     "when": {
+      "pos": "notInitial",
+      "next": "vowel"
+     }
+    },
+    {
+     "match": "ոյ",
+     "value": "o",
+     "when": {
+      "pos": "final"
+     }
+    },
+    {
+     "match": "ոյ",
+     "value": "oy",
+     "when": {
+      "next": "vowel"
+     }
+    },
+    {
+     "match": "այ",
+     "value": "a",
+     "when": {
+      "pos": "final",
+      "notWords": [
+       "վայ",
+       "ճայ",
+       "բայ",
+       "մակբայ",
+       "չայ",
+       "նանայ",
+       "օհայ",
+       "օխայ",
+       "հարայ",
+       "սամուրայ",
+       "սարայ",
+       "արայ",
+       "*հայ"
+      ]
+     }
+    }
+   ],
+   "words": {
+    "խոյ": "khoy",
+    "նոյ": "noy"
+   },
+   "punctuation": {
+    "ʻ": "ʰ"
+   }
+  },
+  {
+   "id": "ascii",
+   "name": "ASCII input, Eastern (non-standard)",
+   "short": "ASCII-E",
+   "group": "Informal",
+   "orthography": "Reformed (Eastern)",
+   "sample": "ea_reformed",
+   "description": "Plain-keyboard convention listed on Wikipedia for typing Classical/Eastern Armenian with Latin keys: apostrophe marks aspirates and some vowels (e', y', t'), ճ = tw, ո = vo at word start (where pronounced so). Not a standard.",
+   "rules": [
+    {
+     "match": "ո",
+     "value": "vo",
+     "when": {
+      "pos": "initial",
+      "notWords": [
+       "ով*"
+      ]
+     }
+    }
+   ],
+   "url": "https://en.wikipedia.org/wiki/Romanization_of_Armenian",
+   "map": {
+    "ա": "a",
+    "բ": "b",
+    "գ": "g",
+    "դ": "d",
+    "ե": "e",
+    "զ": "z",
+    "է": "e'",
+    "ը": "y'",
+    "թ": "t'",
+    "ժ": "zh",
+    "ի": "i",
+    "լ": "l",
+    "խ": "x",
+    "ծ": "c'",
+    "կ": "k",
+    "հ": "h",
+    "ձ": "dz",
+    "ղ": "gh",
+    "ճ": "tw",
+    "մ": "m",
+    "յ": "y",
+    "ն": "n",
+    "շ": "sh",
+    "ո": "o",
+    "չ": "ch",
+    "պ": "p",
+    "ջ": "j",
+    "ռ": "rr",
+    "ս": "s",
+    "վ": "v",
+    "տ": "t",
+    "ր": "r",
+    "ց": "c",
+    "ւ": "w",
+    "փ": "p'",
+    "ք": "k'",
+    "օ": "o",
+    "ֆ": "f",
+    "և": "ev",
+    "ու": "u"
+   }
+  },
+  {
+   "id": "ascii_wa",
+   "name": "ASCII input, Western (non-standard)",
+   "short": "ASCII-W",
+   "group": "Informal",
+   "orthography": "Classical (Western pronunciation)",
+   "sample": "wa_classical",
+   "description": "Plain-keyboard convention listed on Wikipedia for typing Western Armenian with Latin keys: բ p, գ k, դ t, ծ dz, ձ tz, ճ j, ջ ch', յ h', ը y, ո = vo at word start. Not a standard.",
+   "rules": [
+    {
+     "match": "ո",
+     "value": "vo",
+     "when": {
+      "pos": "initial",
+      "notWords": [
+       "ով*"
+      ]
+     }
+    }
+   ],
+   "url": "https://en.wikipedia.org/wiki/Romanization_of_Armenian",
+   "map": {
+    "ա": "a",
+    "բ": "p",
+    "գ": "k",
+    "դ": "t",
+    "ե": "e",
+    "զ": "z",
+    "է": "e'",
+    "ը": "y",
+    "թ": "t'",
+    "ժ": "zh",
+    "ի": "i",
+    "լ": "l",
+    "խ": "x",
+    "ծ": "dz",
+    "կ": "g",
+    "հ": "h",
+    "ձ": "tz",
+    "ղ": "gh",
+    "ճ": "j",
+    "մ": "m",
+    "յ": "h'",
+    "ն": "n",
+    "շ": "sh",
+    "ո": "o",
+    "չ": "ch",
+    "պ": "b",
+    "ջ": "ch'",
+    "ռ": "rr",
+    "ս": "s",
+    "վ": "v",
+    "տ": "d",
+    "ր": "r",
+    "ց": "c",
+    "ւ": "w",
+    "փ": "p'",
+    "ք": "k'",
+    "օ": "o",
+    "ֆ": "f",
+    "և": "ev",
+    "ու": "u"
+   }
+  },
+  {
+   "id": "chat",
+   "name": "Chat / Armenglish (informal)",
+   "short": "Chat",
+   "group": "Informal",
+   "orthography": "Reformed (Eastern)",
+   "sample": "ea_reformed",
+   "description": "Everyday Latin-letter style used in messages and social media: ք = q, խ = x, ց = c, ը = y. Many personal variants exist (e.g. @ for ը, 8 for ու); this is a common middle ground.",
+   "map": {
+    "ա": "a",
+    "բ": "b",
+    "գ": "g",
+    "դ": "d",
+    "ե": "e",
+    "զ": "z",
+    "է": "e",
+    "ը": "y",
+    "թ": "t",
+    "ժ": "zh",
+    "ի": "i",
+    "լ": "l",
+    "խ": "x",
+    "ծ": "ts",
+    "կ": "k",
+    "հ": "h",
+    "ձ": "dz",
+    "ղ": "gh",
+    "ճ": "ch",
+    "մ": "m",
+    "յ": "y",
+    "ն": "n",
+    "շ": "sh",
+    "ո": "o",
+    "չ": "ch",
+    "պ": "p",
+    "ջ": "j",
+    "ռ": "r",
+    "ս": "s",
+    "վ": "v",
+    "տ": "t",
+    "ր": "r",
+    "ց": "c",
+    "ւ": "v",
+    "փ": "p",
+    "ք": "q",
+    "օ": "o",
+    "ֆ": "f",
+    "և": "ev",
+    "ու": "u"
+   },
+   "rules": [
+    {
+     "match": "ե",
+     "value": "ye",
+     "when": {
+      "pos": "initial",
+      "notWords": [
+       "եմ",
+       "ենք",
+       "եք",
+       "են"
+      ]
+     }
+    },
+    {
+     "match": "ո",
+     "value": "vo",
+     "when": {
+      "pos": "initial",
+      "notWords": [
+       "ով*"
+      ]
+     }
+    },
+    {
+     "match": "և",
+     "value": "yev",
+     "when": {
+      "pos": "initial"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ipa_ea",
+   "name": "IPA, Eastern (approximate)",
+   "short": "IPA-E",
+   "group": "Phonetic",
+   "orthography": "Reformed (Eastern)",
+   "sample": "ea_reformed",
+   "noCase": true,
+   "schwa": true,
+   "description": "Broad phonemic transcription of Standard Eastern Armenian, derived from spelling. Adds the unwritten ə in word-initial clusters and before a final ր/ռ/ղ after a consonant, following Dum-Tragut (2009); not in initial s/ʃ/z + stop. Voiced stops devoiced only in the words listed by Dum-Tragut (երգ jɛɾkʰ, մարդ mɑɾtʰ, եղբայր jɛχpɑjɾ). Stress is not marked.",
+   "url": "https://en.wikipedia.org/wiki/Help:IPA/Armenian",
+   "map": {
+    "ա": "ɑ",
+    "բ": "b",
+    "գ": "ɡ",
+    "դ": "d",
+    "ե": "ɛ",
+    "զ": "z",
+    "է": "ɛ",
+    "ը": "ə",
+    "թ": "tʰ",
+    "ժ": "ʒ",
+    "ի": "i",
+    "լ": "l",
+    "խ": "χ",
+    "ծ": "t͡s",
+    "կ": "k",
+    "հ": "h",
+    "ձ": "d͡z",
+    "ղ": "ʁ",
+    "ճ": "t͡ʃ",
+    "մ": "m",
+    "յ": "j",
+    "ն": "n",
+    "շ": "ʃ",
+    "ո": "ɔ",
+    "չ": "t͡ʃʰ",
+    "պ": "p",
+    "ջ": "d͡ʒ",
+    "ռ": "r",
+    "ս": "s",
+    "վ": "v",
+    "տ": "t",
+    "ր": "ɾ",
+    "ց": "t͡sʰ",
+    "ւ": "v",
+    "փ": "pʰ",
+    "ք": "kʰ",
+    "օ": "o",
+    "ֆ": "f",
+    "և": "ɛv",
+    "ու": "u"
+   },
+   "rules": [
+    {
+     "match": "ե",
+     "value": "jɛ",
+     "when": {
+      "pos": "initial",
+      "notWords": [
+       "եմ",
+       "ենք",
+       "եք",
+       "են"
+      ]
+     }
+    },
+    {
+     "match": "ո",
+     "value": "vɔ",
+     "when": {
+      "pos": "initial",
+      "notWords": [
+       "ով*"
+      ]
+     }
+    },
+    {
+     "match": "ո",
+     "value": "o",
+     "when": {
+      "pos": "initial",
+      "words": [
+       "ով*"
+      ]
+     }
+    },
+    {
+     "match": "և",
+     "value": "jɛv",
+     "when": {
+      "pos": "initial"
+     }
+    },
+    {
+     "match": "ու",
+     "value": "v",
+     "when": {
+      "pos": "notInitial",
+      "next": "vowel"
+     }
+    },
+    {
+     "match": "բ",
+     "value": "pʰ",
+     "when": {
+      "words": [
+       "արբ*",
+       "դարբ*",
+       "երբ*",
+       "որբ*",
+       "նուրբ*",
+       "սրբ*",
+       "ուրբաթ*",
+       "հարբ*"
+      ],
+      "prevIn": "ր"
+     }
+    },
+    {
+     "match": "բ",
+     "value": "pʰ",
+     "when": {
+      "words": [
+       "համբեր*",
+       "համբույր*"
+      ],
+      "prevIn": "մ"
+     }
+    },
+    {
+     "match": "բ",
+     "value": "pʰ",
+     "when": {
+      "words": [
+       "իբր*",
+       "աբխազ*",
+       "շաբաթ*",
+       "խաբ*",
+       "հակոբ*",
+       "գաբրիել*",
+       "քերոբ*"
+      ],
+      "prev": "vowel"
+     }
+    },
+    {
+     "match": "բ",
+     "value": "p",
+     "when": {
+      "words": [
+       "աղբ*",
+       "եղբայր*",
+       "ողբ*"
+      ],
+      "prevIn": "ղ"
+     }
+    },
+    {
+     "match": "դ",
+     "value": "tʰ",
+     "when": {
+      "words": [
+       "արդար*",
+       "արդեն*",
+       "բարդ*",
+       "բերդ*",
+       "բրդ*",
+       "բուրդ*",
+       "դրդ*",
+       "երդ*",
+       "զարդ*",
+       "զերդ*",
+       "լերդ*",
+       "լյարդ*",
+       "կարդ*",
+       "կոկորդ*",
+       "հաղորդ*",
+       "մարդ*",
+       "նյարդ*",
+       "որդ*",
+       "ջարդ*",
+       "վաղորդ*",
+       "վարդ*",
+       "վրդով*",
+       "օրիորդ*",
+       "նվարդ*",
+       "առաջնորդ*",
+       "երրորդ*",
+       "ժողովուրդ*",
+       "արձակուրդ*",
+       "*երորդ",
+       "*երորդը",
+       "*երորդի",
+       "*երորդն"
+      ],
+      "prevIn": "ր"
+     }
+    },
+    {
+     "match": "դ",
+     "value": "tʰ",
+     "when": {
+      "words": [
+       "անդամ*",
+       "խնդիր*",
+       "խնդր*",
+       "կենդանի*",
+       "ընդ*",
+       "սեդրակ*"
+      ],
+      "prevIn": "ն"
+     }
+    },
+    {
+     "match": "դ",
+     "value": "tʰ",
+     "when": {
+      "words": [
+       "դադար*",
+       "դադր*",
+       "օդ*"
+      ],
+      "prev": "vowel"
+     }
+    },
+    {
+     "match": "գ",
+     "value": "kʰ",
+     "when": {
+      "words": [
+       "երգ*",
+       "թարգման*",
+       "կարգ*",
+       "մարգարե*",
+       "պարգև*",
+       "գևորգ*",
+       "սարգիս*",
+       "մարգար*"
+      ],
+      "prevIn": "ր"
+     }
+    },
+    {
+     "match": "գ",
+     "value": "kʰ",
+     "when": {
+      "words": [
+       "անգամ*"
+      ],
+      "prevIn": "ն"
+     }
+    },
+    {
+     "match": "գ",
+     "value": "kʰ",
+     "when": {
+      "words": [
+       "ավագ*",
+       "զագս*",
+       "զուգել*",
+       "էգ*",
+       "թագավոր*",
+       "ծագ*",
+       "կարագ*",
+       "հագ*",
+       "հոգն*",
+       "հոգի*",
+       "ձագ*",
+       "ձիգ*",
+       "ճրագ*",
+       "մարագ*",
+       "մուգ*",
+       "նորոգ*",
+       "շոգ*",
+       "պատարագ*",
+       "սուգ*",
+       "տեգր*",
+       "օգն*",
+       "օգուտ*",
+       "օգտ*",
+       "գրիգոր*",
+       "գարեգին*"
+      ],
+      "prev": "vowel"
+     }
+    },
+    {
+     "match": "գ",
+     "value": "k",
+     "when": {
+      "words": [
+       "շաղգամ*"
+      ],
+      "prevIn": "ղ"
+     }
+    },
+    {
+     "match": "ձ",
+     "value": "t͡sʰ",
+     "when": {
+      "words": [
+       "արձակ*",
+       "բարձ*",
+       "դերձան*",
+       "դերձակ*",
+       "խուրձ*",
+       "համբարձ*",
+       "հանդերձ*",
+       "հարձակ*",
+       "որձ*",
+       "վարձակ*",
+       "վրձին*",
+       "փորձ*"
+      ],
+      "prevIn": "ր"
+     }
+    },
+    {
+     "match": "ձ",
+     "value": "t͡sʰ",
+     "when": {
+      "words": [
+       "դեղձ*",
+       "դաղձ*"
+      ],
+      "prevIn": "ղ"
+     }
+    },
+    {
+     "match": "ձ",
+     "value": "t͡sʰ",
+     "when": {
+      "words": [
+       "օձ*"
+      ],
+      "prev": "vowel"
+     }
+    },
+    {
+     "match": "ջ",
+     "value": "t͡ʃʰ",
+     "when": {
+      "words": [
+       "արջ*",
+       "թրջ*",
+       "վերջ*"
+      ],
+      "prevIn": "ր"
+     }
+    },
+    {
+     "match": "ջ",
+     "value": "t͡ʃʰ",
+     "when": {
+      "words": [
+       "աջ*",
+       "առաջ*",
+       "մեջ*",
+       "ոջիլ*",
+       "քաջք*"
+      ],
+      "prev": "vowel"
+     }
+    },
+    {
+     "match": "ջ",
+     "value": "t͡ʃʰ",
+     "when": {
+      "words": [
+       "աղջիկ*",
+       "ամբողջ*",
+       "ողջ*",
+       "առողջ*"
+      ],
+      "prevIn": "ղ"
+     }
+    },
+    {
+     "match": "ղ",
+     "value": "χ",
+     "when": {
+      "nextIn": "բգձջ",
+      "words": [
+       "աղբ*",
+       "եղբայր*",
+       "ողբ*",
+       "շաղգամ*",
+       "դեղձ*",
+       "դաղձ*",
+       "աղջիկ*",
+       "ամբողջ*",
+       "ողջ*",
+       "առողջ*"
+      ]
+     }
+    }
+   ],
+   "punctuation": {
+    "։": ".",
+    "՝": ","
+   }
+  },
+  {
+   "id": "ipa_wa",
+   "name": "IPA, Western (approximate)",
+   "short": "IPA-W",
+   "group": "Phonetic",
+   "orthography": "Classical (Western pronunciation)",
+   "sample": "wa_classical",
+   "noCase": true,
+   "schwa": true,
+   "description": "Broad phonemic transcription of Standard Western Armenian from classical spelling (իւ, եա, ոյ, final այ, initial յ = h). Adds the unwritten ə in word-initial clusters and before a final ր/ռ/ղ after a consonant (approximate). Irregular words and stress are not handled.",
+   "url": "https://en.wikipedia.org/wiki/Help:IPA/Armenian",
+   "map": {
+    "ա": "ɑ",
+    "բ": "pʰ",
+    "գ": "kʰ",
+    "դ": "tʰ",
+    "ե": "ɛ",
+    "զ": "z",
+    "է": "ɛ",
+    "ը": "ə",
+    "թ": "tʰ",
+    "ժ": "ʒ",
+    "ի": "i",
+    "լ": "l",
+    "խ": "χ",
+    "ծ": "d͡z",
+    "կ": "ɡ",
+    "հ": "h",
+    "ձ": "t͡sʰ",
+    "ղ": "ʁ",
+    "ճ": "d͡ʒ",
+    "մ": "m",
+    "յ": "j",
+    "ն": "n",
+    "շ": "ʃ",
+    "ո": "ɔ",
+    "չ": "t͡ʃʰ",
+    "պ": "b",
+    "ջ": "t͡ʃʰ",
+    "ռ": "ɾ",
+    "ս": "s",
+    "վ": "v",
+    "տ": "d",
+    "ր": "ɾ",
+    "ց": "t͡sʰ",
+    "ւ": "v",
+    "փ": "pʰ",
+    "ք": "kʰ",
+    "օ": "o",
+    "ֆ": "f",
+    "և": "ɛv",
+    "ու": "u",
+    "իւ": "ju",
+    "ոյ": "uj",
+    "ոյե": "ɔj"
+   },
+   "rules": [
+    {
+     "match": "և",
+     "value": "jɛv",
+     "when": {
+      "pos": "standalone"
+     }
+    },
+    {
+     "match": "ե",
+     "value": "j",
+     "when": {
+      "pos": "initial",
+      "next": "vowel",
+      "notWords": [
+       "եմ",
+       "ենք",
+       "էք",
+       "են"
+      ]
+     }
+    },
+    {
+     "match": "ե",
+     "value": "jɛ",
+     "when": {
+      "pos": "initial",
+      "notWords": [
+       "եմ",
+       "ենք",
+       "էք",
+       "են"
+      ]
+     }
+    },
+    {
+     "match": "ո",
+     "value": "vɔ",
+     "when": {
+      "pos": "initial"
+     }
+    },
+    {
+     "match": "յ",
+     "value": "h",
+     "when": {
+      "pos": "initial"
+     }
+    },
+    {
+     "match": "ե",
+     "value": "j",
+     "when": {
+      "pos": "notInitial",
+      "next": "vowel"
+     }
+    },
+    {
+     "match": "իւ",
+     "value": "iv",
+     "when": {
+      "next": "vowel"
+     }
+    },
+    {
+     "match": "իւ",
+     "value": "iv",
+     "when": {
+      "pos": "final"
+     }
+    },
+    {
+     "match": "ու",
+     "value": "v",
+     "when": {
+      "next": "vowel"
+     }
+    },
+    {
+     "match": "յե",
+     "value": "j",
+     "when": {
+      "pos": "notInitial",
+      "next": "vowel"
+     }
+    },
+    {
+     "match": "ոյ",
+     "value": "o",
+     "when": {
+      "pos": "final"
+     }
+    },
+    {
+     "match": "ոյ",
+     "value": "ɔj",
+     "when": {
+      "next": "vowel"
+     }
+    },
+    {
+     "match": "այ",
+     "value": "ɑ",
+     "when": {
+      "pos": "final",
+      "notWords": [
+       "վայ",
+       "ճայ",
+       "բայ",
+       "մակբայ",
+       "չայ",
+       "նանայ",
+       "օհայ",
+       "օխայ",
+       "հարայ",
+       "սամուրայ",
+       "սարայ",
+       "արայ",
+       "*հայ"
+      ]
+     }
+    }
+   ],
+   "words": {
+    "խոյ": "χɔj",
+    "նոյ": "nɔj",
+    "ով": "ov"
+   },
+   "punctuation": {
+    "։": ".",
+    "՝": ","
+   }
+  },
+  {
+   "id": "alalc_2011",
+   "name": "ALA-LC 1997/2011 (Eastern, reformed)",
+   "short": "LC-E-11",
+   "group": "Obsolete",
+   "orthography": "Reformed (Eastern)",
+   "description": "The ALA-LC table as published in 1997 and reissued in 2011, before the 2022 revision: ռ ṙ, lowercase եվ ev (like և). Kept for reading older catalogue records.",
+   "url": "https://www.loc.gov/catdir/cpso/roman.html",
+   "map": {
+    "ա": "a",
+    "բ": "b",
+    "գ": "g",
+    "դ": "d",
+    "ե": "e",
+    "զ": "z",
+    "է": "ē",
+    "ը": "ě",
+    "թ": "tʻ",
+    "ժ": "zh",
+    "ի": "i",
+    "լ": "l",
+    "խ": "kh",
+    "ծ": "ts",
+    "կ": "k",
+    "հ": "h",
+    "ձ": "dz",
+    "ղ": "gh",
+    "ճ": "ch",
+    "մ": "m",
+    "յ": "y",
+    "ն": "n",
+    "շ": "sh",
+    "ո": "o",
+    "չ": "chʻ",
+    "պ": "p",
+    "ջ": "j",
+    "ռ": "ṙ",
+    "ս": "s",
+    "վ": "v",
+    "տ": "t",
+    "ր": "r",
+    "ց": "tsʻ",
+    "ւ": "w",
+    "փ": "pʻ",
+    "ք": "kʻ",
+    "օ": "ō",
+    "ֆ": "f",
+    "և": "ev",
+    "ու": "u"
+   },
+   "prime": {
+    "char": "ʹ",
+    "digraphs": [
+     "zh",
+     "kh",
+     "ts",
+     "dz",
+     "gh",
+     "ch",
+     "sh"
+    ]
+   },
+   "sample": "ea_reformed"
+  },
+  {
+   "id": "alalc_ca_2011",
+   "name": "ALA-LC 1997/2011 (Eastern, classical)",
+   "short": "LC-EC-11",
+   "group": "Obsolete",
+   "orthography": "Classical (Eastern pronunciation)",
+   "description": "ALA-LC 1997/2011, Eastern classical spelling: initial ե before a vowel → y, initial յ → h (2022: ḥ), ռ ṙ.",
+   "url": "https://www.loc.gov/catdir/cpso/roman.html",
+   "map": {
+    "ա": "a",
+    "բ": "b",
+    "գ": "g",
+    "դ": "d",
+    "ե": "e",
+    "զ": "z",
+    "է": "ē",
+    "ը": "ě",
+    "թ": "tʻ",
+    "ժ": "zh",
+    "ի": "i",
+    "լ": "l",
+    "խ": "kh",
+    "ծ": "ts",
+    "կ": "k",
+    "հ": "h",
+    "ձ": "dz",
+    "ղ": "gh",
+    "ճ": "ch",
+    "մ": "m",
+    "յ": "y",
+    "ն": "n",
+    "շ": "sh",
+    "ո": "o",
+    "չ": "chʻ",
+    "պ": "p",
+    "ջ": "j",
+    "ռ": "ṙ",
+    "ս": "s",
+    "վ": "v",
+    "տ": "t",
+    "ր": "r",
+    "ց": "tsʻ",
+    "ւ": "w",
+    "փ": "pʻ",
+    "ք": "kʻ",
+    "օ": "ō",
+    "ֆ": "f",
+    "և": "ew",
+    "ու": "u"
+   },
+   "rules": [
+    {
+     "match": "ե",
+     "value": "y",
+     "when": {
+      "pos": "initial",
+      "next": "vowel"
+     }
+    },
+    {
+     "match": "յ",
+     "value": "h",
+     "when": {
+      "pos": "initial"
+     }
+    }
+   ],
+   "prime": {
+    "char": "ʹ",
+    "digraphs": [
+     "zh",
+     "kh",
+     "ts",
+     "dz",
+     "gh",
+     "ch",
+     "sh"
+    ]
+   },
+   "sample": "ea_classical"
+  },
+  {
+   "id": "alalc_wa_2011",
+   "name": "ALA-LC 1997/2011 (Western)",
+   "short": "LC-W-11",
+   "group": "Obsolete",
+   "orthography": "Classical (Western pronunciation)",
+   "description": "ALA-LC 1997/2011, Western variant: initial յ → h (2022: ḥ), ռ ṙ.",
+   "url": "https://www.loc.gov/catdir/cpso/roman.html",
+   "map": {
+    "ա": "a",
+    "բ": "p",
+    "գ": "k",
+    "դ": "t",
+    "ե": "e",
+    "զ": "z",
+    "է": "ē",
+    "ը": "ě",
+    "թ": "tʻ",
+    "ժ": "zh",
+    "ի": "i",
+    "լ": "l",
+    "խ": "kh",
+    "ծ": "dz",
+    "կ": "g",
+    "հ": "h",
+    "ձ": "ts",
+    "ղ": "gh",
+    "ճ": "j",
+    "մ": "m",
+    "յ": "y",
+    "ն": "n",
+    "շ": "sh",
+    "ո": "o",
+    "չ": "chʻ",
+    "պ": "b",
+    "ջ": "ch",
+    "ռ": "ṙ",
+    "ս": "s",
+    "վ": "v",
+    "տ": "d",
+    "ր": "r",
+    "ց": "tsʻ",
+    "ւ": "w",
+    "փ": "pʻ",
+    "ք": "kʻ",
+    "օ": "ō",
+    "ֆ": "f",
+    "և": "ew",
+    "ու": "u"
+   },
+   "rules": [
+    {
+     "match": "ե",
+     "value": "y",
+     "when": {
+      "pos": "initial",
+      "next": "vowel"
+     }
+    },
+    {
+     "match": "յ",
+     "value": "h",
+     "when": {
+      "pos": "initial"
+     }
+    }
+   ],
+   "prime": {
+    "char": "ʹ",
+    "digraphs": [
+     "zh",
+     "kh",
+     "ts",
+     "dz",
+     "gh",
+     "ch",
+     "sh"
+    ]
+   },
+   "sample": "wa_classical"
+  },
+  {
+   "id": "armtr",
+   "name": "Armeno-Turkish → Turkish alphabet",
+   "short": "ArmTR",
+   "group": "Armeno-Turkish",
+   "orthography": "Armeno-Turkish (Turkish in Armenian script)",
+   "sample": "armtr",
+   "url": "https://en.wikipedia.org/wiki/Armeno-Turkish_alphabet",
+   "description": "For Turkish written in Armenian letters (Armeno-Turkish, 18th–20th c.). Reads the letters with Western Armenian values and writes the result in today's Turkish alphabet: պ b, բ p, տ d, թ t, կ g, ք k, ղ ğ, ճ c, չ ç, ը ı, իւ ü, էօ ö, ու u. A first draft: check results against the Çelik & Sargsyan (2022) transcription standard.",
+   "map": {
+    "ա": "a",
+    "բ": "p",
+    "գ": "k",
+    "դ": "t",
+    "ե": "e",
+    "զ": "z",
+    "է": "e",
+    "ը": "ı",
+    "թ": "t",
+    "ժ": "j",
+    "ի": "i",
+    "լ": "l",
+    "խ": "h",
+    "ծ": "dz",
+    "կ": "g",
+    "հ": "h",
+    "ձ": "ts",
+    "ղ": "ğ",
+    "ճ": "c",
+    "մ": "m",
+    "յ": "y",
+    "ն": "n",
+    "շ": "ş",
+    "ո": "o",
+    "չ": "ç",
+    "պ": "b",
+    "ջ": "ç",
+    "ռ": "r",
+    "ս": "s",
+    "վ": "v",
+    "տ": "d",
+    "ր": "r",
+    "ց": "ts",
+    "ւ": "v",
+    "փ": "p",
+    "ք": "k",
+    "օ": "o",
+    "ֆ": "f",
+    "և": "ev",
+    "ու": "u",
+    "իւ": "ü",
+    "էօ": "ö",
+    "եօ": "yo",
+    "եա": "ya",
+    "եու": "yu"
+   },
+   "rules": [
+    {
+     "match": "ե",
+     "value": "ye",
+     "when": {
+      "pos": "initial",
+      "next": "consonant"
+     }
+    },
+    {
+     "match": "ե",
+     "value": "y",
+     "when": {
+      "next": "vowel"
+     }
+    },
+    {
+     "match": "ղ",
+     "value": "g",
+     "when": {
+      "pos": "initial"
+     }
+    }
+   ],
+   "upper": {
+    "i": "İ"
+   },
+   "punctuation": {
+    "՚": "'",
+    "«": "“",
+    "»": "”"
+   }
+  }
+ ]
+}

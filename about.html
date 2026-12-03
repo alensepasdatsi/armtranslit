@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Armenian–Latin Transliteration · Հայերէնէ-Լատիներէն գրադարձութիւն</title>
+  <meta name="description" content="Transliterate Armenian text to Latin script: ISO 9985, ALA-LC, Hübschmann-Meillet, BGN/PCGN, IPA and more, or your own custom scheme.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="img/icon.ico" type="image/x-icon">
+  <link rel="stylesheet" href="style.css">
+  <script>try{var t=localStorage.getItem('armtranslit.theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+</head>
+<body>
+  <a class="skip" href="#input" data-i18n="skip">Skip to input</a>
+
+  <header class="top">
+    <div class="wrap top-inner">
+      <div class="brand">
+        <span class="logo" aria-hidden="true">Ա→A</span>
+        <div>
+          <h1 data-i18n="title">Armenian–Latin Transliteration</h1>
+        </div>
+      </div>
+      <div class="top-actions">
+        <div id="lang-buttons" class="lang-buttons" role="group" data-i18n-aria="lang" aria-label="Language"></div>
+        <button id="theme-btn" class="icon-btn" type="button" data-i18n-aria="theme" data-i18n-title="theme" aria-label="Toggle dark mode" title="Toggle dark mode">
+          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9z"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <p><a href="index.html">← ArmTranslit</a></p>
+    <section id="panel-info" class="card prose">
+      <h2 data-i18n="info_h">About</h2>
+      <p data-i18n-html="info_p1_html"></p>
+      <h3 data-i18n="dialects_h">Eastern and Western Armenian</h3>
+      <p data-i18n-html="dialects_p1_html"></p>
+      <p data-i18n-html="dialects_p2_html"></p>
+      <h3 data-i18n="ortho_h">The two spellings</h3>
+      <p data-i18n-html="ortho_p_html"></p>
+      <div class="table-scroll"><table class="info-table ortho-table"><thead><tr><th data-i18n="th_classical">Classical</th><th data-i18n="th_reformed">Reformed</th><th data-i18n="th_change">Change</th></tr></thead><tbody id="ortho-body"></tbody></table></div>
+      <h3 data-i18n="info_schemes">Schemes</h3>
+      <div class="table-scroll"><table class="info-table"><thead><tr><th data-i18n="th_scheme">Scheme</th><th data-i18n="th_id">Id</th><th data-i18n="th_type">Type</th><th data-i18n="th_spelling">Spelling</th><th data-i18n="th_notes">Notes</th></tr></thead><tbody id="info-schemes"></tbody></table></div>
+      <h3 data-i18n="punct_h">Armenian punctuation</h3>
+      <p class="small muted" data-i18n-html="punct_note_html"></p>
+      <div class="table-scroll"><table class="info-table punct-table"><thead><tr><th data-i18n="th_sign">Sign</th><th data-i18n="th_name">Name</th><th data-i18n="th_use">Use</th><th data-i18n="th_becomes">Becomes</th></tr></thead><tbody id="punct-body"></tbody></table></div>
+      <h3 data-i18n="info_tips">Tips</h3>
+      <ul>
+        <li data-i18n-html="tip1_html"></li>
+        <li data-i18n-html="tip2_html"></li>
+        <li data-i18n-html="tip3_html"></li>
+        <li data-i18n-html="tip4_html"></li>
+      </ul>
+      <h3 data-i18n="info_sources">Sources</h3>
+      <h4>Standards</h4>
+      <ul class="srcs">
+        <li>ISO 9985:2026, <em>Information and documentation: Transliteration of Armenian characters into Latin characters</em>. <a href="https://www.iso.org/standard/87132.html" target="_blank" rel="noopener">iso.org</a></li>
+        <li>ISO 9985:1996 (withdrawn 2026). <a href="https://www.iso.org/standard/17893.html" target="_blank" rel="noopener">iso.org</a> · <a href="https://cdn.standards.iteh.ai/samples/17893/026a6743b7af41f4ad8a5d7c42e194ca/ISO-9985-1996.pdf" target="_blank" rel="noopener">sample (PDF)</a></li>
+        <li>Library of Congress, <em>ALA-LC Romanization Tables: Armenian</em>, 2022. <a href="https://loc.gov/catdir/cpso/romanization/armenian-2022.pdf" target="_blank" rel="noopener">PDF</a> · earlier versions (1997, 2011): <a href="https://www.loc.gov/catdir/cpso/roman.html" target="_blank" rel="noopener">index</a></li>
+        <li>BGN/PCGN, <em>Romanization of Armenian</em> (1981); UNGEGN Working Group on Romanization Systems: <a href="https://arhiiv.eki.ee/wgrs/rom2_hy.htm" target="_blank" rel="noopener">Armenian</a> · <a href="https://unstats.un.org/unsd/geoinfo/ungegn/docs/23-gegn-session/gegn23wp98.pdf" target="_blank" rel="noopener">UNGEGN report (PDF)</a></li>
+        <li>Armenian national standard AST 393-2017 (mapping not public, not included): <a href="https://armstandard.am/en/standart/15369" target="_blank" rel="noopener">armstandard.am</a></li>
+      </ul>
+      <h4>Hübschmann-Meillet-Benveniste and comparisons</h4>
+      <ul class="srcs">
+        <li>Heinrich Hübschmann, <em>Armenische Grammatik</em>, Leipzig 1897; Antoine Meillet, <em>Altarmenisches Elementarbuch</em>, Heidelberg 1913.</li>
+        <li>Thomas T. Pedersen, <em>Transliteration of Non-Roman Scripts: Armenian</em>. <a href="https://transliteration.eki.ee/pdf/Armenian_2.0.pdf" target="_blank" rel="noopener">PDF</a></li>
+        <li><a href="https://en.wikipedia.org/wiki/Romanization_of_Armenian" target="_blank" rel="noopener">Romanization of Armenian</a>, Wikipedia</li>
+        <li>Changes in ISO 9985:2026 and ALA-LC 2022, as implemented in scattercode’s tetrak: <a href="https://github.com/scattercode/tetrak-translit/pull/8" target="_blank" rel="noopener">tetrak-translit #8</a>, <a href="https://github.com/scattercode/tetrak-translit/pull/9" target="_blank" rel="noopener">#9</a>, <a href="https://github.com/scattercode/tetrak/pull/21" target="_blank" rel="noopener">tetrak #21</a></li>
+      </ul>
+      <h4>Armeno-Turkish</h4>
+      <ul class="srcs">
+        <li>Hülya Çelik &amp; Ani Sargsyan, “Ermeni Harfli Türkçe Edebiyat Çalışmaları için Transkripsiyon Standartları Önerisi”, <em>Nesir</em> 3 (2022), 109–122. <a href="https://zenodo.org/records/7242241" target="_blank" rel="noopener">doi:10.5281/zenodo.7242241</a></li>
+        <li><a href="https://www.omniglot.com/writing/armenoturkish.htm" target="_blank" rel="noopener">Omniglot: Armeno-Turkish</a> · <a href="https://polytropy.com/the-armeno-turkish-alphabet/" target="_blank" rel="noopener">Polytropy: The Armeno-Turkish alphabet</a> · <a href="https://en.wiktionary.org/wiki/%D5%A8" target="_blank" rel="noopener">Wiktionary: ը</a> · <a href="https://tr.wikipedia.org/wiki/Ermeni_harfli_T%C3%BCrk%C3%A7e" target="_blank" rel="noopener">Ermeni harfli Türkçe</a> (tr) · <a href="https://en.wikipedia.org/wiki/Armeno-Turkish_alphabet" target="_blank" rel="noopener">Armeno-Turkish alphabet</a> (en)</li>
+      </ul>
+      <h4>Pronunciation and texts</h4>
+      <ul class="srcs">
+        <li>Jasmine Dum-Tragut, <em>Armenian: Modern Eastern Armenian</em>, Amsterdam: John Benjamins 2009 (pronunciation, schwa epenthesis)</li>
+        <li><a href="https://en.wikipedia.org/wiki/Help:IPA/Armenian" target="_blank" rel="noopener">Help:IPA/Armenian</a>, Wikipedia</li>
+        <li><a href="https://bible.armeniancathedral.org/" target="_blank" rel="noopener">Classical Armenian Bible</a> (1895 Bagratuni edition), for the examples</li>
+        <li><a href="https://en.wikipedia.org/wiki/ISO_9985" target="_blank" rel="noopener">ISO 9985</a>, Wikipedia</li>
+      </ul>
+      <p class="muted small" id="info-font"></p>
+    </section>
+
+
+    <section id="lib" class="card prose">
+      <h2 data-i18n="lib_h">Use it in code</h2>
+      <p data-i18n-html="lib_p_html"></p>
+      <h3 data-i18n="lib_browser">JavaScript (browser)</h3>
+<pre><code>&lt;script src="lib/js/armtranslit.js"&gt;&lt;/script&gt;
+&lt;script&gt;
+  ArmTranslit.armtranslit('alalc', 'Երևան');      // "Erevan"
+&lt;/script&gt;</code></pre>
+      <h3 data-i18n="lib_node">JavaScript (Node / ESM)</h3>
+<pre><code>const { armtranslit } = require('./lib/js/armtranslit.js');
+// or: import { armtranslit } from './lib/js/armtranslit.mjs';
+armtranslit('iso9985', 'Հայաստան');              // "Hayastan"</code></pre>
+      <h3 data-i18n="lib_py">Python</h3>
+<pre><code>from armtranslit import armtranslit
+armtranslit("alalc_ca", "Յովհաննէս")             # "Ḥovhannēs"
+
+# command line
+python -m armtranslit -s alalc "Երևան"
+python -m armtranslit --list</code></pre>
+      <h3 data-i18n="lib_custom">Custom scheme</h3>
+<pre><code>armtranslit({ map: { 'ա': 'a', 'բ': 'b' /* … */ },
+              rules: [{ match: 'ե', value: 'ye', when: { pos: 'initial' } }] },
+            'Երազ');</code></pre>
+      <p class="muted small" data-i18n-html="lib_export_html"></p>
+      <p class="muted small" id="lib-ids"></p>
+    </section>
+
+  </main>
+
+  <footer class="wrap foot muted small">
+    <span><span data-i18n-html="footer_html">Runs fully offline</span> · <a href="https://en.wikipedia.org/wiki/Romanization_of_Armenian" target="_blank" rel="noopener">Romanization of Armenian</a></span>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="lib/js/armtranslit.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/i18n-de.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>

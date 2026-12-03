@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "armtranslit"
+version = "1.1.0"
+description = "Armenian → Latin transliteration (ISO 9985, BGN/PCGN, ALA-LC, Hübschmann-Meillet and more)"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+keywords = ["armenian", "transliteration", "romanization"]
+
+[project.scripts]
+armtranslit = "armtranslit.__main__:main"
+
+[tool.setuptools.package-data]
+armtranslit = ["schemes.json"]

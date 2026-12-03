@@ -1,0 +1,11 @@
+{
+  "name": "armtranslit",
+  "version": "1.1.0",
+  "description": "Armenian → Latin transliteration (ISO 9985, BGN/PCGN, ALA-LC, Hübschmann-Meillet and more)",
+  "main": "armtranslit.js",
+  "module": "armtranslit.mjs",
+  "exports": { ".": { "import": "./armtranslit.mjs", "require": "./armtranslit.js" } },
+  "files": ["armtranslit.js", "armtranslit.mjs"],
+  "keywords": ["armenian", "transliteration", "romanization", "iso9985", "bgn", "ala-lc"],
+  "license": "MIT"
+}
