@@ -1,0 +1,2847 @@
+[
+ {
+  "scheme": "hmb",
+  "input": "Երևան",
+  "expected": "Erewan"
+ },
+ {
+  "scheme": "hmb",
+  "input": "Եղիշե Չարենց",
+  "expected": "Ełiše Čʿarencʿ"
+ },
+ {
+  "scheme": "hmb",
+  "input": "Յովհաննէս Թումանեան",
+  "expected": "Yovhannēs Tʿumanean"
+ },
+ {
+  "scheme": "hmb",
+  "input": "Իւր արիւն",
+  "expected": "Iwr ariwn"
+ },
+ {
+  "scheme": "hmb",
+  "input": "Աստուած",
+  "expected": "Astuac"
+ },
+ {
+  "scheme": "hmb",
+  "input": "ՀԱՅԱՍՏԱՆ",
+  "expected": "HAYASTAN"
+ },
+ {
+  "scheme": "hmb",
+  "input": "Սայաթ-Նովա",
+  "expected": "Sayatʿ-Nova"
+ },
+ {
+  "scheme": "hmb",
+  "input": "ինչո՞ւ",
+  "expected": "inčʿu"
+ },
+ {
+  "scheme": "hmb",
+  "input": "Ով",
+  "expected": "Ov"
+ },
+ {
+  "scheme": "hmb",
+  "input": "եմ",
+  "expected": "em"
+ },
+ {
+  "scheme": "hmb",
+  "input": "և",
+  "expected": "ew"
+ },
+ {
+  "scheme": "hmb",
+  "input": "ծառայ",
+  "expected": "caṙay"
+ },
+ {
+  "scheme": "hmb",
+  "input": "Նոյ",
+  "expected": "Noy"
+ },
+ {
+  "scheme": "hmb",
+  "input": "տհաճ",
+  "expected": "thač"
+ },
+ {
+  "scheme": "hmb",
+  "input": "կհ սհ",
+  "expected": "kh sh"
+ },
+ {
+  "scheme": "hmb",
+  "input": "Բարեւ՝ ինչպէ՞ս ես։",
+  "expected": "Barew, inčʿpēs es."
+ },
+ {
+  "scheme": "hmb",
+  "input": "ﬓ",
+  "expected": "mn"
+ },
+ {
+  "scheme": "hmb",
+  "input": "Առաւօտեան ժամին փոքրիկ ճամբորդը ձիով անցաւ գիւղի աղբիւրի մօտով։ Խաչատուրը զուարթ ծիծաղով պատմեց, թէ Ֆրանսիայից ցորեն եւ շաքար է բերել։ Յովհաննէս Թումանեանի «Անուշ»ը ջերմ սիրոյ ու լեռների երգ է։",
+  "expected": "Aṙawōtean žamin pʿokʿrik čambordə jiov ancʿaw giwłi ałbiwri mōtov. Xačʿaturə zuartʿ cicałov patmecʿ, tʿē Fransiayicʿ cʿoren ew šakʿar ē berel. Yovhannēs Tʿumaneani «Anuš»ə ǰerm siroy u leṙneri erg ē."
+ },
+ {
+  "scheme": "hmb",
+  "input": "Մի օր, առավոտյան ժամին, փոքրիկ ճամփորդը ձիով անցավ գյուղի աղբյուրի մոտով։ Խաչատուրը զվարթ ծիծաղով պատմեց, թե Ֆրանսիայից ցորեն և շաքար է բերել։ Ով Ստեփան",
+  "expected": "Mi ōr, aṙavotyan žamin, pʿokʿrik čampʿordə jiov ancʿav gyułi ałbyuri motov. Xačʿaturə zvartʿ cicałov patmecʿ, tʿe Fransiayicʿ cʿoren ew šakʿar ē berel. Ov Stepʿan"
+ },
+ {
+  "scheme": "hmb",
+  "input": "Ճանաչել զիմաստութիւն եւ զխրատ, իմանալ զբանս հանճարոյ։",
+  "expected": "Čanačʿel zimastutʿiwn ew zxrat, imanal zbans hančaroy."
+ },
+ {
+  "scheme": "hmb",
+  "input": "Մեր ճամփեն խավար, մեր ճամփեն գիշեր,\nՈւ մենք անհատնում\nԷն անլույս մըթնում\nԵրկա՜ր դարերով գընում ենք դեպ վեր\nՀայոց լեռներում,\nԴըժար լեռներում։\n\nՏանում ենք հընուց մեր գանձերն անգին,\nՄեր գանձերը ծով,\nԻնչ որ դարերով\nԵրկնել է, ծընել մեր խորունկ հոգին\nՀայոց լեռներում,\nԲարձըր լեռներում։",
+  "expected": "Mer čampʿen xavar, mer čampʿen gišer,\nU menkʿ anhatnum\nĒn anluys mətʿnum\nErkar darerov gənum enkʿ dep ver\nHayocʿ leṙnerum,\nDəžar leṙnerum.\n\nTanum enkʿ hənucʿ mer ganjern angin,\nMer ganjerə cov,\nInčʿ or darerov\nErknel ē, cənel mer xorunk hogin\nHayocʿ leṙnerum,\nBarjər leṙnerum."
+ },
+ {
+  "scheme": "hmb",
+  "input": "Մեր ճամփեն խաւար, մեր ճամփեն գիշեր,\nՈւ մենք անհատնում\nԷն անլոյս մըթնում\nԵրկա՜ր դարերով գընում ենք դէպ վեր\nՀայոց լեռներում,\nԴըժար լեռներում։\n\nՏանում ենք հընուց մեր գանձերն անգին,\nՄեր գանձերը ծով,\nԻնչ որ դարերով\nԵրկնել է, ծընել մեր խորունկ հոգին\nՀայոց լեռներում,\nԲարձըր լեռներում։",
+  "expected": "Mer čampʿen xawar, mer čampʿen gišer,\nU menkʿ anhatnum\nĒn anloys mətʿnum\nErkar darerov gənum enkʿ dēp ver\nHayocʿ leṙnerum,\nDəžar leṙnerum.\n\nTanum enkʿ hənucʿ mer ganjern angin,\nMer ganjerə cov,\nInčʿ or darerov\nErknel ē, cənel mer xorunk hogin\nHayocʿ leṙnerum,\nBarjər leṙnerum."
+ },
+ {
+  "scheme": "hmb",
+  "input": "Թէ ջըլապինդ մըշակն ի՛նչպէս կը փարի\nԻր կոր մաճին, կը պատռէ լանջն հողերուն։\nԵւ սահանքին տակ արփական շողերուն\nԻ՛նչպէս կ՚ըլլան լերկ ակօսները՝ բերրի։\nԹէ շիկագոյն ցորեանն ի՛նչպէս կալին մէջ\nԿը բըրգանայ, եւ աղորիք կը մռընչեն.\nԻ՛նչպէս կ՚յորդի քաղցած խըմորը տաշտէն,\nԶոր հուսկ կ՚եփեն գեղջուկ փուռին մէջ անշէջ։",
+  "expected": "Tʿē ǰəlapind məšakn inčʿpēs kə pʿari\nIr kor mačin, kə patṙē lanǰn hołerun.\nEw sahankʿin tak arpʿakan šołerun\nInčʿpēs k'əllan lerk akōsnerə, berri.\nTʿē šikagoyn cʿoreann inčʿpēs kalin mēǰ\nKə bərganay, ew ałorikʿ kə mṙənčʿen.\nInčʿpēs k'yordi kʿałcʿac xəmorə taštēn,\nZor husk k'epʿen gełǰuk pʿuṙin mēǰ anšēǰ."
+ },
+ {
+  "scheme": "hmb",
+  "input": "Մկրտիչ դպրոց գրքում երկնել մարտկոց Ստեփան սրտով շնորհ զբաղված գյուղ",
+  "expected": "Mkrtičʿ dprocʿ grkʿum erknel martkocʿ Stepʿan srtov šnorh zbałvac gyuł"
+ },
+ {
+  "scheme": "hmb",
+  "input": "վագր աստղ հայր դուստր սանր մարդ",
+  "expected": "vagr astł hayr dustr sanr mard"
+ },
+ {
+  "scheme": "hmb",
+  "input": "երգ մարդ եղբայր աղբյուր որդի ժողովուրդ անդամ օդ հոգի աղջիկ վերջ մեջ փորձ օձ դադար Հակոբ գորգ դարդ մերձ կամուրջ",
+  "expected": "erg mard ełbayr ałbyur ordi žołovurd andam ōd hogi ałǰik verǰ meǰ pʿorj ōj dadar Hakob gorg dard merj kamurǰ"
+ },
+ {
+  "scheme": "hmb",
+  "input": "Ռոբերտ Քոչարյան, Եղիազար Ընձակ Թովմաս Ոսկան ով ովքեր Գևորգ Եվգինե Չինար Ցողիկ Ռուբեն Մեր Հայրենիք Խաչատուր",
+  "expected": "Ṙobert Kʿočʿaryan, Ełiazar Ənjak Tʿovmas Oskan ov ovkʿer Geworg Evgine Čʿinar Cʿołik Ṙuben Mer Hayrenikʿ Xačʿatur"
+ },
+ {
+  "scheme": "hmb_dot",
+  "input": "Երևան",
+  "expected": "Erewan"
+ },
+ {
+  "scheme": "hmb_dot",
+  "input": "Եղիշե Չարենց",
+  "expected": "Ełiše Č̇arenċ"
+ },
+ {
+  "scheme": "hmb_dot",
+  "input": "Յովհաննէս Թումանեան",
+  "expected": "Yovhannēs Ṫumanean"
+ },
+ {
+  "scheme": "hmb_dot",
+  "input": "Իւր արիւն",
+  "expected": "Iwr ariwn"
+ },
+ {
+  "scheme": "hmb_dot",
+  "input": "Աստուած",
+  "expected": "Astuac"
+ },
+ {
+  "scheme": "hmb_dot",
+  "input": "ՀԱՅԱՍՏԱՆ",
+  "expected": "HAYASTAN"
+ },
+ {
+  "scheme": "hmb_dot",
+  "input": "Սայաթ-Նովա",
+  "expected": "Sayaṫ-Nova"
+ },
+ {
+  "scheme": "hmb_dot",
+  "input": "ինչո՞ւ",
+  "expected": "inč̇u"
+ },
+ {
+  "scheme": "hmb_dot",
+  "input": "Ով",
+  "expected": "Ov"
+ },
+ {
+  "scheme": "hmb_dot",
+  "input": "եմ",
+  "expected": "em"
+ },
+ {
+  "scheme": "hmb_dot",
+  "input": "և",
+  "expected": "ew"
+ },
+ {
+  "scheme": "hmb_dot",
+  "input": "ծառայ",
+  "expected": "car̄ay"
+ },
+ {
+  "scheme": "hmb_dot",
+  "input": "Նոյ",
+  "expected": "Noy"
+ },
+ {
+  "scheme": "hmb_dot",
+  "input": "տհաճ",
+  "expected": "thač"
+ },
+ {
+  "scheme": "hmb_dot",
+  "input": "կհ սհ",
+  "expected": "kh sh"
+ },
+ {
+  "scheme": "hmb_dot",
+  "input": "Բարեւ՝ ինչպէ՞ս ես։",
+  "expected": "Barew, inč̇pēs es."
+ },
+ {
+  "scheme": "hmb_dot",
+  "input": "ﬓ",
+  "expected": "mn"
+ },
+ {
+  "scheme": "hmb_dot",
+  "input": "Առաւօտեան ժամին փոքրիկ ճամբորդը ձիով անցաւ գիւղի աղբիւրի մօտով։ Խաչատուրը զուարթ ծիծաղով պատմեց, թէ Ֆրանսիայից ցորեն եւ շաքար է բերել։ Յովհաննէս Թումանեանի «Անուշ»ը ջերմ սիրոյ ու լեռների երգ է։",
+  "expected": "Ar̄awōtean žamin ṗok̇rik čambordə jiov anċaw giwłi ałbiwri mōtov. Xač̇aturə zuarṫ cicałov patmeċ, ṫē Fransiayiċ ċoren ew šak̇ar ē berel. Yovhannēs Ṫumaneani «Anuš»ə ǰerm siroy u ler̄neri erg ē."
+ },
+ {
+  "scheme": "hmb_dot",
+  "input": "Մի օր, առավոտյան ժամին, փոքրիկ ճամփորդը ձիով անցավ գյուղի աղբյուրի մոտով։ Խաչատուրը զվարթ ծիծաղով պատմեց, թե Ֆրանսիայից ցորեն և շաքար է բերել։ Ով Ստեփան",
+  "expected": "Mi ōr, ar̄avotyan žamin, ṗok̇rik čamṗordə jiov anċav gyułi ałbyuri motov. Xač̇aturə zvarṫ cicałov patmeċ, ṫe Fransiayiċ ċoren ew šak̇ar ē berel. Ov Steṗan"
+ },
+ {
+  "scheme": "hmb_dot",
+  "input": "Ճանաչել զիմաստութիւն եւ զխրատ, իմանալ զբանս հանճարոյ։",
+  "expected": "Čanač̇el zimastuṫiwn ew zxrat, imanal zbans hančaroy."
+ },
+ {
+  "scheme": "hmb_dot",
+  "input": "Մեր ճամփեն խավար, մեր ճամփեն գիշեր,\nՈւ մենք անհատնում\nԷն անլույս մըթնում\nԵրկա՜ր դարերով գընում ենք դեպ վեր\nՀայոց լեռներում,\nԴըժար լեռներում։\n\nՏանում ենք հընուց մեր գանձերն անգին,\nՄեր գանձերը ծով,\nԻնչ որ դարերով\nԵրկնել է, ծընել մեր խորունկ հոգին\nՀայոց լեռներում,\nԲարձըր լեռներում։",
+  "expected": "Mer čamṗen xavar, mer čamṗen gišer,\nU menk̇ anhatnum\nĒn anluys məṫnum\nErkar darerov gənum enk̇ dep ver\nHayoċ ler̄nerum,\nDəžar ler̄nerum.\n\nTanum enk̇ hənuċ mer ganjern angin,\nMer ganjerə cov,\nInč̇ or darerov\nErknel ē, cənel mer xorunk hogin\nHayoċ ler̄nerum,\nBarjər ler̄nerum."
+ },
+ {
+  "scheme": "hmb_dot",
+  "input": "Մեր ճամփեն խաւար, մեր ճամփեն գիշեր,\nՈւ մենք անհատնում\nԷն անլոյս մըթնում\nԵրկա՜ր դարերով գընում ենք դէպ վեր\nՀայոց լեռներում,\nԴըժար լեռներում։\n\nՏանում ենք հընուց մեր գանձերն անգին,\nՄեր գանձերը ծով,\nԻնչ որ դարերով\nԵրկնել է, ծընել մեր խորունկ հոգին\nՀայոց լեռներում,\nԲարձըր լեռներում։",
+  "expected": "Mer čamṗen xawar, mer čamṗen gišer,\nU menk̇ anhatnum\nĒn anloys məṫnum\nErkar darerov gənum enk̇ dēp ver\nHayoċ ler̄nerum,\nDəžar ler̄nerum.\n\nTanum enk̇ hənuċ mer ganjern angin,\nMer ganjerə cov,\nInč̇ or darerov\nErknel ē, cənel mer xorunk hogin\nHayoċ ler̄nerum,\nBarjər ler̄nerum."
+ },
+ {
+  "scheme": "hmb_dot",
+  "input": "Թէ ջըլապինդ մըշակն ի՛նչպէս կը փարի\nԻր կոր մաճին, կը պատռէ լանջն հողերուն։\nԵւ սահանքին տակ արփական շողերուն\nԻ՛նչպէս կ՚ըլլան լերկ ակօսները՝ բերրի։\nԹէ շիկագոյն ցորեանն ի՛նչպէս կալին մէջ\nԿը բըրգանայ, եւ աղորիք կը մռընչեն.\nԻ՛նչպէս կ՚յորդի քաղցած խըմորը տաշտէն,\nԶոր հուսկ կ՚եփեն գեղջուկ փուռին մէջ անշէջ։",
+  "expected": "Ṫē ǰəlapind məšakn inč̇pēs kə ṗari\nIr kor mačin, kə patr̄ē lanǰn hołerun.\nEw sahank̇in tak arṗakan šołerun\nInč̇pēs k'əllan lerk akōsnerə, berri.\nṪē šikagoyn ċoreann inč̇pēs kalin mēǰ\nKə bərganay, ew ałorik̇ kə mr̄ənč̇en.\nInč̇pēs k'yordi k̇ałċac xəmorə taštēn,\nZor husk k'eṗen gełǰuk ṗur̄in mēǰ anšēǰ."
+ },
+ {
+  "scheme": "hmb_dot",
+  "input": "Մկրտիչ դպրոց գրքում երկնել մարտկոց Ստեփան սրտով շնորհ զբաղված գյուղ",
+  "expected": "Mkrtič̇ dproċ grk̇um erknel martkoċ Steṗan srtov šnorh zbałvac gyuł"
+ },
+ {
+  "scheme": "hmb_dot",
+  "input": "վագր աստղ հայր դուստր սանր մարդ",
+  "expected": "vagr astł hayr dustr sanr mard"
+ },
+ {
+  "scheme": "hmb_dot",
+  "input": "երգ մարդ եղբայր աղբյուր որդի ժողովուրդ անդամ օդ հոգի աղջիկ վերջ մեջ փորձ օձ դադար Հակոբ գորգ դարդ մերձ կամուրջ",
+  "expected": "erg mard ełbayr ałbyur ordi žołovurd andam ōd hogi ałǰik verǰ meǰ ṗorj ōj dadar Hakob gorg dard merj kamurǰ"
+ },
+ {
+  "scheme": "hmb_dot",
+  "input": "Ռոբերտ Քոչարյան, Եղիազար Ընձակ Թովմաս Ոսկան ով ովքեր Գևորգ Եվգինե Չինար Ցողիկ Ռուբեն Մեր Հայրենիք Խաչատուր",
+  "expected": "R̄obert K̇oč̇aryan, Ełiazar Ənjak Ṫovmas Oskan ov ovk̇er Geworg Evgine Č̇inar Ċołik R̄uben Mer Hayrenik̇ Xač̇atur"
+ },
+ {
+  "scheme": "hmb_comma",
+  "input": "Երևան",
+  "expected": "Erewan"
+ },
+ {
+  "scheme": "hmb_comma",
+  "input": "Եղիշե Չարենց",
+  "expected": "Ełiše Č̔arenc̔"
+ },
+ {
+  "scheme": "hmb_comma",
+  "input": "Յովհաննէս Թումանեան",
+  "expected": "Yovhannēs T̔umanean"
+ },
+ {
+  "scheme": "hmb_comma",
+  "input": "Իւր արիւն",
+  "expected": "Iwr ariwn"
+ },
+ {
+  "scheme": "hmb_comma",
+  "input": "Աստուած",
+  "expected": "Astuac"
+ },
+ {
+  "scheme": "hmb_comma",
+  "input": "ՀԱՅԱՍՏԱՆ",
+  "expected": "HAYASTAN"
+ },
+ {
+  "scheme": "hmb_comma",
+  "input": "Սայաթ-Նովա",
+  "expected": "Sayat̔-Nova"
+ },
+ {
+  "scheme": "hmb_comma",
+  "input": "ինչո՞ւ",
+  "expected": "inč̔u"
+ },
+ {
+  "scheme": "hmb_comma",
+  "input": "Ով",
+  "expected": "Ov"
+ },
+ {
+  "scheme": "hmb_comma",
+  "input": "եմ",
+  "expected": "em"
+ },
+ {
+  "scheme": "hmb_comma",
+  "input": "և",
+  "expected": "ew"
+ },
+ {
+  "scheme": "hmb_comma",
+  "input": "ծառայ",
+  "expected": "car̄ay"
+ },
+ {
+  "scheme": "hmb_comma",
+  "input": "Նոյ",
+  "expected": "Noy"
+ },
+ {
+  "scheme": "hmb_comma",
+  "input": "տհաճ",
+  "expected": "thač"
+ },
+ {
+  "scheme": "hmb_comma",
+  "input": "կհ սհ",
+  "expected": "kh sh"
+ },
+ {
+  "scheme": "hmb_comma",
+  "input": "Բարեւ՝ ինչպէ՞ս ես։",
+  "expected": "Barew, inč̔pēs es."
+ },
+ {
+  "scheme": "hmb_comma",
+  "input": "ﬓ",
+  "expected": "mn"
+ },
+ {
+  "scheme": "hmb_comma",
+  "input": "Առաւօտեան ժամին փոքրիկ ճամբորդը ձիով անցաւ գիւղի աղբիւրի մօտով։ Խաչատուրը զուարթ ծիծաղով պատմեց, թէ Ֆրանսիայից ցորեն եւ շաքար է բերել։ Յովհաննէս Թումանեանի «Անուշ»ը ջերմ սիրոյ ու լեռների երգ է։",
+  "expected": "Ar̄awōtean žamin p̔ok̔rik čambordə jiov anc̔aw giwłi ałbiwri mōtov. Xač̔aturə zuart̔ cicałov patmec̔, t̔ē Fransiayic̔ c̔oren ew šak̔ar ē berel. Yovhannēs T̔umaneani «Anuš»ə ǰerm siroy u ler̄neri erg ē."
+ },
+ {
+  "scheme": "hmb_comma",
+  "input": "Մի օր, առավոտյան ժամին, փոքրիկ ճամփորդը ձիով անցավ գյուղի աղբյուրի մոտով։ Խաչատուրը զվարթ ծիծաղով պատմեց, թե Ֆրանսիայից ցորեն և շաքար է բերել։ Ով Ստեփան",
+  "expected": "Mi ōr, ar̄avotyan žamin, p̔ok̔rik čamp̔ordə jiov anc̔av gyułi ałbyuri motov. Xač̔aturə zvart̔ cicałov patmec̔, t̔e Fransiayic̔ c̔oren ew šak̔ar ē berel. Ov Step̔an"
+ },
+ {
+  "scheme": "hmb_comma",
+  "input": "Ճանաչել զիմաստութիւն եւ զխրատ, իմանալ զբանս հանճարոյ։",
+  "expected": "Čanač̔el zimastut̔iwn ew zxrat, imanal zbans hančaroy."
+ },
+ {
+  "scheme": "hmb_comma",
+  "input": "Մեր ճամփեն խավար, մեր ճամփեն գիշեր,\nՈւ մենք անհատնում\nԷն անլույս մըթնում\nԵրկա՜ր դարերով գընում ենք դեպ վեր\nՀայոց լեռներում,\nԴըժար լեռներում։\n\nՏանում ենք հընուց մեր գանձերն անգին,\nՄեր գանձերը ծով,\nԻնչ որ դարերով\nԵրկնել է, ծընել մեր խորունկ հոգին\nՀայոց լեռներում,\nԲարձըր լեռներում։",
+  "expected": "Mer čamp̔en xavar, mer čamp̔en gišer,\nU menk̔ anhatnum\nĒn anluys mət̔num\nErkar darerov gənum enk̔ dep ver\nHayoc̔ ler̄nerum,\nDəžar ler̄nerum.\n\nTanum enk̔ hənuc̔ mer ganjern angin,\nMer ganjerə cov,\nInč̔ or darerov\nErknel ē, cənel mer xorunk hogin\nHayoc̔ ler̄nerum,\nBarjər ler̄nerum."
+ },
+ {
+  "scheme": "hmb_comma",
+  "input": "Մեր ճամփեն խաւար, մեր ճամփեն գիշեր,\nՈւ մենք անհատնում\nԷն անլոյս մըթնում\nԵրկա՜ր դարերով գընում ենք դէպ վեր\nՀայոց լեռներում,\nԴըժար լեռներում։\n\nՏանում ենք հընուց մեր գանձերն անգին,\nՄեր գանձերը ծով,\nԻնչ որ դարերով\nԵրկնել է, ծընել մեր խորունկ հոգին\nՀայոց լեռներում,\nԲարձըր լեռներում։",
+  "expected": "Mer čamp̔en xawar, mer čamp̔en gišer,\nU menk̔ anhatnum\nĒn anloys mət̔num\nErkar darerov gənum enk̔ dēp ver\nHayoc̔ ler̄nerum,\nDəžar ler̄nerum.\n\nTanum enk̔ hənuc̔ mer ganjern angin,\nMer ganjerə cov,\nInč̔ or darerov\nErknel ē, cənel mer xorunk hogin\nHayoc̔ ler̄nerum,\nBarjər ler̄nerum."
+ },
+ {
+  "scheme": "hmb_comma",
+  "input": "Թէ ջըլապինդ մըշակն ի՛նչպէս կը փարի\nԻր կոր մաճին, կը պատռէ լանջն հողերուն։\nԵւ սահանքին տակ արփական շողերուն\nԻ՛նչպէս կ՚ըլլան լերկ ակօսները՝ բերրի։\nԹէ շիկագոյն ցորեանն ի՛նչպէս կալին մէջ\nԿը բըրգանայ, եւ աղորիք կը մռընչեն.\nԻ՛նչպէս կ՚յորդի քաղցած խըմորը տաշտէն,\nԶոր հուսկ կ՚եփեն գեղջուկ փուռին մէջ անշէջ։",
+  "expected": "T̔ē ǰəlapind məšakn inč̔pēs kə p̔ari\nIr kor mačin, kə patr̄ē lanǰn hołerun.\nEw sahank̔in tak arp̔akan šołerun\nInč̔pēs k'əllan lerk akōsnerə, berri.\nT̔ē šikagoyn c̔oreann inč̔pēs kalin mēǰ\nKə bərganay, ew ałorik̔ kə mr̄ənč̔en.\nInč̔pēs k'yordi k̔ałc̔ac xəmorə taštēn,\nZor husk k'ep̔en gełǰuk p̔ur̄in mēǰ anšēǰ."
+ },
+ {
+  "scheme": "hmb_comma",
+  "input": "Մկրտիչ դպրոց գրքում երկնել մարտկոց Ստեփան սրտով շնորհ զբաղված գյուղ",
+  "expected": "Mkrtič̔ dproc̔ grk̔um erknel martkoc̔ Step̔an srtov šnorh zbałvac gyuł"
+ },
+ {
+  "scheme": "hmb_comma",
+  "input": "վագր աստղ հայր դուստր սանր մարդ",
+  "expected": "vagr astł hayr dustr sanr mard"
+ },
+ {
+  "scheme": "hmb_comma",
+  "input": "երգ մարդ եղբայր աղբյուր որդի ժողովուրդ անդամ օդ հոգի աղջիկ վերջ մեջ փորձ օձ դադար Հակոբ գորգ դարդ մերձ կամուրջ",
+  "expected": "erg mard ełbayr ałbyur ordi žołovurd andam ōd hogi ałǰik verǰ meǰ p̔orj ōj dadar Hakob gorg dard merj kamurǰ"
+ },
+ {
+  "scheme": "hmb_comma",
+  "input": "Ռոբերտ Քոչարյան, Եղիազար Ընձակ Թովմաս Ոսկան ով ովքեր Գևորգ Եվգինե Չինար Ցողիկ Ռուբեն Մեր Հայրենիք Խաչատուր",
+  "expected": "R̄obert K̔oč̔aryan, Ełiazar Ənjak T̔ovmas Oskan ov ovk̔er Geworg Evgine Č̔inar C̔ołik R̄uben Mer Hayrenik̔ Xač̔atur"
+ },
+ {
+  "scheme": "iso9985",
+  "input": "Երևան",
+  "expected": "Erewan"
+ },
+ {
+  "scheme": "iso9985",
+  "input": "Եղիշե Չարենց",
+  "expected": "Eġiše Čarencʼ"
+ },
+ {
+  "scheme": "iso9985",
+  "input": "Յովհաննէս Թումանեան",
+  "expected": "Yovhannēs Tʼowmanean"
+ },
+ {
+  "scheme": "iso9985",
+  "input": "Իւր արիւն",
+  "expected": "Iwr ariwn"
+ },
+ {
+  "scheme": "iso9985",
+  "input": "Աստուած",
+  "expected": "Astowaç"
+ },
+ {
+  "scheme": "iso9985",
+  "input": "ՀԱՅԱՍՏԱՆ",
+  "expected": "HAYASTAN"
+ },
+ {
+  "scheme": "iso9985",
+  "input": "Սայաթ-Նովա",
+  "expected": "Sayatʼ-Nova"
+ },
+ {
+  "scheme": "iso9985",
+  "input": "ինչո՞ւ",
+  "expected": "inčow"
+ },
+ {
+  "scheme": "iso9985",
+  "input": "Ով",
+  "expected": "Ov"
+ },
+ {
+  "scheme": "iso9985",
+  "input": "եմ",
+  "expected": "em"
+ },
+ {
+  "scheme": "iso9985",
+  "input": "և",
+  "expected": "ew"
+ },
+ {
+  "scheme": "iso9985",
+  "input": "ծառայ",
+  "expected": "çaṙay"
+ },
+ {
+  "scheme": "iso9985",
+  "input": "Նոյ",
+  "expected": "Noy"
+ },
+ {
+  "scheme": "iso9985",
+  "input": "տհաճ",
+  "expected": "thač̣"
+ },
+ {
+  "scheme": "iso9985",
+  "input": "կհ սհ",
+  "expected": "kh sh"
+ },
+ {
+  "scheme": "iso9985",
+  "input": "Բարեւ՝ ինչպէ՞ս ես։",
+  "expected": "Barew, inčpēs es."
+ },
+ {
+  "scheme": "iso9985",
+  "input": "ﬓ",
+  "expected": "mn"
+ },
+ {
+  "scheme": "iso9985",
+  "input": "Առաւօտեան ժամին փոքրիկ ճամբորդը ձիով անցաւ գիւղի աղբիւրի մօտով։ Խաչատուրը զուարթ ծիծաղով պատմեց, թէ Ֆրանսիայից ցորեն եւ շաքար է բերել։ Յովհաննէս Թումանեանի «Անուշ»ը ջերմ սիրոյ ու լեռների երգ է։",
+  "expected": "Aṙawòtean žamin pʼokʼrik č̣ambordë jiov ancʼaw giwġi aġbiwri mòtov. Xačatowrë zowartʼ çiçaġov patmecʼ, tʼē Fransiayicʼ cʼoren ew šakʼar ē berel. Yovhannēs Tʼowmaneani «Anowš»ë ǰerm siroy ow leṙneri erg ē."
+ },
+ {
+  "scheme": "iso9985",
+  "input": "Մի օր, առավոտյան ժամին, փոքրիկ ճամփորդը ձիով անցավ գյուղի աղբյուրի մոտով։ Խաչատուրը զվարթ ծիծաղով պատմեց, թե Ֆրանսիայից ցորեն և շաքար է բերել։ Ով Ստեփան",
+  "expected": "Mi òr, aṙavotyan žamin, pʼokʼrik č̣ampʼordë jiov ancʼav gyowġi aġbyowri motov. Xačatowrë zvartʼ çiçaġov patmecʼ, tʼe Fransiayicʼ cʼoren ew šakʼar ē berel. Ov Stepʼan"
+ },
+ {
+  "scheme": "iso9985",
+  "input": "Ճանաչել զիմաստութիւն եւ զխրատ, իմանալ զբանս հանճարոյ։",
+  "expected": "Č̣anačel zimastowtʼiwn ew zxrat, imanal zbans hanč̣aroy."
+ },
+ {
+  "scheme": "iso9985",
+  "input": "Մեր ճամփեն խավար, մեր ճամփեն գիշեր,\nՈւ մենք անհատնում\nԷն անլույս մըթնում\nԵրկա՜ր դարերով գընում ենք դեպ վեր\nՀայոց լեռներում,\nԴըժար լեռներում։\n\nՏանում ենք հընուց մեր գանձերն անգին,\nՄեր գանձերը ծով,\nԻնչ որ դարերով\nԵրկնել է, ծընել մեր խորունկ հոգին\nՀայոց լեռներում,\nԲարձըր լեռներում։",
+  "expected": "Mer č̣ampʼen xavar, mer č̣ampʼen gišer,\nOw menkʼ anhatnowm\nĒn anlowys mëtʼnowm\nErkar darerov gënowm enkʼ dep ver\nHayocʼ leṙnerowm,\nDëžar leṙnerowm.\n\nTanowm enkʼ hënowcʼ mer ganjern angin,\nMer ganjerë çov,\nInč or darerov\nErknel ē, çënel mer xorownk hogin\nHayocʼ leṙnerowm,\nBarjër leṙnerowm."
+ },
+ {
+  "scheme": "iso9985",
+  "input": "Մեր ճամփեն խաւար, մեր ճամփեն գիշեր,\nՈւ մենք անհատնում\nԷն անլոյս մըթնում\nԵրկա՜ր դարերով գընում ենք դէպ վեր\nՀայոց լեռներում,\nԴըժար լեռներում։\n\nՏանում ենք հընուց մեր գանձերն անգին,\nՄեր գանձերը ծով,\nԻնչ որ դարերով\nԵրկնել է, ծընել մեր խորունկ հոգին\nՀայոց լեռներում,\nԲարձըր լեռներում։",
+  "expected": "Mer č̣ampʼen xawar, mer č̣ampʼen gišer,\nOw menkʼ anhatnowm\nĒn anloys mëtʼnowm\nErkar darerov gënowm enkʼ dēp ver\nHayocʼ leṙnerowm,\nDëžar leṙnerowm.\n\nTanowm enkʼ hënowcʼ mer ganjern angin,\nMer ganjerë çov,\nInč or darerov\nErknel ē, çënel mer xorownk hogin\nHayocʼ leṙnerowm,\nBarjër leṙnerowm."
+ },
+ {
+  "scheme": "iso9985",
+  "input": "Թէ ջըլապինդ մըշակն ի՛նչպէս կը փարի\nԻր կոր մաճին, կը պատռէ լանջն հողերուն։\nԵւ սահանքին տակ արփական շողերուն\nԻ՛նչպէս կ՚ըլլան լերկ ակօսները՝ բերրի։\nԹէ շիկագոյն ցորեանն ի՛նչպէս կալին մէջ\nԿը բըրգանայ, եւ աղորիք կը մռընչեն.\nԻ՛նչպէս կ՚յորդի քաղցած խըմորը տաշտէն,\nԶոր հուսկ կ՚եփեն գեղջուկ փուռին մէջ անշէջ։",
+  "expected": "Tʼē ǰëlapind mëšakn inčpēs kë pʼari\nIr kor mač̣in, kë patṙē lanǰn hoġerown.\nEw sahankʼin tak arpʼakan šoġerown\nInčpēs k'ëllan lerk akòsnerë, berri.\nTʼē šikagoyn cʼoreann inčpēs kalin mēǰ\nKë bërganay, ew aġorikʼ kë mṙënčen.\nInčpēs k'yordi kʼaġcʼaç xëmorë taštēn,\nZor howsk k'epʼen geġǰowk pʼowṙin mēǰ anšēǰ."
+ },
+ {
+  "scheme": "iso9985",
+  "input": "Մկրտիչ դպրոց գրքում երկնել մարտկոց Ստեփան սրտով շնորհ զբաղված գյուղ",
+  "expected": "Mkrtič dprocʼ grkʼowm erknel martkocʼ Stepʼan srtov šnorh zbaġvaç gyowġ"
+ },
+ {
+  "scheme": "iso9985",
+  "input": "վագր աստղ հայր դուստր սանր մարդ",
+  "expected": "vagr astġ hayr dowstr sanr mard"
+ },
+ {
+  "scheme": "iso9985",
+  "input": "երգ մարդ եղբայր աղբյուր որդի ժողովուրդ անդամ օդ հոգի աղջիկ վերջ մեջ փորձ օձ դադար Հակոբ գորգ դարդ մերձ կամուրջ",
+  "expected": "erg mard eġbayr aġbyowr ordi žoġovowrd andam òd hogi aġǰik verǰ meǰ pʼorj òj dadar Hakob gorg dard merj kamowrǰ"
+ },
+ {
+  "scheme": "iso9985",
+  "input": "Ռոբերտ Քոչարյան, Եղիազար Ընձակ Թովմաս Ոսկան ով ովքեր Գևորգ Եվգինե Չինար Ցողիկ Ռուբեն Մեր Հայրենիք Խաչատուր",
+  "expected": "Ṙobert Kʼočaryan, Eġiazar Ënjak Tʼovmas Oskan ov ovkʼer Geworg Evgine Činar Cʼoġik Ṙowben Mer Hayrenikʼ Xačatowr"
+ },
+ {
+  "scheme": "bgn",
+  "input": "Երևան",
+  "expected": "Yerevan"
+ },
+ {
+  "scheme": "bgn",
+  "input": "Եղիշե Չարենց",
+  "expected": "Yeghishe Chʼarentsʼ"
+ },
+ {
+  "scheme": "bgn",
+  "input": "Յովհաննէս Թումանեան",
+  "expected": "Yovhannes Tʼumanean"
+ },
+ {
+  "scheme": "bgn",
+  "input": "Իւր արիւն",
+  "expected": "Iwr ariwn"
+ },
+ {
+  "scheme": "bgn",
+  "input": "Աստուած",
+  "expected": "Astuats"
+ },
+ {
+  "scheme": "bgn",
+  "input": "ՀԱՅԱՍՏԱՆ",
+  "expected": "HAYASTAN"
+ },
+ {
+  "scheme": "bgn",
+  "input": "Սայաթ-Նովա",
+  "expected": "Sayatʼ-Nova"
+ },
+ {
+  "scheme": "bgn",
+  "input": "ինչո՞ւ",
+  "expected": "inchʼu"
+ },
+ {
+  "scheme": "bgn",
+  "input": "Ով",
+  "expected": "Ov"
+ },
+ {
+  "scheme": "bgn",
+  "input": "եմ",
+  "expected": "yem"
+ },
+ {
+  "scheme": "bgn",
+  "input": "և",
+  "expected": "yev"
+ },
+ {
+  "scheme": "bgn",
+  "input": "ծառայ",
+  "expected": "tsarray"
+ },
+ {
+  "scheme": "bgn",
+  "input": "Նոյ",
+  "expected": "Noy"
+ },
+ {
+  "scheme": "bgn",
+  "input": "տհաճ",
+  "expected": "thach"
+ },
+ {
+  "scheme": "bgn",
+  "input": "կհ սհ",
+  "expected": "kh sh"
+ },
+ {
+  "scheme": "bgn",
+  "input": "Բարեւ՝ ինչպէ՞ս ես։",
+  "expected": "Barew, inchʼpes yes."
+ },
+ {
+  "scheme": "bgn",
+  "input": "ﬓ",
+  "expected": "mn"
+ },
+ {
+  "scheme": "bgn",
+  "input": "Առաւօտեան ժամին փոքրիկ ճամբորդը ձիով անցաւ գիւղի աղբիւրի մօտով։ Խաչատուրը զուարթ ծիծաղով պատմեց, թէ Ֆրանսիայից ցորեն եւ շաքար է բերել։ Յովհաննէս Թումանեանի «Անուշ»ը ջերմ սիրոյ ու լեռների երգ է։",
+  "expected": "Arrawotean zhamin pʼokʼrik chambordy dziov antsʼaw giwghi aghbiwri motov. Khachʼatury zuartʼ tsitsaghov patmetsʼ, tʼe Fransiayitsʼ tsʼoren yew shakʼar e berel. Yovhannes Tʼumaneani «Anush»y jerm siroy u lerrneri yerg e."
+ },
+ {
+  "scheme": "bgn",
+  "input": "Մի օր, առավոտյան ժամին, փոքրիկ ճամփորդը ձիով անցավ գյուղի աղբյուրի մոտով։ Խաչատուրը զվարթ ծիծաղով պատմեց, թե Ֆրանսիայից ցորեն և շաքար է բերել։ Ով Ստեփան",
+  "expected": "Mi or, arravotyan zhamin, pʼokʼrik champʼordy dziov antsʼav gyughi aghbyuri motov. Khachʼatury zvartʼ tsitsaghov patmetsʼ, tʼe Fransiayitsʼ tsʼoren yev shakʼar e berel. Ov Stepʼan"
+ },
+ {
+  "scheme": "bgn",
+  "input": "Ճանաչել զիմաստութիւն եւ զխրատ, իմանալ զբանս հանճարոյ։",
+  "expected": "Chanachʼel zimastutʼiwn yew zkhrat, imanal zbans hancharoy."
+ },
+ {
+  "scheme": "bgn",
+  "input": "Մեր ճամփեն խավար, մեր ճամփեն գիշեր,\nՈւ մենք անհատնում\nԷն անլույս մըթնում\nԵրկա՜ր դարերով գընում ենք դեպ վեր\nՀայոց լեռներում,\nԴըժար լեռներում։\n\nՏանում ենք հընուց մեր գանձերն անգին,\nՄեր գանձերը ծով,\nԻնչ որ դարերով\nԵրկնել է, ծընել մեր խորունկ հոգին\nՀայոց լեռներում,\nԲարձըր լեռներում։",
+  "expected": "Mer champʼen khavar, mer champʼen gisher,\nU menkʼ anhatnum\nEn anluys mytʼnum\nYerkar darerov gynum yenkʼ dep ver\nHayotsʼ lerrnerum,\nDyzhar lerrnerum.\n\nTanum yenkʼ hynutsʼ mer gandzern angin,\nMer gandzery tsov,\nInchʼ vor darerov\nYerknel e, tsynel mer khorunk hogin\nHayotsʼ lerrnerum,\nBardzyr lerrnerum."
+ },
+ {
+  "scheme": "bgn",
+  "input": "Մեր ճամփեն խաւար, մեր ճամփեն գիշեր,\nՈւ մենք անհատնում\nԷն անլոյս մըթնում\nԵրկա՜ր դարերով գընում ենք դէպ վեր\nՀայոց լեռներում,\nԴըժար լեռներում։\n\nՏանում ենք հընուց մեր գանձերն անգին,\nՄեր գանձերը ծով,\nԻնչ որ դարերով\nԵրկնել է, ծընել մեր խորունկ հոգին\nՀայոց լեռներում,\nԲարձըր լեռներում։",
+  "expected": "Mer champʼen khawar, mer champʼen gisher,\nU menkʼ anhatnum\nEn anloys mytʼnum\nYerkar darerov gynum yenkʼ dep ver\nHayotsʼ lerrnerum,\nDyzhar lerrnerum.\n\nTanum yenkʼ hynutsʼ mer gandzern angin,\nMer gandzery tsov,\nInchʼ vor darerov\nYerknel e, tsynel mer khorunk hogin\nHayotsʼ lerrnerum,\nBardzyr lerrnerum."
+ },
+ {
+  "scheme": "bgn",
+  "input": "Թէ ջըլապինդ մըշակն ի՛նչպէս կը փարի\nԻր կոր մաճին, կը պատռէ լանջն հողերուն։\nԵւ սահանքին տակ արփական շողերուն\nԻ՛նչպէս կ՚ըլլան լերկ ակօսները՝ բերրի։\nԹէ շիկագոյն ցորեանն ի՛նչպէս կալին մէջ\nԿը բըրգանայ, եւ աղորիք կը մռընչեն.\nԻ՛նչպէս կ՚յորդի քաղցած խըմորը տաշտէն,\nԶոր հուսկ կ՚եփեն գեղջուկ փուռին մէջ անշէջ։",
+  "expected": "Tʼe jylapind myshakn inchʼpes ky pʼari\nIr kor machin, ky patrre lanjn hogherun.\nYew sahankʼin tak arpʼakan shogherun\nInchʼpes k'yllan lerk akosnery, berri.\nTʼe shikagoyn tsʼoreann inchʼpes kalin mej\nKy byrganay, yew aghorikʼ ky mrrynchʼen.\nInchʼpes k'yordi kʼaghtsʼats khymory tashten,\nZor husk k'yepʼen geghjuk pʼurrin mej anshej."
+ },
+ {
+  "scheme": "bgn",
+  "input": "Մկրտիչ դպրոց գրքում երկնել մարտկոց Ստեփան սրտով շնորհ զբաղված գյուղ",
+  "expected": "Mkrtichʼ dprotsʼ grkʼum yerknel martkotsʼ Stepʼan srtov shnorh zbaghvats gyugh"
+ },
+ {
+  "scheme": "bgn",
+  "input": "վագր աստղ հայր դուստր սանր մարդ",
+  "expected": "vagr astgh hayr dustr sanr mard"
+ },
+ {
+  "scheme": "bgn",
+  "input": "երգ մարդ եղբայր աղբյուր որդի ժողովուրդ անդամ օդ հոգի աղջիկ վերջ մեջ փորձ օձ դադար Հակոբ գորգ դարդ մերձ կամուրջ",
+  "expected": "yerg mard yeghbayr aghbyur vordi zhoghovurd andam od hogi aghjik verj mej pʼordz odz dadar Hakob gorg dard merdz kamurj"
+ },
+ {
+  "scheme": "bgn",
+  "input": "Ռոբերտ Քոչարյան, Եղիազար Ընձակ Թովմաս Ոսկան ով ովքեր Գևորգ Եվգինե Չինար Ցողիկ Ռուբեն Մեր Հայրենիք Խաչատուր",
+  "expected": "Rrobert Kʼochʼaryan, Yeghiazar Yndzak Tʼovmas Voskan ov vovkʼer Gevorg Yevgine Chʼinar Tsʼoghik Rruben Mer Hayrenikʼ Khachʼatur"
+ },
+ {
+  "scheme": "alalc",
+  "input": "Երևան",
+  "expected": "Erevan"
+ },
+ {
+  "scheme": "alalc",
+  "input": "Եղիշե Չարենց",
+  "expected": "Eghishe Chʻarentsʻ"
+ },
+ {
+  "scheme": "alalc",
+  "input": "Յովհաննէս Թումանեան",
+  "expected": "Yovhannēs Tʻumanean"
+ },
+ {
+  "scheme": "alalc",
+  "input": "Իւր արիւն",
+  "expected": "Iwr ariwn"
+ },
+ {
+  "scheme": "alalc",
+  "input": "Աստուած",
+  "expected": "Astuats"
+ },
+ {
+  "scheme": "alalc",
+  "input": "ՀԱՅԱՍՏԱՆ",
+  "expected": "HAYASTAN"
+ },
+ {
+  "scheme": "alalc",
+  "input": "Սայաթ-Նովա",
+  "expected": "Sayatʻ-Nova"
+ },
+ {
+  "scheme": "alalc",
+  "input": "ինչո՞ւ",
+  "expected": "inchʻu"
+ },
+ {
+  "scheme": "alalc",
+  "input": "Ով",
+  "expected": "Ov"
+ },
+ {
+  "scheme": "alalc",
+  "input": "եմ",
+  "expected": "em"
+ },
+ {
+  "scheme": "alalc",
+  "input": "և",
+  "expected": "ev"
+ },
+ {
+  "scheme": "alalc",
+  "input": "ծառայ",
+  "expected": "tsaṛay"
+ },
+ {
+  "scheme": "alalc",
+  "input": "Նոյ",
+  "expected": "Noy"
+ },
+ {
+  "scheme": "alalc",
+  "input": "տհաճ",
+  "expected": "thach"
+ },
+ {
+  "scheme": "alalc",
+  "input": "կհ սհ",
+  "expected": "kʹh sʹh"
+ },
+ {
+  "scheme": "alalc",
+  "input": "Բարեւ՝ ինչպէ՞ս ես։",
+  "expected": "Barew, inchʻpēs es."
+ },
+ {
+  "scheme": "alalc",
+  "input": "ﬓ",
+  "expected": "mn"
+ },
+ {
+  "scheme": "alalc",
+  "input": "Առաւօտեան ժամին փոքրիկ ճամբորդը ձիով անցաւ գիւղի աղբիւրի մօտով։ Խաչատուրը զուարթ ծիծաղով պատմեց, թէ Ֆրանսիայից ցորեն եւ շաքար է բերել։ Յովհաննէս Թումանեանի «Անուշ»ը ջերմ սիրոյ ու լեռների երգ է։",
+  "expected": "Aṛawōtean zhamin pʻokʻrik chambordě dziov antsʻaw giwghi aghbiwri mōtov. Khachʻaturě zuartʻ tsitsaghov patmetsʻ, tʻē Fransiayitsʻ tsʻoren ew shakʻar ē berel. Yovhannēs Tʻumaneani “Anush”ě jerm siroy u leṛneri erg ē."
+ },
+ {
+  "scheme": "alalc",
+  "input": "Մի օր, առավոտյան ժամին, փոքրիկ ճամփորդը ձիով անցավ գյուղի աղբյուրի մոտով։ Խաչատուրը զվարթ ծիծաղով պատմեց, թե Ֆրանսիայից ցորեն և շաքար է բերել։ Ով Ստեփան",
+  "expected": "Mi ōr, aṛavotyan zhamin, pʻokʻrik champʻordě dziov antsʻav gyughi aghbyuri motov. Khachʻaturě zvartʻ tsitsaghov patmetsʻ, tʻe Fransiayitsʻ tsʻoren ev shakʻar ē berel. Ov Stepʻan"
+ },
+ {
+  "scheme": "alalc",
+  "input": "Ճանաչել զիմաստութիւն եւ զխրատ, իմանալ զբանս հանճարոյ։",
+  "expected": "Chanachʻel zimastutʻiwn ew zkhrat, imanal zbans hancharoy."
+ },
+ {
+  "scheme": "alalc",
+  "input": "Մեր ճամփեն խավար, մեր ճամփեն գիշեր,\nՈւ մենք անհատնում\nԷն անլույս մըթնում\nԵրկա՜ր դարերով գընում ենք դեպ վեր\nՀայոց լեռներում,\nԴըժար լեռներում։\n\nՏանում ենք հընուց մեր գանձերն անգին,\nՄեր գանձերը ծով,\nԻնչ որ դարերով\nԵրկնել է, ծընել մեր խորունկ հոգին\nՀայոց լեռներում,\nԲարձըր լեռներում։",
+  "expected": "Mer champʻen khavar, mer champʻen gisher,\nU menkʻ anhatnum\nĒn anluys mětʻnum\nErkar darerov gěnum enkʻ dep ver\nHayotsʻ leṛnerum,\nDězhar leṛnerum.\n\nTanum enkʻ hěnutsʻ mer gandzern angin,\nMer gandzerě tsov,\nInchʻ or darerov\nErknel ē, tsěnel mer khorunk hogin\nHayotsʻ leṛnerum,\nBardzěr leṛnerum."
+ },
+ {
+  "scheme": "alalc",
+  "input": "Մեր ճամփեն խաւար, մեր ճամփեն գիշեր,\nՈւ մենք անհատնում\nԷն անլոյս մըթնում\nԵրկա՜ր դարերով գընում ենք դէպ վեր\nՀայոց լեռներում,\nԴըժար լեռներում։\n\nՏանում ենք հընուց մեր գանձերն անգին,\nՄեր գանձերը ծով,\nԻնչ որ դարերով\nԵրկնել է, ծընել մեր խորունկ հոգին\nՀայոց լեռներում,\nԲարձըր լեռներում։",
+  "expected": "Mer champʻen khawar, mer champʻen gisher,\nU menkʻ anhatnum\nĒn anloys mětʻnum\nErkar darerov gěnum enkʻ dēp ver\nHayotsʻ leṛnerum,\nDězhar leṛnerum.\n\nTanum enkʻ hěnutsʻ mer gandzern angin,\nMer gandzerě tsov,\nInchʻ or darerov\nErknel ē, tsěnel mer khorunk hogin\nHayotsʻ leṛnerum,\nBardzěr leṛnerum."
+ },
+ {
+  "scheme": "alalc",
+  "input": "Թէ ջըլապինդ մըշակն ի՛նչպէս կը փարի\nԻր կոր մաճին, կը պատռէ լանջն հողերուն։\nԵւ սահանքին տակ արփական շողերուն\nԻ՛նչպէս կ՚ըլլան լերկ ակօսները՝ բերրի։\nԹէ շիկագոյն ցորեանն ի՛նչպէս կալին մէջ\nԿը բըրգանայ, եւ աղորիք կը մռընչեն.\nԻ՛նչպէս կ՚յորդի քաղցած խըմորը տաշտէն,\nԶոր հուսկ կ՚եփեն գեղջուկ փուռին մէջ անշէջ։",
+  "expected": "Tʻē jělapind měshakn inchʻpēs kě pʻari\nIr kor machin, kě patṛē lanjn hogherun.\nEw sahankʻin tak arpʻakan shogherun\nInchʻpēs k'ěllan lerk akōsnerě, berri.\nTʻē shikagoyn tsʻoreann inchʻpēs kalin mēj\nKě běrganay, ew aghorikʻ kě mṛěnchʻen.\nInchʻpēs k'yordi kʻaghtsʻats khěmorě tashtēn,\nZor husk k'epʻen geghjuk pʻuṛin mēj anshēj."
+ },
+ {
+  "scheme": "alalc",
+  "input": "Մկրտիչ դպրոց գրքում երկնել մարտկոց Ստեփան սրտով շնորհ զբաղված գյուղ",
+  "expected": "Mkrtichʻ dprotsʻ grkʻum erknel martkotsʻ Stepʻan srtov shnorh zbaghvats gyugh"
+ },
+ {
+  "scheme": "alalc",
+  "input": "վագր աստղ հայր դուստր սանր մարդ",
+  "expected": "vagr astgh hayr dustr sanr mard"
+ },
+ {
+  "scheme": "alalc",
+  "input": "երգ մարդ եղբայր աղբյուր որդի ժողովուրդ անդամ օդ հոգի աղջիկ վերջ մեջ փորձ օձ դադար Հակոբ գորգ դարդ մերձ կամուրջ",
+  "expected": "erg mard eghbayr aghbyur ordi zhoghovurd andam ōd hogi aghjik verj mej pʻordz ōdz dadar Hakob gorg dard merdz kamurj"
+ },
+ {
+  "scheme": "alalc",
+  "input": "Ռոբերտ Քոչարյան, Եղիազար Ընձակ Թովմաս Ոսկան ով ովքեր Գևորգ Եվգինե Չինար Ցողիկ Ռուբեն Մեր Հայրենիք Խաչատուր",
+  "expected": "Ṛobert Kʻochʻaryan, Eghiazar Ěndzak Tʻovmas Oskan ov ovkʻer Gevorg Evgine Chʻinar Tsʻoghik Ṛuben Mer Hayrenikʻ Khachʻatur"
+ },
+ {
+  "scheme": "alalc_ca",
+  "input": "Երևան",
+  "expected": "Erewan"
+ },
+ {
+  "scheme": "alalc_ca",
+  "input": "Եղիշե Չարենց",
+  "expected": "Eghishe Chʻarentsʻ"
+ },
+ {
+  "scheme": "alalc_ca",
+  "input": "Յովհաննէս Թումանեան",
+  "expected": "Ḥovhannēs Tʻumanean"
+ },
+ {
+  "scheme": "alalc_ca",
+  "input": "Իւր արիւն",
+  "expected": "Iwr ariwn"
+ },
+ {
+  "scheme": "alalc_ca",
+  "input": "Աստուած",
+  "expected": "Astuats"
+ },
+ {
+  "scheme": "alalc_ca",
+  "input": "ՀԱՅԱՍՏԱՆ",
+  "expected": "HAYASTAN"
+ },
+ {
+  "scheme": "alalc_ca",
+  "input": "Սայաթ-Նովա",
+  "expected": "Sayatʻ-Nova"
+ },
+ {
+  "scheme": "alalc_ca",
+  "input": "ինչո՞ւ",
+  "expected": "inchʻu"
+ },
+ {
+  "scheme": "alalc_ca",
+  "input": "Ով",
+  "expected": "Ov"
+ },
+ {
+  "scheme": "alalc_ca",
+  "input": "եմ",
+  "expected": "em"
+ },
+ {
+  "scheme": "alalc_ca",
+  "input": "և",
+  "expected": "ew"
+ },
+ {
+  "scheme": "alalc_ca",
+  "input": "ծառայ",
+  "expected": "tsaṛay"
+ },
+ {
+  "scheme": "alalc_ca",
+  "input": "Նոյ",
+  "expected": "Noy"
+ },
+ {
+  "scheme": "alalc_ca",
+  "input": "տհաճ",
+  "expected": "thach"
+ },
+ {
+  "scheme": "alalc_ca",
+  "input": "կհ սհ",
+  "expected": "kʹh sʹh"
+ },
+ {
+  "scheme": "alalc_ca",
+  "input": "Բարեւ՝ ինչպէ՞ս ես։",
+  "expected": "Barew, inchʻpēs es."
+ },
+ {
+  "scheme": "alalc_ca",
+  "input": "ﬓ",
+  "expected": "mn"
+ },
+ {
+  "scheme": "alalc_ca",
+  "input": "Առաւօտեան ժամին փոքրիկ ճամբորդը ձիով անցաւ գիւղի աղբիւրի մօտով։ Խաչատուրը զուարթ ծիծաղով պատմեց, թէ Ֆրանսիայից ցորեն եւ շաքար է բերել։ Յովհաննէս Թումանեանի «Անուշ»ը ջերմ սիրոյ ու լեռների երգ է։",
+  "expected": "Aṛawōtean zhamin pʻokʻrik chambordě dziov antsʻaw giwghi aghbiwri mōtov. Khachʻaturě zuartʻ tsitsaghov patmetsʻ, tʻē Fransiayitsʻ tsʻoren ew shakʻar ē berel. Ḥovhannēs Tʻumaneani “Anush”ě jerm siroy u leṛneri erg ē."
+ },
+ {
+  "scheme": "alalc_ca",
+  "input": "Մի օր, առավոտյան ժամին, փոքրիկ ճամփորդը ձիով անցավ գյուղի աղբյուրի մոտով։ Խաչատուրը զվարթ ծիծաղով պատմեց, թե Ֆրանսիայից ցորեն և շաքար է բերել։ Ով Ստեփան",
+  "expected": "Mi ōr, aṛavotyan zhamin, pʻokʻrik champʻordě dziov antsʻav gyughi aghbyuri motov. Khachʻaturě zvartʻ tsitsaghov patmetsʻ, tʻe Fransiayitsʻ tsʻoren ew shakʻar ē berel. Ov Stepʻan"
+ },
+ {
+  "scheme": "alalc_ca",
+  "input": "Ճանաչել զիմաստութիւն եւ զխրատ, իմանալ զբանս հանճարոյ։",
+  "expected": "Chanachʻel zimastutʻiwn ew zkhrat, imanal zbans hancharoy."
+ },
+ {
+  "scheme": "alalc_ca",
+  "input": "Մեր ճամփեն խավար, մեր ճամփեն գիշեր,\nՈւ մենք անհատնում\nԷն անլույս մըթնում\nԵրկա՜ր դարերով գընում ենք դեպ վեր\nՀայոց լեռներում,\nԴըժար լեռներում։\n\nՏանում ենք հընուց մեր գանձերն անգին,\nՄեր գանձերը ծով,\nԻնչ որ դարերով\nԵրկնել է, ծընել մեր խորունկ հոգին\nՀայոց լեռներում,\nԲարձըր լեռներում։",
+  "expected": "Mer champʻen khavar, mer champʻen gisher,\nU menkʻ anhatnum\nĒn anluys mětʻnum\nErkar darerov gěnum enkʻ dep ver\nHayotsʻ leṛnerum,\nDězhar leṛnerum.\n\nTanum enkʻ hěnutsʻ mer gandzern angin,\nMer gandzerě tsov,\nInchʻ or darerov\nErknel ē, tsěnel mer khorunk hogin\nHayotsʻ leṛnerum,\nBardzěr leṛnerum."
+ },
+ {
+  "scheme": "alalc_ca",
+  "input": "Մեր ճամփեն խաւար, մեր ճամփեն գիշեր,\nՈւ մենք անհատնում\nԷն անլոյս մըթնում\nԵրկա՜ր դարերով գընում ենք դէպ վեր\nՀայոց լեռներում,\nԴըժար լեռներում։\n\nՏանում ենք հընուց մեր գանձերն անգին,\nՄեր գանձերը ծով,\nԻնչ որ դարերով\nԵրկնել է, ծընել մեր խորունկ հոգին\nՀայոց լեռներում,\nԲարձըր լեռներում։",
+  "expected": "Mer champʻen khawar, mer champʻen gisher,\nU menkʻ anhatnum\nĒn anloys mětʻnum\nErkar darerov gěnum enkʻ dēp ver\nHayotsʻ leṛnerum,\nDězhar leṛnerum.\n\nTanum enkʻ hěnutsʻ mer gandzern angin,\nMer gandzerě tsov,\nInchʻ or darerov\nErknel ē, tsěnel mer khorunk hogin\nHayotsʻ leṛnerum,\nBardzěr leṛnerum."
+ },
+ {
+  "scheme": "alalc_ca",
+  "input": "Թէ ջըլապինդ մըշակն ի՛նչպէս կը փարի\nԻր կոր մաճին, կը պատռէ լանջն հողերուն։\nԵւ սահանքին տակ արփական շողերուն\nԻ՛նչպէս կ՚ըլլան լերկ ակօսները՝ բերրի։\nԹէ շիկագոյն ցորեանն ի՛նչպէս կալին մէջ\nԿը բըրգանայ, եւ աղորիք կը մռընչեն.\nԻ՛նչպէս կ՚յորդի քաղցած խըմորը տաշտէն,\nԶոր հուսկ կ՚եփեն գեղջուկ փուռին մէջ անշէջ։",
+  "expected": "Tʻē jělapind měshakn inchʻpēs kě pʻari\nIr kor machin, kě patṛē lanjn hogherun.\nEw sahankʻin tak arpʻakan shogherun\nInchʻpēs k'ěllan lerk akōsnerě, berri.\nTʻē shikagoyn tsʻoreann inchʻpēs kalin mēj\nKě běrganay, ew aghorikʻ kě mṛěnchʻen.\nInchʻpēs k'ḥordi kʻaghtsʻats khěmorě tashtēn,\nZor husk k'epʻen geghjuk pʻuṛin mēj anshēj."
+ },
+ {
+  "scheme": "alalc_ca",
+  "input": "Մկրտիչ դպրոց գրքում երկնել մարտկոց Ստեփան սրտով շնորհ զբաղված գյուղ",
+  "expected": "Mkrtichʻ dprotsʻ grkʻum erknel martkotsʻ Stepʻan srtov shnorh zbaghvats gyugh"
+ },
+ {
+  "scheme": "alalc_ca",
+  "input": "վագր աստղ հայր դուստր սանր մարդ",
+  "expected": "vagr astgh hayr dustr sanr mard"
+ },
+ {
+  "scheme": "alalc_ca",
+  "input": "երգ մարդ եղբայր աղբյուր որդի ժողովուրդ անդամ օդ հոգի աղջիկ վերջ մեջ փորձ օձ դադար Հակոբ գորգ դարդ մերձ կամուրջ",
+  "expected": "erg mard eghbayr aghbyur ordi zhoghovurd andam ōd hogi aghjik verj mej pʻordz ōdz dadar Hakob gorg dard merdz kamurj"
+ },
+ {
+  "scheme": "alalc_ca",
+  "input": "Ռոբերտ Քոչարյան, Եղիազար Ընձակ Թովմաս Ոսկան ով ովքեր Գևորգ Եվգինե Չինար Ցողիկ Ռուբեն Մեր Հայրենիք Խաչատուր",
+  "expected": "Ṛobert Kʻochʻaryan, Eghiazar Ěndzak Tʻovmas Oskan ov ovkʻer Geworg Evgine Chʻinar Tsʻoghik Ṛuben Mer Hayrenikʻ Khachʻatur"
+ },
+ {
+  "scheme": "alalc_wa",
+  "input": "Երևան",
+  "expected": "Erewan"
+ },
+ {
+  "scheme": "alalc_wa",
+  "input": "Եղիշե Չարենց",
+  "expected": "Eghishe Chʻarentsʻ"
+ },
+ {
+  "scheme": "alalc_wa",
+  "input": "Յովհաննէս Թումանեան",
+  "expected": "Ḥovhannēs Tʻumanean"
+ },
+ {
+  "scheme": "alalc_wa",
+  "input": "Իւր արիւն",
+  "expected": "Iwr ariwn"
+ },
+ {
+  "scheme": "alalc_wa",
+  "input": "Աստուած",
+  "expected": "Asduadz"
+ },
+ {
+  "scheme": "alalc_wa",
+  "input": "ՀԱՅԱՍՏԱՆ",
+  "expected": "HAYASDAN"
+ },
+ {
+  "scheme": "alalc_wa",
+  "input": "Սայաթ-Նովա",
+  "expected": "Sayatʻ-Nova"
+ },
+ {
+  "scheme": "alalc_wa",
+  "input": "ինչո՞ւ",
+  "expected": "inchʻu"
+ },
+ {
+  "scheme": "alalc_wa",
+  "input": "Ով",
+  "expected": "Ov"
+ },
+ {
+  "scheme": "alalc_wa",
+  "input": "եմ",
+  "expected": "em"
+ },
+ {
+  "scheme": "alalc_wa",
+  "input": "և",
+  "expected": "ew"
+ },
+ {
+  "scheme": "alalc_wa",
+  "input": "ծառայ",
+  "expected": "dzaṛay"
+ },
+ {
+  "scheme": "alalc_wa",
+  "input": "Նոյ",
+  "expected": "Noy"
+ },
+ {
+  "scheme": "alalc_wa",
+  "input": "տհաճ",
+  "expected": "dhaj"
+ },
+ {
+  "scheme": "alalc_wa",
+  "input": "կհ սհ",
+  "expected": "gʹh sʹh"
+ },
+ {
+  "scheme": "alalc_wa",
+  "input": "Բարեւ՝ ինչպէ՞ս ես։",
+  "expected": "Parew, inchʻbēs es."
+ },
+ {
+  "scheme": "alalc_wa",
+  "input": "ﬓ",
+  "expected": "mn"
+ },
+ {
+  "scheme": "alalc_wa",
+  "input": "Առաւօտեան ժամին փոքրիկ ճամբորդը ձիով անցաւ գիւղի աղբիւրի մօտով։ Խաչատուրը զուարթ ծիծաղով պատմեց, թէ Ֆրանսիայից ցորեն եւ շաքար է բերել։ Յովհաննէս Թումանեանի «Անուշ»ը ջերմ սիրոյ ու լեռների երգ է։",
+  "expected": "Aṛawōdean zhamin pʻokʻrig jamportě tsiov antsʻaw kiwghi aghpiwri mōdov. Khachʻadurě zuartʻ dzidzaghov badmetsʻ, tʻē Fransiayitsʻ tsʻoren ew shakʻar ē perel. Ḥovhannēs Tʻumaneani “Anush”ě cherm siroy u leṛneri erk ē."
+ },
+ {
+  "scheme": "alalc_wa",
+  "input": "Մի օր, առավոտյան ժամին, փոքրիկ ճամփորդը ձիով անցավ գյուղի աղբյուրի մոտով։ Խաչատուրը զվարթ ծիծաղով պատմեց, թե Ֆրանսիայից ցորեն և շաքար է բերել։ Ով Ստեփան",
+  "expected": "Mi ōr, aṛavodyan zhamin, pʻokʻrig jampʻortě tsiov antsʻav kyughi aghpyuri modov. Khachʻadurě zvartʻ dzidzaghov badmetsʻ, tʻe Fransiayitsʻ tsʻoren ew shakʻar ē perel. Ov Sdepʻan"
+ },
+ {
+  "scheme": "alalc_wa",
+  "input": "Ճանաչել զիմաստութիւն եւ զխրատ, իմանալ զբանս հանճարոյ։",
+  "expected": "Janachʻel zimasdutʻiwn ew zkhrad, imanal zpans hanjaroy."
+ },
+ {
+  "scheme": "alalc_wa",
+  "input": "Մեր ճամփեն խավար, մեր ճամփեն գիշեր,\nՈւ մենք անհատնում\nԷն անլույս մըթնում\nԵրկա՜ր դարերով գընում ենք դեպ վեր\nՀայոց լեռներում,\nԴըժար լեռներում։\n\nՏանում ենք հընուց մեր գանձերն անգին,\nՄեր գանձերը ծով,\nԻնչ որ դարերով\nԵրկնել է, ծընել մեր խորունկ հոգին\nՀայոց լեռներում,\nԲարձըր լեռներում։",
+  "expected": "Mer jampʻen khavar, mer jampʻen kisher,\nU menkʻ anhadnum\nĒn anluys mětʻnum\nErgar tarerov kěnum enkʻ teb ver\nHayotsʻ leṛnerum,\nTězhar leṛnerum.\n\nDanum enkʻ hěnutsʻ mer kantsern ankin,\nMer kantserě dzov,\nInchʻ or tarerov\nErgnel ē, dzěnel mer khorung hokin\nHayotsʻ leṛnerum,\nPartsěr leṛnerum."
+ },
+ {
+  "scheme": "alalc_wa",
+  "input": "Մեր ճամփեն խաւար, մեր ճամփեն գիշեր,\nՈւ մենք անհատնում\nԷն անլոյս մըթնում\nԵրկա՜ր դարերով գընում ենք դէպ վեր\nՀայոց լեռներում,\nԴըժար լեռներում։\n\nՏանում ենք հընուց մեր գանձերն անգին,\nՄեր գանձերը ծով,\nԻնչ որ դարերով\nԵրկնել է, ծընել մեր խորունկ հոգին\nՀայոց լեռներում,\nԲարձըր լեռներում։",
+  "expected": "Mer jampʻen khawar, mer jampʻen kisher,\nU menkʻ anhadnum\nĒn anloys mětʻnum\nErgar tarerov kěnum enkʻ tēb ver\nHayotsʻ leṛnerum,\nTězhar leṛnerum.\n\nDanum enkʻ hěnutsʻ mer kantsern ankin,\nMer kantserě dzov,\nInchʻ or tarerov\nErgnel ē, dzěnel mer khorung hokin\nHayotsʻ leṛnerum,\nPartsěr leṛnerum."
+ },
+ {
+  "scheme": "alalc_wa",
+  "input": "Թէ ջըլապինդ մըշակն ի՛նչպէս կը փարի\nԻր կոր մաճին, կը պատռէ լանջն հողերուն։\nԵւ սահանքին տակ արփական շողերուն\nԻ՛նչպէս կ՚ըլլան լերկ ակօսները՝ բերրի։\nԹէ շիկագոյն ցորեանն ի՛նչպէս կալին մէջ\nԿը բըրգանայ, եւ աղորիք կը մռընչեն.\nԻ՛նչպէս կ՚յորդի քաղցած խըմորը տաշտէն,\nԶոր հուսկ կ՚եփեն գեղջուկ փուռին մէջ անշէջ։",
+  "expected": "Tʻē chělabint měshagn inchʻbēs gě pʻari\nIr gor majin, gě badṛē lanchn hogherun.\nEw sahankʻin dag arpʻagan shogherun\nInchʻbēs g'ěllan lerg agōsnerě, perri.\nTʻē shigakoyn tsʻoreann inchʻbēs galin mēch\nGě pěrkanay, ew aghorikʻ gě mṛěnchʻen.\nInchʻbēs g'ḥorti kʻaghtsʻadz khěmorě dashdēn,\nZor husg g'epʻen keghchug pʻuṛin mēch anshēch."
+ },
+ {
+  "scheme": "alalc_wa",
+  "input": "Մկրտիչ դպրոց գրքում երկնել մարտկոց Ստեփան սրտով շնորհ զբաղված գյուղ",
+  "expected": "Mgrdichʻ tbrotsʻ krkʻum ergnel mardgotsʻ Sdepʻan srdov shnorh zpaghvadz kyugh"
+ },
+ {
+  "scheme": "alalc_wa",
+  "input": "վագր աստղ հայր դուստր սանր մարդ",
+  "expected": "vakr asdgh hayr tusdr sanr mart"
+ },
+ {
+  "scheme": "alalc_wa",
+  "input": "երգ մարդ եղբայր աղբյուր որդի ժողովուրդ անդամ օդ հոգի աղջիկ վերջ մեջ փորձ օձ դադար Հակոբ գորգ դարդ մերձ կամուրջ",
+  "expected": "erk mart eghpayr aghpyur orti zhoghovurt antam ōt hoki aghchig verch mech pʻorts ōts tatar Hagop kork tart merts gamurch"
+ },
+ {
+  "scheme": "alalc_wa",
+  "input": "Ռոբերտ Քոչարյան, Եղիազար Ընձակ Թովմաս Ոսկան ով ովքեր Գևորգ Եվգինե Չինար Ցողիկ Ռուբեն Մեր Հայրենիք Խաչատուր",
+  "expected": "Ṛoperd Kʻochʻaryan, Eghiazar Ěntsag Tʻovmas Osgan ov ovkʻer Kework Evkine Chʻinar Tsʻoghig Ṛupen Mer Hayrenikʻ Khachʻadur"
+ },
+ {
+  "scheme": "wiki",
+  "input": "Երևան",
+  "expected": "Yerevan"
+ },
+ {
+  "scheme": "wiki",
+  "input": "Եղիշե Չարենց",
+  "expected": "Yeghishe Ch’arents’"
+ },
+ {
+  "scheme": "wiki",
+  "input": "Յովհաննէս Թումանեան",
+  "expected": "Yovhannes T’umanean"
+ },
+ {
+  "scheme": "wiki",
+  "input": "Իւր արիւն",
+  "expected": "Ivr arivn"
+ },
+ {
+  "scheme": "wiki",
+  "input": "Աստուած",
+  "expected": "Astuats"
+ },
+ {
+  "scheme": "wiki",
+  "input": "ՀԱՅԱՍՏԱՆ",
+  "expected": "HAYASTAN"
+ },
+ {
+  "scheme": "wiki",
+  "input": "Սայաթ-Նովա",
+  "expected": "Sayat’-Nova"
+ },
+ {
+  "scheme": "wiki",
+  "input": "ինչո՞ւ",
+  "expected": "inch’u"
+ },
+ {
+  "scheme": "wiki",
+  "input": "Ով",
+  "expected": "Ov"
+ },
+ {
+  "scheme": "wiki",
+  "input": "եմ",
+  "expected": "yem"
+ },
+ {
+  "scheme": "wiki",
+  "input": "և",
+  "expected": "yev"
+ },
+ {
+  "scheme": "wiki",
+  "input": "ծառայ",
+  "expected": "tsar’ay"
+ },
+ {
+  "scheme": "wiki",
+  "input": "Նոյ",
+  "expected": "Noy"
+ },
+ {
+  "scheme": "wiki",
+  "input": "տհաճ",
+  "expected": "thach"
+ },
+ {
+  "scheme": "wiki",
+  "input": "կհ սհ",
+  "expected": "kh sh"
+ },
+ {
+  "scheme": "wiki",
+  "input": "Բարեւ՝ ինչպէ՞ս ես։",
+  "expected": "Barev, inch’pes yes."
+ },
+ {
+  "scheme": "wiki",
+  "input": "ﬓ",
+  "expected": "mn"
+ },
+ {
+  "scheme": "wiki",
+  "input": "Առաւօտեան ժամին փոքրիկ ճամբորդը ձիով անցաւ գիւղի աղբիւրի մօտով։ Խաչատուրը զուարթ ծիծաղով պատմեց, թէ Ֆրանսիայից ցորեն եւ շաքար է բերել։ Յովհաննէս Թումանեանի «Անուշ»ը ջերմ սիրոյ ու լեռների երգ է։",
+  "expected": "Ar’avotean zhamin p’ok’rik chambordë dziov ants’av givghi aghbivri motov. Khach’aturë zuart’ tsitsaghov patmets’, t’e Fransiayits’ ts’oren yev shak’ar e berel. Yovhannes T’umaneani «Anush»ë jerm siroy u ler’neri yerg e."
+ },
+ {
+  "scheme": "wiki",
+  "input": "Մի օր, առավոտյան ժամին, փոքրիկ ճամփորդը ձիով անցավ գյուղի աղբյուրի մոտով։ Խաչատուրը զվարթ ծիծաղով պատմեց, թե Ֆրանսիայից ցորեն և շաքար է բերել։ Ով Ստեփան",
+  "expected": "Mi or, ar’avotyan zhamin, p’ok’rik champ’ordë dziov ants’av gyughi aghbyuri motov. Khach’aturë zvart’ tsitsaghov patmets’, t’e Fransiayits’ ts’oren yev shak’ar e berel. Ov Step’an"
+ },
+ {
+  "scheme": "wiki",
+  "input": "Ճանաչել զիմաստութիւն եւ զխրատ, իմանալ զբանս հանճարոյ։",
+  "expected": "Chanach’el zimastut’ivn yev zkhrat, imanal zbans hancharoy."
+ },
+ {
+  "scheme": "wiki",
+  "input": "Մեր ճամփեն խավար, մեր ճամփեն գիշեր,\nՈւ մենք անհատնում\nԷն անլույս մըթնում\nԵրկա՜ր դարերով գընում ենք դեպ վեր\nՀայոց լեռներում,\nԴըժար լեռներում։\n\nՏանում ենք հընուց մեր գանձերն անգին,\nՄեր գանձերը ծով,\nԻնչ որ դարերով\nԵրկնել է, ծընել մեր խորունկ հոգին\nՀայոց լեռներում,\nԲարձըր լեռներում։",
+  "expected": "Mer champ’en khavar, mer champ’en gisher,\nU menk’ anhatnum\nEn anluys mët’num\nYerkar darerov gënum yenk’ dep ver\nHayots’ ler’nerum,\nDëzhar ler’nerum.\n\nTanum yenk’ hënuts’ mer gandzern angin,\nMer gandzerë tsov,\nInch’ vor darerov\nYerknel e, tsënel mer khorunk hogin\nHayots’ ler’nerum,\nBardzër ler’nerum."
+ },
+ {
+  "scheme": "wiki",
+  "input": "Մեր ճամփեն խաւար, մեր ճամփեն գիշեր,\nՈւ մենք անհատնում\nԷն անլոյս մըթնում\nԵրկա՜ր դարերով գընում ենք դէպ վեր\nՀայոց լեռներում,\nԴըժար լեռներում։\n\nՏանում ենք հընուց մեր գանձերն անգին,\nՄեր գանձերը ծով,\nԻնչ որ դարերով\nԵրկնել է, ծընել մեր խորունկ հոգին\nՀայոց լեռներում,\nԲարձըր լեռներում։",
+  "expected": "Mer champ’en khavar, mer champ’en gisher,\nU menk’ anhatnum\nEn anloys mët’num\nYerkar darerov gënum yenk’ dep ver\nHayots’ ler’nerum,\nDëzhar ler’nerum.\n\nTanum yenk’ hënuts’ mer gandzern angin,\nMer gandzerë tsov,\nInch’ vor darerov\nYerknel e, tsënel mer khorunk hogin\nHayots’ ler’nerum,\nBardzër ler’nerum."
+ },
+ {
+  "scheme": "wiki",
+  "input": "Թէ ջըլապինդ մըշակն ի՛նչպէս կը փարի\nԻր կոր մաճին, կը պատռէ լանջն հողերուն։\nԵւ սահանքին տակ արփական շողերուն\nԻ՛նչպէս կ՚ըլլան լերկ ակօսները՝ բերրի։\nԹէ շիկագոյն ցորեանն ի՛նչպէս կալին մէջ\nԿը բըրգանայ, եւ աղորիք կը մռընչեն.\nԻ՛նչպէս կ՚յորդի քաղցած խըմորը տաշտէն,\nԶոր հուսկ կ՚եփեն գեղջուկ փուռին մէջ անշէջ։",
+  "expected": "T’e jëlapind mëshakn inch’pes kë p’ari\nIr kor machin, kë patr’e lanjn hogherun.\nYev sahank’in tak arp’akan shogherun\nInch’pes k'ëllan lerk akosnerë, berri.\nT’e shikagoyn ts’oreann inch’pes kalin mej\nKë bërganay, yev aghorik’ kë mr’ënch’en.\nInch’pes k'yordi k’aghts’ats khëmorë tashten,\nZor husk k'yep’en geghjuk p’ur’in mej anshej."
+ },
+ {
+  "scheme": "wiki",
+  "input": "Մկրտիչ դպրոց գրքում երկնել մարտկոց Ստեփան սրտով շնորհ զբաղված գյուղ",
+  "expected": "Mkrtich’ dprots’ grk’um yerknel martkots’ Step’an srtov shnorh zbaghvats gyugh"
+ },
+ {
+  "scheme": "wiki",
+  "input": "վագր աստղ հայր դուստր սանր մարդ",
+  "expected": "vagr astgh hayr dustr sanr mard"
+ },
+ {
+  "scheme": "wiki",
+  "input": "երգ մարդ եղբայր աղբյուր որդի ժողովուրդ անդամ օդ հոգի աղջիկ վերջ մեջ փորձ օձ դադար Հակոբ գորգ դարդ մերձ կամուրջ",
+  "expected": "yerg mard yeghbayr aghbyur vordi zhoghovurd andam od hogi aghjik verj mej p’ordz odz dadar Hakob gorg dard merdz kamurj"
+ },
+ {
+  "scheme": "wiki",
+  "input": "Ռոբերտ Քոչարյան, Եղիազար Ընձակ Թովմաս Ոսկան ով ովքեր Գևորգ Եվգինե Չինար Ցողիկ Ռուբեն Մեր Հայրենիք Խաչատուր",
+  "expected": "R’obert K’och’aryan, Yeghiazar Ëndzak T’ovmas Voskan ov ovk’er Gevorg Yevgine Ch’inar Ts’oghik R’uben Mer Hayrenik’ Khach’atur"
+ },
+ {
+  "scheme": "it_rf",
+  "input": "Երևան",
+  "expected": "Yerevan"
+ },
+ {
+  "scheme": "it_rf",
+  "input": "Եղիշե Չարենց",
+  "expected": "Yeghishe Charents"
+ },
+ {
+  "scheme": "it_rf",
+  "input": "Յովհաննէս Թումանեան",
+  "expected": "Yovhannes Tumanean"
+ },
+ {
+  "scheme": "it_rf",
+  "input": "Իւր արիւն",
+  "expected": "Ivr arivn"
+ },
+ {
+  "scheme": "it_rf",
+  "input": "Աստուած",
+  "expected": "Astuats"
+ },
+ {
+  "scheme": "it_rf",
+  "input": "ՀԱՅԱՍՏԱՆ",
+  "expected": "HAYASTAN"
+ },
+ {
+  "scheme": "it_rf",
+  "input": "Սայաթ-Նովա",
+  "expected": "Sayat-Nova"
+ },
+ {
+  "scheme": "it_rf",
+  "input": "ինչո՞ւ",
+  "expected": "inchu"
+ },
+ {
+  "scheme": "it_rf",
+  "input": "Ով",
+  "expected": "Ov"
+ },
+ {
+  "scheme": "it_rf",
+  "input": "եմ",
+  "expected": "yem"
+ },
+ {
+  "scheme": "it_rf",
+  "input": "և",
+  "expected": "yev"
+ },
+ {
+  "scheme": "it_rf",
+  "input": "ծառայ",
+  "expected": "tsaray"
+ },
+ {
+  "scheme": "it_rf",
+  "input": "Նոյ",
+  "expected": "Noy"
+ },
+ {
+  "scheme": "it_rf",
+  "input": "տհաճ",
+  "expected": "thach"
+ },
+ {
+  "scheme": "it_rf",
+  "input": "կհ սհ",
+  "expected": "kh sh"
+ },
+ {
+  "scheme": "it_rf",
+  "input": "Բարեւ՝ ինչպէ՞ս ես։",
+  "expected": "Barev, inchpes yes."
+ },
+ {
+  "scheme": "it_rf",
+  "input": "ﬓ",
+  "expected": "mn"
+ },
+ {
+  "scheme": "it_rf",
+  "input": "Առաւօտեան ժամին փոքրիկ ճամբորդը ձիով անցաւ գիւղի աղբիւրի մօտով։ Խաչատուրը զուարթ ծիծաղով պատմեց, թէ Ֆրանսիայից ցորեն եւ շաքար է բերել։ Յովհաննէս Թումանեանի «Անուշ»ը ջերմ սիրոյ ու լեռների երգ է։",
+  "expected": "Aravotean zhamin pokrik chamborde dziov antsav givghi aghbivri motov. Khachature zuart tsitsaghov patmets, te Fransiayits tsoren yev shakar e berel. Yovhannes Tumaneani «Anush»e jerm siroy u lerneri yerg e."
+ },
+ {
+  "scheme": "it_rf",
+  "input": "Մի օր, առավոտյան ժամին, փոքրիկ ճամփորդը ձիով անցավ գյուղի աղբյուրի մոտով։ Խաչատուրը զվարթ ծիծաղով պատմեց, թե Ֆրանսիայից ցորեն և շաքար է բերել։ Ով Ստեփան",
+  "expected": "Mi or, aravotyan zhamin, pokrik champorde dziov antsav gyughi aghbyuri motov. Khachature zvart tsitsaghov patmets, te Fransiayits tsoren yev shakar e berel. Ov Stepan"
+ },
+ {
+  "scheme": "it_rf",
+  "input": "Ճանաչել զիմաստութիւն եւ զխրատ, իմանալ զբանս հանճարոյ։",
+  "expected": "Chanachel zimastutivn yev zkhrat, imanal zbans hancharoy."
+ },
+ {
+  "scheme": "it_rf",
+  "input": "Մեր ճամփեն խավար, մեր ճամփեն գիշեր,\nՈւ մենք անհատնում\nԷն անլույս մըթնում\nԵրկա՜ր դարերով գընում ենք դեպ վեր\nՀայոց լեռներում,\nԴըժար լեռներում։\n\nՏանում ենք հընուց մեր գանձերն անգին,\nՄեր գանձերը ծով,\nԻնչ որ դարերով\nԵրկնել է, ծընել մեր խորունկ հոգին\nՀայոց լեռներում,\nԲարձըր լեռներում։",
+  "expected": "Mer champen khavar, mer champen gisher,\nU menk anhatnum\nEn anluys metnum\nYerkar darerov genum yenk dep ver\nHayots lernerum,\nDezhar lernerum.\n\nTanum yenk henuts mer gandzern angin,\nMer gandzere tsov,\nInch vor darerov\nYerknel e, tsenel mer khorunk hogin\nHayots lernerum,\nBardzer lernerum."
+ },
+ {
+  "scheme": "it_rf",
+  "input": "Մեր ճամփեն խաւար, մեր ճամփեն գիշեր,\nՈւ մենք անհատնում\nԷն անլոյս մըթնում\nԵրկա՜ր դարերով գընում ենք դէպ վեր\nՀայոց լեռներում,\nԴըժար լեռներում։\n\nՏանում ենք հընուց մեր գանձերն անգին,\nՄեր գանձերը ծով,\nԻնչ որ դարերով\nԵրկնել է, ծընել մեր խորունկ հոգին\nՀայոց լեռներում,\nԲարձըր լեռներում։",
+  "expected": "Mer champen khavar, mer champen gisher,\nU menk anhatnum\nEn anloys metnum\nYerkar darerov genum yenk dep ver\nHayots lernerum,\nDezhar lernerum.\n\nTanum yenk henuts mer gandzern angin,\nMer gandzere tsov,\nInch vor darerov\nYerknel e, tsenel mer khorunk hogin\nHayots lernerum,\nBardzer lernerum."
+ },
+ {
+  "scheme": "it_rf",
+  "input": "Թէ ջըլապինդ մըշակն ի՛նչպէս կը փարի\nԻր կոր մաճին, կը պատռէ լանջն հողերուն։\nԵւ սահանքին տակ արփական շողերուն\nԻ՛նչպէս կ՚ըլլան լերկ ակօսները՝ բերրի։\nԹէ շիկագոյն ցորեանն ի՛նչպէս կալին մէջ\nԿը բըրգանայ, եւ աղորիք կը մռընչեն.\nԻ՛նչպէս կ՚յորդի քաղցած խըմորը տաշտէն,\nԶոր հուսկ կ՚եփեն գեղջուկ փուռին մէջ անշէջ։",
+  "expected": "Te jelapind meshakn inchpes ke pari\nIr kor machin, ke patre lanjn hogherun.\nYev sahankin tak arpakan shogherun\nInchpes k'ellan lerk akosnere, berri.\nTe shikagoyn tsoreann inchpes kalin mej\nKe berganay, yev aghorik ke mrenchen.\nInchpes k'yordi kaghtsats khemore tashten,\nZor husk k'yepen geghjuk purin mej anshej."
+ },
+ {
+  "scheme": "it_rf",
+  "input": "Մկրտիչ դպրոց գրքում երկնել մարտկոց Ստեփան սրտով շնորհ զբաղված գյուղ",
+  "expected": "Mkrtich dprots grkum yerknel martkots Stepan srtov shnorh zbaghvats gyugh"
+ },
+ {
+  "scheme": "it_rf",
+  "input": "վագր աստղ հայր դուստր սանր մարդ",
+  "expected": "vagr astgh hayr dustr sanr mard"
+ },
+ {
+  "scheme": "it_rf",
+  "input": "երգ մարդ եղբայր աղբյուր որդի ժողովուրդ անդամ օդ հոգի աղջիկ վերջ մեջ փորձ օձ դադար Հակոբ գորգ դարդ մերձ կամուրջ",
+  "expected": "yerg mard yeghbayr aghbyur vordi zhoghovurd andam od hogi aghjik verj mej pordz odz dadar Hakob gorg dard merdz kamurj"
+ },
+ {
+  "scheme": "it_rf",
+  "input": "Ռոբերտ Քոչարյան, Եղիազար Ընձակ Թովմաս Ոսկան ով ովքեր Գևորգ Եվգինե Չինար Ցողիկ Ռուբեն Մեր Հայրենիք Խաչատուր",
+  "expected": "Robert Kocharyan, Yeghiazar Endzak Tovmas Voskan ov ovker Gevorg Yevgine Chinar Tsoghik Ruben Mer Hayrenik Khachatur"
+ },
+ {
+  "scheme": "it_ca_ea",
+  "input": "Երևան",
+  "expected": "Yerevan"
+ },
+ {
+  "scheme": "it_ca_ea",
+  "input": "Եղիշե Չարենց",
+  "expected": "Yeghishe Charents"
+ },
+ {
+  "scheme": "it_ca_ea",
+  "input": "Յովհաննէս Թումանեան",
+  "expected": "Hovhannes Tumanian"
+ },
+ {
+  "scheme": "it_ca_ea",
+  "input": "Իւր արիւն",
+  "expected": "Yur ariun"
+ },
+ {
+  "scheme": "it_ca_ea",
+  "input": "Աստուած",
+  "expected": "Astvats"
+ },
+ {
+  "scheme": "it_ca_ea",
+  "input": "ՀԱՅԱՍՏԱՆ",
+  "expected": "HAYASTAN"
+ },
+ {
+  "scheme": "it_ca_ea",
+  "input": "Սայաթ-Նովա",
+  "expected": "Sayat-Nova"
+ },
+ {
+  "scheme": "it_ca_ea",
+  "input": "ինչո՞ւ",
+  "expected": "inchu"
+ },
+ {
+  "scheme": "it_ca_ea",
+  "input": "Ով",
+  "expected": "Vov"
+ },
+ {
+  "scheme": "it_ca_ea",
+  "input": "եմ",
+  "expected": "em"
+ },
+ {
+  "scheme": "it_ca_ea",
+  "input": "և",
+  "expected": "yev"
+ },
+ {
+  "scheme": "it_ca_ea",
+  "input": "ծառայ",
+  "expected": "tsara"
+ },
+ {
+  "scheme": "it_ca_ea",
+  "input": "Նոյ",
+  "expected": "Noy"
+ },
+ {
+  "scheme": "it_ca_ea",
+  "input": "տհաճ",
+  "expected": "thach"
+ },
+ {
+  "scheme": "it_ca_ea",
+  "input": "կհ սհ",
+  "expected": "kh sh"
+ },
+ {
+  "scheme": "it_ca_ea",
+  "input": "Բարեւ՝ ինչպէ՞ս ես։",
+  "expected": "Barev, inchpes yes."
+ },
+ {
+  "scheme": "it_ca_ea",
+  "input": "ﬓ",
+  "expected": "mn"
+ },
+ {
+  "scheme": "it_ca_ea",
+  "input": "Առաւօտեան ժամին փոքրիկ ճամբորդը ձիով անցաւ գիւղի աղբիւրի մօտով։ Խաչատուրը զուարթ ծիծաղով պատմեց, թէ Ֆրանսիայից ցորեն եւ շաքար է բերել։ Յովհաննէս Թումանեանի «Անուշ»ը ջերմ սիրոյ ու լեռների երգ է։",
+  "expected": "Aravotian zhamin pokrik chambordy dziov antsav giughi aghbiuri motov. Khachatury zvart tsitsaghov patmets, te Fransiayits tsoren yev shakar e berel. Hovhannes Tumaniani «Anush»y jerm siro u lerneri yerg e."
+ },
+ {
+  "scheme": "it_ca_ea",
+  "input": "Մի օր, առավոտյան ժամին, փոքրիկ ճամփորդը ձիով անցավ գյուղի աղբյուրի մոտով։ Խաչատուրը զվարթ ծիծաղով պատմեց, թե Ֆրանսիայից ցորեն և շաքար է բերել։ Ով Ստեփան",
+  "expected": "Mi or, aravotyan zhamin, pokrik champordy dziov antsav gyughi aghbyuri motov. Khachatury zvart tsitsaghov patmets, te Fransiayits tsoren yev shakar e berel. Vov Stepan"
+ },
+ {
+  "scheme": "it_ca_ea",
+  "input": "Ճանաչել զիմաստութիւն եւ զխրատ, իմանալ զբանս հանճարոյ։",
+  "expected": "Chanachel zimastutiun yev zkhrat, imanal zbans hancharo."
+ },
+ {
+  "scheme": "it_ca_ea",
+  "input": "Մեր ճամփեն խավար, մեր ճամփեն գիշեր,\nՈւ մենք անհատնում\nԷն անլույս մըթնում\nԵրկա՜ր դարերով գընում ենք դեպ վեր\nՀայոց լեռներում,\nԴըժար լեռներում։\n\nՏանում ենք հընուց մեր գանձերն անգին,\nՄեր գանձերը ծով,\nԻնչ որ դարերով\nԵրկնել է, ծընել մեր խորունկ հոգին\nՀայոց լեռներում,\nԲարձըր լեռներում։",
+  "expected": "Mer champen khavar, mer champen gisher,\nU menk anhatnum\nEn anluys mytnum\nYerkar darerov gynum enk dep ver\nHayots lernerum,\nDyzhar lernerum.\n\nTanum enk hynuts mer gandzern angin,\nMer gandzery tsov,\nInch vor darerov\nYerknel e, tsynel mer khorunk hogin\nHayots lernerum,\nBardzyr lernerum."
+ },
+ {
+  "scheme": "it_ca_ea",
+  "input": "Մեր ճամփեն խաւար, մեր ճամփեն գիշեր,\nՈւ մենք անհատնում\nԷն անլոյս մըթնում\nԵրկա՜ր դարերով գընում ենք դէպ վեր\nՀայոց լեռներում,\nԴըժար լեռներում։\n\nՏանում ենք հընուց մեր գանձերն անգին,\nՄեր գանձերը ծով,\nԻնչ որ դարերով\nԵրկնել է, ծընել մեր խորունկ հոգին\nՀայոց լեռներում,\nԲարձըր լեռներում։",
+  "expected": "Mer champen khavar, mer champen gisher,\nU menk anhatnum\nEn anluys mytnum\nYerkar darerov gynum enk dep ver\nHayots lernerum,\nDyzhar lernerum.\n\nTanum enk hynuts mer gandzern angin,\nMer gandzery tsov,\nInch vor darerov\nYerknel e, tsynel mer khorunk hogin\nHayots lernerum,\nBardzyr lernerum."
+ },
+ {
+  "scheme": "it_ca_ea",
+  "input": "Թէ ջըլապինդ մըշակն ի՛նչպէս կը փարի\nԻր կոր մաճին, կը պատռէ լանջն հողերուն։\nԵւ սահանքին տակ արփական շողերուն\nԻ՛նչպէս կ՚ըլլան լերկ ակօսները՝ բերրի։\nԹէ շիկագոյն ցորեանն ի՛նչպէս կալին մէջ\nԿը բըրգանայ, եւ աղորիք կը մռընչեն.\nԻ՛նչպէս կ՚յորդի քաղցած խըմորը տաշտէն,\nԶոր հուսկ կ՚եփեն գեղջուկ փուռին մէջ անշէջ։",
+  "expected": "Te jylapind myshakn inchpes ky pari\nIr kor machin, ky patre lanjn hogherun.\nYev sahankin tak arpakan shogherun\nInchpes k'yllan lerk akosnery, berri.\nTe shikaguyn tsoriann inchpes kalin mej\nKy byrgana, yev aghorik ky mrynchen.\nInchpes k'hordi kaghtsats khymory tashten,\nZor husk k'yepen geghjuk purin mej anshej."
+ },
+ {
+  "scheme": "it_ca_ea",
+  "input": "Մկրտիչ դպրոց գրքում երկնել մարտկոց Ստեփան սրտով շնորհ զբաղված գյուղ",
+  "expected": "Mkrtich dprots grkum yerknel martkots Stepan srtov shnorh zbaghvats gyugh"
+ },
+ {
+  "scheme": "it_ca_ea",
+  "input": "վագր աստղ հայր դուստր սանր մարդ",
+  "expected": "vagr astgh hayr dustr sanr mard"
+ },
+ {
+  "scheme": "it_ca_ea",
+  "input": "երգ մարդ եղբայր աղբյուր որդի ժողովուրդ անդամ օդ հոգի աղջիկ վերջ մեջ փորձ օձ դադար Հակոբ գորգ դարդ մերձ կամուրջ",
+  "expected": "yerg mard yeghbayr aghbyur vordi zhoghovurd andam od hogi aghjik verj mej pordz odz dadar Hakob gorg dard merdz kamurj"
+ },
+ {
+  "scheme": "it_ca_ea",
+  "input": "Ռոբերտ Քոչարյան, Եղիազար Ընձակ Թովմաս Ոսկան ով ովքեր Գևորգ Եվգինե Չինար Ցողիկ Ռուբեն Մեր Հայրենիք Խաչատուր",
+  "expected": "Robert Kocharyan, Yeghiazar Yndzak Tovmas Voskan vov vovker Gevorg Yevgine Chinar Tsoghik Ruben Mer Hayrenik Khachatur"
+ },
+ {
+  "scheme": "it_wa",
+  "input": "Երևան",
+  "expected": "Yerevan"
+ },
+ {
+  "scheme": "it_wa",
+  "input": "Եղիշե Չարենց",
+  "expected": "Yeghishe Charents"
+ },
+ {
+  "scheme": "it_wa",
+  "input": "Յովհաննէս Թումանեան",
+  "expected": "Hovhannes Tumanian"
+ },
+ {
+  "scheme": "it_wa",
+  "input": "Իւր արիւն",
+  "expected": "Yur ariun"
+ },
+ {
+  "scheme": "it_wa",
+  "input": "Աստուած",
+  "expected": "Asdvadz"
+ },
+ {
+  "scheme": "it_wa",
+  "input": "ՀԱՅԱՍՏԱՆ",
+  "expected": "HAYASDAN"
+ },
+ {
+  "scheme": "it_wa",
+  "input": "Սայաթ-Նովա",
+  "expected": "Sayat-Nova"
+ },
+ {
+  "scheme": "it_wa",
+  "input": "ինչո՞ւ",
+  "expected": "inchu"
+ },
+ {
+  "scheme": "it_wa",
+  "input": "Ով",
+  "expected": "Vov"
+ },
+ {
+  "scheme": "it_wa",
+  "input": "եմ",
+  "expected": "em"
+ },
+ {
+  "scheme": "it_wa",
+  "input": "և",
+  "expected": "yev"
+ },
+ {
+  "scheme": "it_wa",
+  "input": "ծառայ",
+  "expected": "dzara"
+ },
+ {
+  "scheme": "it_wa",
+  "input": "Նոյ",
+  "expected": "Noy"
+ },
+ {
+  "scheme": "it_wa",
+  "input": "տհաճ",
+  "expected": "dhaj"
+ },
+ {
+  "scheme": "it_wa",
+  "input": "կհ սհ",
+  "expected": "gh sh"
+ },
+ {
+  "scheme": "it_wa",
+  "input": "Բարեւ՝ ինչպէ՞ս ես։",
+  "expected": "Parev, inchbes yes."
+ },
+ {
+  "scheme": "it_wa",
+  "input": "ﬓ",
+  "expected": "mn"
+ },
+ {
+  "scheme": "it_wa",
+  "input": "Առաւօտեան ժամին փոքրիկ ճամբորդը ձիով անցաւ գիւղի աղբիւրի մօտով։ Խաչատուրը զուարթ ծիծաղով պատմեց, թէ Ֆրանսիայից ցորեն եւ շաքար է բերել։ Յովհաննէս Թումանեանի «Անուշ»ը ջերմ սիրոյ ու լեռների երգ է։",
+  "expected": "Aravodian zhamin pokrig jamporte tsiov antsav kiughi aghpiuri modov. Khachadure zvart dzidzaghov badmets, te Fransiayits tsoren yev shakar e perel. Hovhannes Tumaniani «Anush»e cherm siro u lerneri yerk e."
+ },
+ {
+  "scheme": "it_wa",
+  "input": "Մի օր, առավոտյան ժամին, փոքրիկ ճամփորդը ձիով անցավ գյուղի աղբյուրի մոտով։ Խաչատուրը զվարթ ծիծաղով պատմեց, թե Ֆրանսիայից ցորեն և շաքար է բերել։ Ով Ստեփան",
+  "expected": "Mi or, aravodyan zhamin, pokrig jamporte tsiov antsav kyughi aghpyuri modov. Khachadure zvart dzidzaghov badmets, te Fransiayits tsoren yev shakar e perel. Vov Sdepan"
+ },
+ {
+  "scheme": "it_wa",
+  "input": "Ճանաչել զիմաստութիւն եւ զխրատ, իմանալ զբանս հանճարոյ։",
+  "expected": "Janachel zimasdutiun yev zkhrad, imanal zpans hanjaro."
+ },
+ {
+  "scheme": "it_wa",
+  "input": "Մեր ճամփեն խավար, մեր ճամփեն գիշեր,\nՈւ մենք անհատնում\nԷն անլույս մըթնում\nԵրկա՜ր դարերով գընում ենք դեպ վեր\nՀայոց լեռներում,\nԴըժար լեռներում։\n\nՏանում ենք հընուց մեր գանձերն անգին,\nՄեր գանձերը ծով,\nԻնչ որ դարերով\nԵրկնել է, ծընել մեր խորունկ հոգին\nՀայոց լեռներում,\nԲարձըր լեռներում։",
+  "expected": "Mer jampen khavar, mer jampen kisher,\nU menk anhadnum\nEn anluys metnum\nYergar tarerov kenum enk teb ver\nHayots lernerum,\nTezhar lernerum.\n\nDanum enk henuts mer kantsern ankin,\nMer kantsere dzov,\nInch vor tarerov\nYergnel e, dzenel mer khorung hokin\nHayots lernerum,\nPartser lernerum."
+ },
+ {
+  "scheme": "it_wa",
+  "input": "Մեր ճամփեն խաւար, մեր ճամփեն գիշեր,\nՈւ մենք անհատնում\nԷն անլոյս մըթնում\nԵրկա՜ր դարերով գընում ենք դէպ վեր\nՀայոց լեռներում,\nԴըժար լեռներում։\n\nՏանում ենք հընուց մեր գանձերն անգին,\nՄեր գանձերը ծով,\nԻնչ որ դարերով\nԵրկնել է, ծընել մեր խորունկ հոգին\nՀայոց լեռներում,\nԲարձըր լեռներում։",
+  "expected": "Mer jampen khavar, mer jampen kisher,\nU menk anhadnum\nEn anluys metnum\nYergar tarerov kenum enk teb ver\nHayots lernerum,\nTezhar lernerum.\n\nDanum enk henuts mer kantsern ankin,\nMer kantsere dzov,\nInch vor tarerov\nYergnel e, dzenel mer khorung hokin\nHayots lernerum,\nPartser lernerum."
+ },
+ {
+  "scheme": "it_wa",
+  "input": "Թէ ջըլապինդ մըշակն ի՛նչպէս կը փարի\nԻր կոր մաճին, կը պատռէ լանջն հողերուն։\nԵւ սահանքին տակ արփական շողերուն\nԻ՛նչպէս կ՚ըլլան լերկ ակօսները՝ բերրի։\nԹէ շիկագոյն ցորեանն ի՛նչպէս կալին մէջ\nԿը բըրգանայ, եւ աղորիք կը մռընչեն.\nԻ՛նչպէս կ՚յորդի քաղցած խըմորը տաշտէն,\nԶոր հուսկ կ՚եփեն գեղջուկ փուռին մէջ անշէջ։",
+  "expected": "Te chelabint meshagn inchbes ge pari\nIr gor majin, ge badre lanchn hogherun.\nYev sahankin dag arpagan shogherun\nInchbes g'ellan lerg agosnere, perri.\nTe shigakuyn tsoriann inchbes galin mech\nGe perkana, yev aghorik ge mrenchen.\nInchbes g'horti kaghtsadz khemore dashden,\nZor husg g'yepen keghchug purin mech anshech."
+ },
+ {
+  "scheme": "it_wa",
+  "input": "Մկրտիչ դպրոց գրքում երկնել մարտկոց Ստեփան սրտով շնորհ զբաղված գյուղ",
+  "expected": "Mgrdich tbrots krkum yergnel mardgots Sdepan srdov shnorh zpaghvadz kyugh"
+ },
+ {
+  "scheme": "it_wa",
+  "input": "վագր աստղ հայր դուստր սանր մարդ",
+  "expected": "vakr asdgh hayr tusdr sanr mart"
+ },
+ {
+  "scheme": "it_wa",
+  "input": "երգ մարդ եղբայր աղբյուր որդի ժողովուրդ անդամ օդ հոգի աղջիկ վերջ մեջ փորձ օձ դադար Հակոբ գորգ դարդ մերձ կամուրջ",
+  "expected": "yerk mart yeghpayr aghpyur vorti zhoghovurt antam ot hoki aghchig verch mech ports ots tatar Hagop kork tart merts gamurch"
+ },
+ {
+  "scheme": "it_wa",
+  "input": "Ռոբերտ Քոչարյան, Եղիազար Ընձակ Թովմաս Ոսկան ով ովքեր Գևորգ Եվգինե Չինար Ցողիկ Ռուբեն Մեր Հայրենիք Խաչատուր",
+  "expected": "Roperd Kocharyan, Yeghiazar Entsag Tovmas Vosgan vov vovker Kevork Yevkine Chinar Tsoghig Rupen Mer Hayrenik Khachadur"
+ },
+ {
+  "scheme": "ascii",
+  "input": "Երևան",
+  "expected": "Erevan"
+ },
+ {
+  "scheme": "ascii",
+  "input": "Եղիշե Չարենց",
+  "expected": "Eghishe Charenc"
+ },
+ {
+  "scheme": "ascii",
+  "input": "Յովհաննէս Թումանեան",
+  "expected": "Yovhanne's T'umanean"
+ },
+ {
+  "scheme": "ascii",
+  "input": "Իւր արիւն",
+  "expected": "Iwr ariwn"
+ },
+ {
+  "scheme": "ascii",
+  "input": "Աստուած",
+  "expected": "Astuac'"
+ },
+ {
+  "scheme": "ascii",
+  "input": "ՀԱՅԱՍՏԱՆ",
+  "expected": "HAYASTAN"
+ },
+ {
+  "scheme": "ascii",
+  "input": "Սայաթ-Նովա",
+  "expected": "Sayat'-Nova"
+ },
+ {
+  "scheme": "ascii",
+  "input": "ինչո՞ւ",
+  "expected": "inchu"
+ },
+ {
+  "scheme": "ascii",
+  "input": "Ով",
+  "expected": "Ov"
+ },
+ {
+  "scheme": "ascii",
+  "input": "եմ",
+  "expected": "em"
+ },
+ {
+  "scheme": "ascii",
+  "input": "և",
+  "expected": "ev"
+ },
+ {
+  "scheme": "ascii",
+  "input": "ծառայ",
+  "expected": "c'array"
+ },
+ {
+  "scheme": "ascii",
+  "input": "Նոյ",
+  "expected": "Noy"
+ },
+ {
+  "scheme": "ascii",
+  "input": "տհաճ",
+  "expected": "thatw"
+ },
+ {
+  "scheme": "ascii",
+  "input": "կհ սհ",
+  "expected": "kh sh"
+ },
+ {
+  "scheme": "ascii",
+  "input": "Բարեւ՝ ինչպէ՞ս ես։",
+  "expected": "Barew, inchpe's es."
+ },
+ {
+  "scheme": "ascii",
+  "input": "ﬓ",
+  "expected": "mn"
+ },
+ {
+  "scheme": "ascii",
+  "input": "Առաւօտեան ժամին փոքրիկ ճամբորդը ձիով անցաւ գիւղի աղբիւրի մօտով։ Խաչատուրը զուարթ ծիծաղով պատմեց, թէ Ֆրանսիայից ցորեն եւ շաքար է բերել։ Յովհաննէս Թումանեանի «Անուշ»ը ջերմ սիրոյ ու լեռների երգ է։",
+  "expected": "Arrawotean zhamin p'ok'rik twambordy' dziov ancaw giwghi aghbiwri motov. Xachatury' zuart' c'ic'aghov patmec, t'e' Fransiayic coren ew shak'ar e' berel. Yovhanne's T'umaneani «Anush»y' jerm siroy u lerrneri erg e'."
+ },
+ {
+  "scheme": "ascii",
+  "input": "Մի օր, առավոտյան ժամին, փոքրիկ ճամփորդը ձիով անցավ գյուղի աղբյուրի մոտով։ Խաչատուրը զվարթ ծիծաղով պատմեց, թե Ֆրանսիայից ցորեն և շաքար է բերել։ Ով Ստեփան",
+  "expected": "Mi or, arravotyan zhamin, p'ok'rik twamp'ordy' dziov ancav gyughi aghbyuri motov. Xachatury' zvart' c'ic'aghov patmec, t'e Fransiayic coren ev shak'ar e' berel. Ov Step'an"
+ },
+ {
+  "scheme": "ascii",
+  "input": "Ճանաչել զիմաստութիւն եւ զխրատ, իմանալ զբանս հանճարոյ։",
+  "expected": "Twanachel zimastut'iwn ew zxrat, imanal zbans hantwaroy."
+ },
+ {
+  "scheme": "ascii",
+  "input": "Մեր ճամփեն խավար, մեր ճամփեն գիշեր,\nՈւ մենք անհատնում\nԷն անլույս մըթնում\nԵրկա՜ր դարերով գընում ենք դեպ վեր\nՀայոց լեռներում,\nԴըժար լեռներում։\n\nՏանում ենք հընուց մեր գանձերն անգին,\nՄեր գանձերը ծով,\nԻնչ որ դարերով\nԵրկնել է, ծընել մեր խորունկ հոգին\nՀայոց լեռներում,\nԲարձըր լեռներում։",
+  "expected": "Mer twamp'en xavar, mer twamp'en gisher,\nU menk' anhatnum\nE'n anluys my't'num\nErkar darerov gy'num enk' dep ver\nHayoc lerrnerum,\nDy'zhar lerrnerum.\n\nTanum enk' hy'nuc mer gandzern angin,\nMer gandzery' c'ov,\nInch vor darerov\nErknel e', c'y'nel mer xorunk hogin\nHayoc lerrnerum,\nBardzy'r lerrnerum."
+ },
+ {
+  "scheme": "ascii",
+  "input": "Մեր ճամփեն խաւար, մեր ճամփեն գիշեր,\nՈւ մենք անհատնում\nԷն անլոյս մըթնում\nԵրկա՜ր դարերով գընում ենք դէպ վեր\nՀայոց լեռներում,\nԴըժար լեռներում։\n\nՏանում ենք հընուց մեր գանձերն անգին,\nՄեր գանձերը ծով,\nԻնչ որ դարերով\nԵրկնել է, ծընել մեր խորունկ հոգին\nՀայոց լեռներում,\nԲարձըր լեռներում։",
+  "expected": "Mer twamp'en xawar, mer twamp'en gisher,\nU menk' anhatnum\nE'n anloys my't'num\nErkar darerov gy'num enk' de'p ver\nHayoc lerrnerum,\nDy'zhar lerrnerum.\n\nTanum enk' hy'nuc mer gandzern angin,\nMer gandzery' c'ov,\nInch vor darerov\nErknel e', c'y'nel mer xorunk hogin\nHayoc lerrnerum,\nBardzy'r lerrnerum."
+ },
+ {
+  "scheme": "ascii",
+  "input": "Թէ ջըլապինդ մըշակն ի՛նչպէս կը փարի\nԻր կոր մաճին, կը պատռէ լանջն հողերուն։\nԵւ սահանքին տակ արփական շողերուն\nԻ՛նչպէս կ՚ըլլան լերկ ակօսները՝ բերրի։\nԹէ շիկագոյն ցորեանն ի՛նչպէս կալին մէջ\nԿը բըրգանայ, եւ աղորիք կը մռընչեն.\nԻ՛նչպէս կ՚յորդի քաղցած խըմորը տաշտէն,\nԶոր հուսկ կ՚եփեն գեղջուկ փուռին մէջ անշէջ։",
+  "expected": "T'e' jy'lapind my'shakn inchpe's ky' p'ari\nIr kor matwin, ky' patrre' lanjn hogherun.\nEw sahank'in tak arp'akan shogherun\nInchpe's k'y'llan lerk akosnery', berri.\nT'e' shikagoyn coreann inchpe's kalin me'j\nKy' by'rganay, ew aghorik' ky' mrry'nchen.\nInchpe's k'yordi k'aghcac' xy'mory' tashte'n,\nZor husk k'ep'en geghjuk p'urrin me'j anshe'j."
+ },
+ {
+  "scheme": "ascii",
+  "input": "Մկրտիչ դպրոց գրքում երկնել մարտկոց Ստեփան սրտով շնորհ զբաղված գյուղ",
+  "expected": "Mkrtich dproc grk'um erknel martkoc Step'an srtov shnorh zbaghvac' gyugh"
+ },
+ {
+  "scheme": "ascii",
+  "input": "վագր աստղ հայր դուստր սանր մարդ",
+  "expected": "vagr astgh hayr dustr sanr mard"
+ },
+ {
+  "scheme": "ascii",
+  "input": "երգ մարդ եղբայր աղբյուր որդի ժողովուրդ անդամ օդ հոգի աղջիկ վերջ մեջ փորձ օձ դադար Հակոբ գորգ դարդ մերձ կամուրջ",
+  "expected": "erg mard eghbayr aghbyur vordi zhoghovurd andam od hogi aghjik verj mej p'ordz odz dadar Hakob gorg dard merdz kamurj"
+ },
+ {
+  "scheme": "ascii",
+  "input": "Ռոբերտ Քոչարյան, Եղիազար Ընձակ Թովմաս Ոսկան ով ովքեր Գևորգ Եվգինե Չինար Ցողիկ Ռուբեն Մեր Հայրենիք Խաչատուր",
+  "expected": "Rrobert K'ocharyan, Eghiazar Y'ndzak T'ovmas Voskan ov ovk'er Gevorg Evgine Chinar Coghik Rruben Mer Hayrenik' Xachatur"
+ },
+ {
+  "scheme": "ascii_wa",
+  "input": "Երևան",
+  "expected": "Erevan"
+ },
+ {
+  "scheme": "ascii_wa",
+  "input": "Եղիշե Չարենց",
+  "expected": "Eghishe Charenc"
+ },
+ {
+  "scheme": "ascii_wa",
+  "input": "Յովհաննէս Թումանեան",
+  "expected": "H'ovhanne's T'umanean"
+ },
+ {
+  "scheme": "ascii_wa",
+  "input": "Իւր արիւն",
+  "expected": "Iwr ariwn"
+ },
+ {
+  "scheme": "ascii_wa",
+  "input": "Աստուած",
+  "expected": "Asduadz"
+ },
+ {
+  "scheme": "ascii_wa",
+  "input": "ՀԱՅԱՍՏԱՆ",
+  "expected": "HAH'ASDAN"
+ },
+ {
+  "scheme": "ascii_wa",
+  "input": "Սայաթ-Նովա",
+  "expected": "Sah'at'-Nova"
+ },
+ {
+  "scheme": "ascii_wa",
+  "input": "ինչո՞ւ",
+  "expected": "inchu"
+ },
+ {
+  "scheme": "ascii_wa",
+  "input": "Ով",
+  "expected": "Ov"
+ },
+ {
+  "scheme": "ascii_wa",
+  "input": "եմ",
+  "expected": "em"
+ },
+ {
+  "scheme": "ascii_wa",
+  "input": "և",
+  "expected": "ev"
+ },
+ {
+  "scheme": "ascii_wa",
+  "input": "ծառայ",
+  "expected": "dzarrah'"
+ },
+ {
+  "scheme": "ascii_wa",
+  "input": "Նոյ",
+  "expected": "Noh'"
+ },
+ {
+  "scheme": "ascii_wa",
+  "input": "տհաճ",
+  "expected": "dhaj"
+ },
+ {
+  "scheme": "ascii_wa",
+  "input": "կհ սհ",
+  "expected": "gh sh"
+ },
+ {
+  "scheme": "ascii_wa",
+  "input": "Բարեւ՝ ինչպէ՞ս ես։",
+  "expected": "Parew, inchbe's es."
+ },
+ {
+  "scheme": "ascii_wa",
+  "input": "ﬓ",
+  "expected": "mn"
+ },
+ {
+  "scheme": "ascii_wa",
+  "input": "Առաւօտեան ժամին փոքրիկ ճամբորդը ձիով անցաւ գիւղի աղբիւրի մօտով։ Խաչատուրը զուարթ ծիծաղով պատմեց, թէ Ֆրանսիայից ցորեն եւ շաքար է բերել։ Յովհաննէս Թումանեանի «Անուշ»ը ջերմ սիրոյ ու լեռների երգ է։",
+  "expected": "Arrawodean zhamin p'ok'rig jamporty tziov ancaw kiwghi aghpiwri modov. Xachadury zuart' dzidzaghov badmec, t'e' Fransiah'ic coren ew shak'ar e' perel. H'ovhanne's T'umaneani «Anush»y ch'erm siroh' u lerrneri erk e'."
+ },
+ {
+  "scheme": "ascii_wa",
+  "input": "Մի օր, առավոտյան ժամին, փոքրիկ ճամփորդը ձիով անցավ գյուղի աղբյուրի մոտով։ Խաչատուրը զվարթ ծիծաղով պատմեց, թե Ֆրանսիայից ցորեն և շաքար է բերել։ Ով Ստեփան",
+  "expected": "Mi or, arravodh'an zhamin, p'ok'rig jamp'orty tziov ancav kh'ughi aghph'uri modov. Xachadury zvart' dzidzaghov badmec, t'e Fransiah'ic coren ev shak'ar e' perel. Ov Sdep'an"
+ },
+ {
+  "scheme": "ascii_wa",
+  "input": "Ճանաչել զիմաստութիւն եւ զխրատ, իմանալ զբանս հանճարոյ։",
+  "expected": "Janachel zimasdut'iwn ew zxrad, imanal zpans hanjaroh'."
+ },
+ {
+  "scheme": "ascii_wa",
+  "input": "Մեր ճամփեն խավար, մեր ճամփեն գիշեր,\nՈւ մենք անհատնում\nԷն անլույս մըթնում\nԵրկա՜ր դարերով գընում ենք դեպ վեր\nՀայոց լեռներում,\nԴըժար լեռներում։\n\nՏանում ենք հընուց մեր գանձերն անգին,\nՄեր գանձերը ծով,\nԻնչ որ դարերով\nԵրկնել է, ծընել մեր խորունկ հոգին\nՀայոց լեռներում,\nԲարձըր լեռներում։",
+  "expected": "Mer jamp'en xavar, mer jamp'en kisher,\nU menk' anhadnum\nE'n anluh's myt'num\nErgar tarerov kynum enk' teb ver\nHah'oc lerrnerum,\nTyzhar lerrnerum.\n\nDanum enk' hynuc mer kantzern ankin,\nMer kantzery dzov,\nInch vor tarerov\nErgnel e', dzynel mer xorung hokin\nHah'oc lerrnerum,\nPartzyr lerrnerum."
+ },
+ {
+  "scheme": "ascii_wa",
+  "input": "Մեր ճամփեն խաւար, մեր ճամփեն գիշեր,\nՈւ մենք անհատնում\nԷն անլոյս մըթնում\nԵրկա՜ր դարերով գընում ենք դէպ վեր\nՀայոց լեռներում,\nԴըժար լեռներում։\n\nՏանում ենք հընուց մեր գանձերն անգին,\nՄեր գանձերը ծով,\nԻնչ որ դարերով\nԵրկնել է, ծընել մեր խորունկ հոգին\nՀայոց լեռներում,\nԲարձըր լեռներում։",
+  "expected": "Mer jamp'en xawar, mer jamp'en kisher,\nU menk' anhadnum\nE'n anloh's myt'num\nErgar tarerov kynum enk' te'b ver\nHah'oc lerrnerum,\nTyzhar lerrnerum.\n\nDanum enk' hynuc mer kantzern ankin,\nMer kantzery dzov,\nInch vor tarerov\nErgnel e', dzynel mer xorung hokin\nHah'oc lerrnerum,\nPartzyr lerrnerum."
+ },
+ {
+  "scheme": "ascii_wa",
+  "input": "Թէ ջըլապինդ մըշակն ի՛նչպէս կը փարի\nԻր կոր մաճին, կը պատռէ լանջն հողերուն։\nԵւ սահանքին տակ արփական շողերուն\nԻ՛նչպէս կ՚ըլլան լերկ ակօսները՝ բերրի։\nԹէ շիկագոյն ցորեանն ի՛նչպէս կալին մէջ\nԿը բըրգանայ, եւ աղորիք կը մռընչեն.\nԻ՛նչպէս կ՚յորդի քաղցած խըմորը տաշտէն,\nԶոր հուսկ կ՚եփեն գեղջուկ փուռին մէջ անշէջ։",
+  "expected": "T'e' ch'ylabint myshagn inchbe's gy p'ari\nIr gor majin, gy badrre' lanch'n hogherun.\nEw sahank'in dag arp'agan shogherun\nInchbe's g'yllan lerg agosnery, perri.\nT'e' shigakoh'n coreann inchbe's galin me'ch'\nGy pyrkanah', ew aghorik' gy mrrynchen.\nInchbe's g'h'orti k'aghcadz xymory dashde'n,\nZor husg g'ep'en keghch'ug p'urrin me'ch' anshe'ch'."
+ },
+ {
+  "scheme": "ascii_wa",
+  "input": "Մկրտիչ դպրոց գրքում երկնել մարտկոց Ստեփան սրտով շնորհ զբաղված գյուղ",
+  "expected": "Mgrdich tbroc krk'um ergnel mardgoc Sdep'an srdov shnorh zpaghvadz kh'ugh"
+ },
+ {
+  "scheme": "ascii_wa",
+  "input": "վագր աստղ հայր դուստր սանր մարդ",
+  "expected": "vakr asdgh hah'r tusdr sanr mart"
+ },
+ {
+  "scheme": "ascii_wa",
+  "input": "երգ մարդ եղբայր աղբյուր որդի ժողովուրդ անդամ օդ հոգի աղջիկ վերջ մեջ փորձ օձ դադար Հակոբ գորգ դարդ մերձ կամուրջ",
+  "expected": "erk mart eghpah'r aghph'ur vorti zhoghovurt antam ot hoki aghch'ig verch' mech' p'ortz otz tatar Hagop kork tart mertz gamurch'"
+ },
+ {
+  "scheme": "ascii_wa",
+  "input": "Ռոբերտ Քոչարյան, Եղիազար Ընձակ Թովմաս Ոսկան ով ովքեր Գևորգ Եվգինե Չինար Ցողիկ Ռուբեն Մեր Հայրենիք Խաչատուր",
+  "expected": "Rroperd K'ocharh'an, Eghiazar Yntzag T'ovmas Vosgan ov ovk'er Kevork Evkine Chinar Coghig Rrupen Mer Hah'renik' Xachadur"
+ },
+ {
+  "scheme": "chat",
+  "input": "Երևան",
+  "expected": "Yerevan"
+ },
+ {
+  "scheme": "chat",
+  "input": "Եղիշե Չարենց",
+  "expected": "Yeghishe Charenc"
+ },
+ {
+  "scheme": "chat",
+  "input": "Յովհաննէս Թումանեան",
+  "expected": "Yovhannes Tumanean"
+ },
+ {
+  "scheme": "chat",
+  "input": "Իւր արիւն",
+  "expected": "Ivr arivn"
+ },
+ {
+  "scheme": "chat",
+  "input": "Աստուած",
+  "expected": "Astuats"
+ },
+ {
+  "scheme": "chat",
+  "input": "ՀԱՅԱՍՏԱՆ",
+  "expected": "HAYASTAN"
+ },
+ {
+  "scheme": "chat",
+  "input": "Սայաթ-Նովա",
+  "expected": "Sayat-Nova"
+ },
+ {
+  "scheme": "chat",
+  "input": "ինչո՞ւ",
+  "expected": "inchu"
+ },
+ {
+  "scheme": "chat",
+  "input": "Ով",
+  "expected": "Ov"
+ },
+ {
+  "scheme": "chat",
+  "input": "եմ",
+  "expected": "em"
+ },
+ {
+  "scheme": "chat",
+  "input": "և",
+  "expected": "yev"
+ },
+ {
+  "scheme": "chat",
+  "input": "ծառայ",
+  "expected": "tsaray"
+ },
+ {
+  "scheme": "chat",
+  "input": "Նոյ",
+  "expected": "Noy"
+ },
+ {
+  "scheme": "chat",
+  "input": "տհաճ",
+  "expected": "thach"
+ },
+ {
+  "scheme": "chat",
+  "input": "կհ սհ",
+  "expected": "kh sh"
+ },
+ {
+  "scheme": "chat",
+  "input": "Բարեւ՝ ինչպէ՞ս ես։",
+  "expected": "Barev, inchpes yes."
+ },
+ {
+  "scheme": "chat",
+  "input": "ﬓ",
+  "expected": "mn"
+ },
+ {
+  "scheme": "chat",
+  "input": "Առաւօտեան ժամին փոքրիկ ճամբորդը ձիով անցաւ գիւղի աղբիւրի մօտով։ Խաչատուրը զուարթ ծիծաղով պատմեց, թէ Ֆրանսիայից ցորեն եւ շաքար է բերել։ Յովհաննէս Թումանեանի «Անուշ»ը ջերմ սիրոյ ու լեռների երգ է։",
+  "expected": "Aravotean zhamin poqrik chambordy dziov ancav givghi aghbivri motov. Xachatury zuart tsitsaghov patmec, te Fransiayic coren yev shaqar e berel. Yovhannes Tumaneani «Anush»y jerm siroy u lerneri yerg e."
+ },
+ {
+  "scheme": "chat",
+  "input": "Մի օր, առավոտյան ժամին, փոքրիկ ճամփորդը ձիով անցավ գյուղի աղբյուրի մոտով։ Խաչատուրը զվարթ ծիծաղով պատմեց, թե Ֆրանսիայից ցորեն և շաքար է բերել։ Ով Ստեփան",
+  "expected": "Mi or, aravotyan zhamin, poqrik champordy dziov ancav gyughi aghbyuri motov. Xachatury zvart tsitsaghov patmec, te Fransiayic coren yev shaqar e berel. Ov Stepan"
+ },
+ {
+  "scheme": "chat",
+  "input": "Ճանաչել զիմաստութիւն եւ զխրատ, իմանալ զբանս հանճարոյ։",
+  "expected": "Chanachel zimastutivn yev zxrat, imanal zbans hancharoy."
+ },
+ {
+  "scheme": "chat",
+  "input": "Մեր ճամփեն խավար, մեր ճամփեն գիշեր,\nՈւ մենք անհատնում\nԷն անլույս մըթնում\nԵրկա՜ր դարերով գընում ենք դեպ վեր\nՀայոց լեռներում,\nԴըժար լեռներում։\n\nՏանում ենք հընուց մեր գանձերն անգին,\nՄեր գանձերը ծով,\nԻնչ որ դարերով\nԵրկնել է, ծընել մեր խորունկ հոգին\nՀայոց լեռներում,\nԲարձըր լեռներում։",
+  "expected": "Mer champen xavar, mer champen gisher,\nU menq anhatnum\nEn anluys mytnum\nYerkar darerov gynum enq dep ver\nHayoc lernerum,\nDyzhar lernerum.\n\nTanum enq hynuc mer gandzern angin,\nMer gandzery tsov,\nInch vor darerov\nYerknel e, tsynel mer xorunk hogin\nHayoc lernerum,\nBardzyr lernerum."
+ },
+ {
+  "scheme": "chat",
+  "input": "Մեր ճամփեն խաւար, մեր ճամփեն գիշեր,\nՈւ մենք անհատնում\nԷն անլոյս մըթնում\nԵրկա՜ր դարերով գընում ենք դէպ վեր\nՀայոց լեռներում,\nԴըժար լեռներում։\n\nՏանում ենք հընուց մեր գանձերն անգին,\nՄեր գանձերը ծով,\nԻնչ որ դարերով\nԵրկնել է, ծընել մեր խորունկ հոգին\nՀայոց լեռներում,\nԲարձըր լեռներում։",
+  "expected": "Mer champen xavar, mer champen gisher,\nU menq anhatnum\nEn anloys mytnum\nYerkar darerov gynum enq dep ver\nHayoc lernerum,\nDyzhar lernerum.\n\nTanum enq hynuc mer gandzern angin,\nMer gandzery tsov,\nInch vor darerov\nYerknel e, tsynel mer xorunk hogin\nHayoc lernerum,\nBardzyr lernerum."
+ },
+ {
+  "scheme": "chat",
+  "input": "Թէ ջըլապինդ մըշակն ի՛նչպէս կը փարի\nԻր կոր մաճին, կը պատռէ լանջն հողերուն։\nԵւ սահանքին տակ արփական շողերուն\nԻ՛նչպէս կ՚ըլլան լերկ ակօսները՝ բերրի։\nԹէ շիկագոյն ցորեանն ի՛նչպէս կալին մէջ\nԿը բըրգանայ, եւ աղորիք կը մռընչեն.\nԻ՛նչպէս կ՚յորդի քաղցած խըմորը տաշտէն,\nԶոր հուսկ կ՚եփեն գեղջուկ փուռին մէջ անշէջ։",
+  "expected": "Te jylapind myshakn inchpes ky pari\nIr kor machin, ky patre lanjn hogherun.\nYev sahanqin tak arpakan shogherun\nInchpes k'yllan lerk akosnery, berri.\nTe shikagoyn coreann inchpes kalin mej\nKy byrganay, yev aghoriq ky mrynchen.\nInchpes k'yordi qaghcats xymory tashten,\nZor husk k'yepen geghjuk purin mej anshej."
+ },
+ {
+  "scheme": "chat",
+  "input": "Մկրտիչ դպրոց գրքում երկնել մարտկոց Ստեփան սրտով շնորհ զբաղված գյուղ",
+  "expected": "Mkrtich dproc grqum yerknel martkoc Stepan srtov shnorh zbaghvats gyugh"
+ },
+ {
+  "scheme": "chat",
+  "input": "վագր աստղ հայր դուստր սանր մարդ",
+  "expected": "vagr astgh hayr dustr sanr mard"
+ },
+ {
+  "scheme": "chat",
+  "input": "երգ մարդ եղբայր աղբյուր որդի ժողովուրդ անդամ օդ հոգի աղջիկ վերջ մեջ փորձ օձ դադար Հակոբ գորգ դարդ մերձ կամուրջ",
+  "expected": "yerg mard yeghbayr aghbyur vordi zhoghovurd andam od hogi aghjik verj mej pordz odz dadar Hakob gorg dard merdz kamurj"
+ },
+ {
+  "scheme": "chat",
+  "input": "Ռոբերտ Քոչարյան, Եղիազար Ընձակ Թովմաս Ոսկան ով ովքեր Գևորգ Եվգինե Չինար Ցողիկ Ռուբեն Մեր Հայրենիք Խաչատուր",
+  "expected": "Robert Qocharyan, Yeghiazar Yndzak Tovmas Voskan ov ovqer Gevorg Yevgine Chinar Coghik Ruben Mer Hayreniq Xachatur"
+ },
+ {
+  "scheme": "ipa_ea",
+  "input": "Երևան",
+  "expected": "jɛɾɛvɑn"
+ },
+ {
+  "scheme": "ipa_ea",
+  "input": "Եղիշե Չարենց",
+  "expected": "jɛʁiʃɛ t͡ʃʰɑɾɛnt͡sʰ"
+ },
+ {
+  "scheme": "ipa_ea",
+  "input": "Յովհաննէս Թումանեան",
+  "expected": "jɔvhɑnnɛs tʰumɑnɛɑn"
+ },
+ {
+  "scheme": "ipa_ea",
+  "input": "Իւր արիւն",
+  "expected": "ivəɾ ɑɾivn"
+ },
+ {
+  "scheme": "ipa_ea",
+  "input": "Աստուած",
+  "expected": "ɑstvɑt͡s"
+ },
+ {
+  "scheme": "ipa_ea",
+  "input": "ՀԱՅԱՍՏԱՆ",
+  "expected": "hɑjɑstɑn"
+ },
+ {
+  "scheme": "ipa_ea",
+  "input": "Սայաթ-Նովա",
+  "expected": "sɑjɑtʰ-nɔvɑ"
+ },
+ {
+  "scheme": "ipa_ea",
+  "input": "ինչո՞ւ",
+  "expected": "int͡ʃʰu"
+ },
+ {
+  "scheme": "ipa_ea",
+  "input": "Ով",
+  "expected": "ov"
+ },
+ {
+  "scheme": "ipa_ea",
+  "input": "եմ",
+  "expected": "ɛm"
+ },
+ {
+  "scheme": "ipa_ea",
+  "input": "և",
+  "expected": "jɛv"
+ },
+ {
+  "scheme": "ipa_ea",
+  "input": "ծառայ",
+  "expected": "t͡sɑrɑj"
+ },
+ {
+  "scheme": "ipa_ea",
+  "input": "Նոյ",
+  "expected": "nɔj"
+ },
+ {
+  "scheme": "ipa_ea",
+  "input": "տհաճ",
+  "expected": "təhɑt͡ʃ"
+ },
+ {
+  "scheme": "ipa_ea",
+  "input": "կհ սհ",
+  "expected": "kh sh"
+ },
+ {
+  "scheme": "ipa_ea",
+  "input": "Բարեւ՝ ինչպէ՞ս ես։",
+  "expected": "bɑɾɛv, int͡ʃʰpɛs jɛs."
+ },
+ {
+  "scheme": "ipa_ea",
+  "input": "ﬓ",
+  "expected": "mn"
+ },
+ {
+  "scheme": "ipa_ea",
+  "input": "Առաւօտեան ժամին փոքրիկ ճամբորդը ձիով անցաւ գիւղի աղբիւրի մօտով։ Խաչատուրը զուարթ ծիծաղով պատմեց, թէ Ֆրանսիայից ցորեն եւ շաքար է բերել։ Յովհաննէս Թումանեանի «Անուշ»ը ջերմ սիրոյ ու լեռների երգ է։",
+  "expected": "ɑrɑvotɛɑn ʒɑmin pʰɔkʰɾik t͡ʃɑmbɔɾdə d͡ziɔv ɑnt͡sʰɑv ɡivʁi ɑχpivɾi motɔv. χɑt͡ʃʰɑtuɾə zvɑɾtʰ t͡sit͡sɑʁɔv pɑtmɛt͡sʰ, tʰɛ fɾɑnsiɑjit͡sʰ t͡sʰɔɾɛn jɛv ʃɑkʰɑɾ ɛ bɛɾɛl. jɔvhɑnnɛs tʰumɑnɛɑni «ɑnuʃ»ə d͡ʒɛɾm siɾɔj u lɛrnɛɾi jɛɾkʰ ɛ."
+ },
+ {
+  "scheme": "ipa_ea",
+  "input": "Մի օր, առավոտյան ժամին, փոքրիկ ճամփորդը ձիով անցավ գյուղի աղբյուրի մոտով։ Խաչատուրը զվարթ ծիծաղով պատմեց, թե Ֆրանսիայից ցորեն և շաքար է բերել։ Ով Ստեփան",
+  "expected": "mi oɾ, ɑrɑvɔtjɑn ʒɑmin, pʰɔkʰɾik t͡ʃɑmpʰɔɾdə d͡ziɔv ɑnt͡sʰɑv ɡjuʁi ɑχpjuɾi mɔtɔv. χɑt͡ʃʰɑtuɾə zəvɑɾtʰ t͡sit͡sɑʁɔv pɑtmɛt͡sʰ, tʰɛ fɾɑnsiɑjit͡sʰ t͡sʰɔɾɛn jɛv ʃɑkʰɑɾ ɛ bɛɾɛl. ov stɛpʰɑn"
+ },
+ {
+  "scheme": "ipa_ea",
+  "input": "Ճանաչել զիմաստութիւն եւ զխրատ, իմանալ զբանս հանճարոյ։",
+  "expected": "t͡ʃɑnɑt͡ʃʰɛl zimɑstutʰivn jɛv zəχɾɑt, imɑnɑl zbɑns hɑnt͡ʃɑɾɔj."
+ },
+ {
+  "scheme": "ipa_ea",
+  "input": "Մեր ճամփեն խավար, մեր ճամփեն գիշեր,\nՈւ մենք անհատնում\nԷն անլույս մըթնում\nԵրկա՜ր դարերով գընում ենք դեպ վեր\nՀայոց լեռներում,\nԴըժար լեռներում։\n\nՏանում ենք հընուց մեր գանձերն անգին,\nՄեր գանձերը ծով,\nԻնչ որ դարերով\nԵրկնել է, ծընել մեր խորունկ հոգին\nՀայոց լեռներում,\nԲարձըր լեռներում։",
+  "expected": "mɛɾ t͡ʃɑmpʰɛn χɑvɑɾ, mɛɾ t͡ʃɑmpʰɛn ɡiʃɛɾ,\nu mɛnkʰ ɑnhɑtnum\nɛn ɑnlujs mətʰnum\njɛɾkɑɾ dɑɾɛɾɔv ɡənum ɛnkʰ dɛp vɛɾ\nhɑjɔt͡sʰ lɛrnɛɾum,\ndəʒɑɾ lɛrnɛɾum.\n\ntɑnum ɛnkʰ hənut͡sʰ mɛɾ ɡɑnd͡zɛɾn ɑnɡin,\nmɛɾ ɡɑnd͡zɛɾə t͡sɔv,\nint͡ʃʰ vɔɾ dɑɾɛɾɔv\njɛɾknɛl ɛ, t͡sənɛl mɛɾ χɔɾunk hɔkʰin\nhɑjɔt͡sʰ lɛrnɛɾum,\nbɑɾt͡sʰəɾ lɛrnɛɾum."
+ },
+ {
+  "scheme": "ipa_ea",
+  "input": "Մեր ճամփեն խաւար, մեր ճամփեն գիշեր,\nՈւ մենք անհատնում\nԷն անլոյս մըթնում\nԵրկա՜ր դարերով գընում ենք դէպ վեր\nՀայոց լեռներում,\nԴըժար լեռներում։\n\nՏանում ենք հընուց մեր գանձերն անգին,\nՄեր գանձերը ծով,\nԻնչ որ դարերով\nԵրկնել է, ծընել մեր խորունկ հոգին\nՀայոց լեռներում,\nԲարձըր լեռներում։",
+  "expected": "mɛɾ t͡ʃɑmpʰɛn χɑvɑɾ, mɛɾ t͡ʃɑmpʰɛn ɡiʃɛɾ,\nu mɛnkʰ ɑnhɑtnum\nɛn ɑnlɔjs mətʰnum\njɛɾkɑɾ dɑɾɛɾɔv ɡənum ɛnkʰ dɛp vɛɾ\nhɑjɔt͡sʰ lɛrnɛɾum,\ndəʒɑɾ lɛrnɛɾum.\n\ntɑnum ɛnkʰ hənut͡sʰ mɛɾ ɡɑnd͡zɛɾn ɑnɡin,\nmɛɾ ɡɑnd͡zɛɾə t͡sɔv,\nint͡ʃʰ vɔɾ dɑɾɛɾɔv\njɛɾknɛl ɛ, t͡sənɛl mɛɾ χɔɾunk hɔkʰin\nhɑjɔt͡sʰ lɛrnɛɾum,\nbɑɾt͡sʰəɾ lɛrnɛɾum."
+ },
+ {
+  "scheme": "ipa_ea",
+  "input": "Թէ ջըլապինդ մըշակն ի՛նչպէս կը փարի\nԻր կոր մաճին, կը պատռէ լանջն հողերուն։\nԵւ սահանքին տակ արփական շողերուն\nԻ՛նչպէս կ՚ըլլան լերկ ակօսները՝ բերրի։\nԹէ շիկագոյն ցորեանն ի՛նչպէս կալին մէջ\nԿը բըրգանայ, եւ աղորիք կը մռընչեն.\nԻ՛նչպէս կ՚յորդի քաղցած խըմորը տաշտէն,\nԶոր հուսկ կ՚եփեն գեղջուկ փուռին մէջ անշէջ։",
+  "expected": "tʰɛ d͡ʒəlɑpind məʃɑkn int͡ʃʰpɛs kə pʰɑɾi\niɾ kɔɾ mɑt͡ʃin, kə pɑtrɛ lɑnd͡ʒn hɔʁɛɾun.\njɛv sɑhɑnkʰin tɑk ɑɾpʰɑkɑn ʃɔʁɛɾun\nint͡ʃʰpɛs k'əllɑn lɛɾk ɑkosnɛɾə, bɛɾɾi.\ntʰɛ ʃikɑɡɔjn t͡sʰɔɾɛɑnn int͡ʃʰpɛs kɑlin mɛd͡ʒ\nkə bəɾɡɑnɑj, jɛv ɑʁɔɾikʰ kə mərənt͡ʃʰɛn.\nint͡ʃʰpɛs k'jɔɾdi kʰɑʁt͡sʰɑt͡s χəmɔɾə tɑʃtɛn,\nzɔɾ husk k'jɛpʰɛn ɡɛʁd͡ʒuk pʰurin mɛd͡ʒ ɑnʃɛd͡ʒ."
+ },
+ {
+  "scheme": "ipa_ea",
+  "input": "Մկրտիչ դպրոց գրքում երկնել մարտկոց Ստեփան սրտով շնորհ զբաղված գյուղ",
+  "expected": "məkəɾtit͡ʃʰ dəpɾɔt͡sʰ ɡəɾkʰum jɛɾknɛl mɑɾtkɔt͡sʰ stɛpʰɑn səɾtɔv ʃənɔɾh zbɑʁvɑt͡s ɡjuʁ"
+ },
+ {
+  "scheme": "ipa_ea",
+  "input": "վագր աստղ հայր դուստր սանր մարդ",
+  "expected": "vɑɡəɾ ɑstəʁ hɑjɾ dustəɾ sɑnəɾ mɑɾtʰ"
+ },
+ {
+  "scheme": "ipa_ea",
+  "input": "երգ մարդ եղբայր աղբյուր որդի ժողովուրդ անդամ օդ հոգի աղջիկ վերջ մեջ փորձ օձ դադար Հակոբ գորգ դարդ մերձ կամուրջ",
+  "expected": "jɛɾkʰ mɑɾtʰ jɛχpɑjɾ ɑχpjuɾ vɔɾtʰi ʒɔʁɔvuɾtʰ ɑntʰɑm otʰ hɔkʰi ɑχt͡ʃʰik vɛɾt͡ʃʰ mɛt͡ʃʰ pʰɔɾt͡sʰ ot͡sʰ dɑtʰɑɾ hɑkɔpʰ ɡɔɾɡ dɑɾd mɛɾd͡z kɑmuɾd͡ʒ"
+ },
+ {
+  "scheme": "ipa_ea",
+  "input": "Ռոբերտ Քոչարյան, Եղիազար Ընձակ Թովմաս Ոսկան ով ովքեր Գևորգ Եվգինե Չինար Ցողիկ Ռուբեն Մեր Հայրենիք Խաչատուր",
+  "expected": "rɔbɛɾt kʰɔt͡ʃʰɑɾjɑn, jɛʁiɑzɑɾ ənd͡zɑk tʰɔvmɑs vɔskɑn ov ovkʰɛɾ ɡɛvɔɾkʰ jɛvɡinɛ t͡ʃʰinɑɾ t͡sʰɔʁik rubɛn mɛɾ hɑjɾɛnikʰ χɑt͡ʃʰɑtuɾ"
+ },
+ {
+  "scheme": "ipa_wa",
+  "input": "Երևան",
+  "expected": "jɛɾɛvɑn"
+ },
+ {
+  "scheme": "ipa_wa",
+  "input": "Եղիշե Չարենց",
+  "expected": "jɛʁiʃɛ t͡ʃʰɑɾɛnt͡sʰ"
+ },
+ {
+  "scheme": "ipa_wa",
+  "input": "Յովհաննէս Թումանեան",
+  "expected": "hɔvhɑnnɛs tʰumɑnjɑn"
+ },
+ {
+  "scheme": "ipa_wa",
+  "input": "Իւր արիւն",
+  "expected": "juɾ ɑɾjun"
+ },
+ {
+  "scheme": "ipa_wa",
+  "input": "Աստուած",
+  "expected": "ɑsdvɑd͡z"
+ },
+ {
+  "scheme": "ipa_wa",
+  "input": "ՀԱՅԱՍՏԱՆ",
+  "expected": "hɑjɑsdɑn"
+ },
+ {
+  "scheme": "ipa_wa",
+  "input": "Սայաթ-Նովա",
+  "expected": "sɑjɑtʰ-nɔvɑ"
+ },
+ {
+  "scheme": "ipa_wa",
+  "input": "ինչո՞ւ",
+  "expected": "int͡ʃʰu"
+ },
+ {
+  "scheme": "ipa_wa",
+  "input": "Ով",
+  "expected": "ov"
+ },
+ {
+  "scheme": "ipa_wa",
+  "input": "եմ",
+  "expected": "ɛm"
+ },
+ {
+  "scheme": "ipa_wa",
+  "input": "և",
+  "expected": "jɛv"
+ },
+ {
+  "scheme": "ipa_wa",
+  "input": "ծառայ",
+  "expected": "d͡zɑɾɑ"
+ },
+ {
+  "scheme": "ipa_wa",
+  "input": "Նոյ",
+  "expected": "nɔj"
+ },
+ {
+  "scheme": "ipa_wa",
+  "input": "տհաճ",
+  "expected": "dəhɑd͡ʒ"
+ },
+ {
+  "scheme": "ipa_wa",
+  "input": "կհ սհ",
+  "expected": "ɡh sh"
+ },
+ {
+  "scheme": "ipa_wa",
+  "input": "Բարեւ՝ ինչպէ՞ս ես։",
+  "expected": "pʰɑɾɛv, int͡ʃʰbɛs jɛs."
+ },
+ {
+  "scheme": "ipa_wa",
+  "input": "ﬓ",
+  "expected": "mn"
+ },
+ {
+  "scheme": "ipa_wa",
+  "input": "Առաւօտեան ժամին փոքրիկ ճամբորդը ձիով անցաւ գիւղի աղբիւրի մօտով։ Խաչատուրը զուարթ ծիծաղով պատմեց, թէ Ֆրանսիայից ցորեն եւ շաքար է բերել։ Յովհաննէս Թումանեանի «Անուշ»ը ջերմ սիրոյ ու լեռների երգ է։",
+  "expected": "ɑɾɑvodjɑn ʒɑmin pʰɔkʰɾiɡ d͡ʒɑmpʰɔɾtʰə t͡sʰiɔv ɑnt͡sʰɑv kʰjuʁi ɑʁpʰjuɾi modɔv. χɑt͡ʃʰɑduɾə zvɑɾtʰ d͡zid͡zɑʁɔv bɑdmɛt͡sʰ, tʰɛ fɾɑnsiɑjit͡sʰ t͡sʰɔɾɛn jɛv ʃɑkʰɑɾ ɛ pʰɛɾɛl. hɔvhɑnnɛs tʰumɑnjɑni «ɑnuʃ»ə t͡ʃʰɛɾm siɾo u lɛɾnɛɾi jɛɾkʰ ɛ."
+ },
+ {
+  "scheme": "ipa_wa",
+  "input": "Մի օր, առավոտյան ժամին, փոքրիկ ճամփորդը ձիով անցավ գյուղի աղբյուրի մոտով։ Խաչատուրը զվարթ ծիծաղով պատմեց, թե Ֆրանսիայից ցորեն և շաքար է բերել։ Ով Ստեփան",
+  "expected": "mi oɾ, ɑɾɑvɔdjɑn ʒɑmin, pʰɔkʰɾiɡ d͡ʒɑmpʰɔɾtʰə t͡sʰiɔv ɑnt͡sʰɑv kʰjuʁi ɑʁpʰjuɾi mɔdɔv. χɑt͡ʃʰɑduɾə zəvɑɾtʰ d͡zid͡zɑʁɔv bɑdmɛt͡sʰ, tʰɛ fɾɑnsiɑjit͡sʰ t͡sʰɔɾɛn jɛv ʃɑkʰɑɾ ɛ pʰɛɾɛl. ov sdɛpʰɑn"
+ },
+ {
+  "scheme": "ipa_wa",
+  "input": "Ճանաչել զիմաստութիւն եւ զխրատ, իմանալ զբանս հանճարոյ։",
+  "expected": "d͡ʒɑnɑt͡ʃʰɛl zimɑsdutʰjun jɛv zəχɾɑd, imɑnɑl zpʰɑns hɑnd͡ʒɑɾo."
+ },
+ {
+  "scheme": "ipa_wa",
+  "input": "Մեր ճամփեն խավար, մեր ճամփեն գիշեր,\nՈւ մենք անհատնում\nԷն անլույս մըթնում\nԵրկա՜ր դարերով գընում ենք դեպ վեր\nՀայոց լեռներում,\nԴըժար լեռներում։\n\nՏանում ենք հընուց մեր գանձերն անգին,\nՄեր գանձերը ծով,\nԻնչ որ դարերով\nԵրկնել է, ծընել մեր խորունկ հոգին\nՀայոց լեռներում,\nԲարձըր լեռներում։",
+  "expected": "mɛɾ d͡ʒɑmpʰɛn χɑvɑɾ, mɛɾ d͡ʒɑmpʰɛn kʰiʃɛɾ,\nu mɛnkʰ ɑnhɑdnum\nɛn ɑnlujs mətʰnum\njɛɾɡɑɾ tʰɑɾɛɾɔv kʰənum ɛnkʰ tʰɛb vɛɾ\nhɑjɔt͡sʰ lɛɾnɛɾum,\ntʰəʒɑɾ lɛɾnɛɾum.\n\ndɑnum ɛnkʰ hənut͡sʰ mɛɾ kʰɑnt͡sʰɛɾn ɑnkʰin,\nmɛɾ kʰɑnt͡sʰɛɾə d͡zɔv,\nint͡ʃʰ vɔɾ tʰɑɾɛɾɔv\njɛɾɡnɛl ɛ, d͡zənɛl mɛɾ χɔɾunɡ hɔkʰin\nhɑjɔt͡sʰ lɛɾnɛɾum,\npʰɑɾt͡sʰəɾ lɛɾnɛɾum."
+ },
+ {
+  "scheme": "ipa_wa",
+  "input": "Մեր ճամփեն խաւար, մեր ճամփեն գիշեր,\nՈւ մենք անհատնում\nԷն անլոյս մըթնում\nԵրկա՜ր դարերով գընում ենք դէպ վեր\nՀայոց լեռներում,\nԴըժար լեռներում։\n\nՏանում ենք հընուց մեր գանձերն անգին,\nՄեր գանձերը ծով,\nԻնչ որ դարերով\nԵրկնել է, ծընել մեր խորունկ հոգին\nՀայոց լեռներում,\nԲարձըր լեռներում։",
+  "expected": "mɛɾ d͡ʒɑmpʰɛn χɑvɑɾ, mɛɾ d͡ʒɑmpʰɛn kʰiʃɛɾ,\nu mɛnkʰ ɑnhɑdnum\nɛn ɑnlujs mətʰnum\njɛɾɡɑɾ tʰɑɾɛɾɔv kʰənum ɛnkʰ tʰɛb vɛɾ\nhɑjɔt͡sʰ lɛɾnɛɾum,\ntʰəʒɑɾ lɛɾnɛɾum.\n\ndɑnum ɛnkʰ hənut͡sʰ mɛɾ kʰɑnt͡sʰɛɾn ɑnkʰin,\nmɛɾ kʰɑnt͡sʰɛɾə d͡zɔv,\nint͡ʃʰ vɔɾ tʰɑɾɛɾɔv\njɛɾɡnɛl ɛ, d͡zənɛl mɛɾ χɔɾunɡ hɔkʰin\nhɑjɔt͡sʰ lɛɾnɛɾum,\npʰɑɾt͡sʰəɾ lɛɾnɛɾum."
+ },
+ {
+  "scheme": "ipa_wa",
+  "input": "Թէ ջըլապինդ մըշակն ի՛նչպէս կը փարի\nԻր կոր մաճին, կը պատռէ լանջն հողերուն։\nԵւ սահանքին տակ արփական շողերուն\nԻ՛նչպէս կ՚ըլլան լերկ ակօսները՝ բերրի։\nԹէ շիկագոյն ցորեանն ի՛նչպէս կալին մէջ\nԿը բըրգանայ, եւ աղորիք կը մռընչեն.\nԻ՛նչպէս կ՚յորդի քաղցած խըմորը տաշտէն,\nԶոր հուսկ կ՚եփեն գեղջուկ փուռին մէջ անշէջ։",
+  "expected": "tʰɛ t͡ʃʰəlɑbintʰ məʃɑɡn int͡ʃʰbɛs ɡə pʰɑɾi\niɾ ɡɔɾ mɑd͡ʒin, ɡə bɑdɾɛ lɑnt͡ʃʰn hɔʁɛɾun.\njɛv sɑhɑnkʰin dɑɡ ɑɾpʰɑɡɑn ʃɔʁɛɾun\nint͡ʃʰbɛs ɡ'əllɑn lɛɾɡ ɑɡosnɛɾə, pʰɛɾɾi.\ntʰɛ ʃiɡɑkʰujn t͡sʰɔɾjɑnn int͡ʃʰbɛs ɡɑlin mɛt͡ʃʰ\nɡə pʰəɾkʰɑnɑ, jɛv ɑʁɔɾikʰ ɡə məɾənt͡ʃʰɛn.\nint͡ʃʰbɛs ɡ'hɔɾtʰi kʰɑʁt͡sʰɑd͡z χəmɔɾə dɑʃdɛn,\nzɔɾ husɡ ɡ'jɛpʰɛn kʰɛʁt͡ʃʰuɡ pʰuɾin mɛt͡ʃʰ ɑnʃɛt͡ʃʰ."
+ },
+ {
+  "scheme": "ipa_wa",
+  "input": "Մկրտիչ դպրոց գրքում երկնել մարտկոց Ստեփան սրտով շնորհ զբաղված գյուղ",
+  "expected": "məɡəɾdit͡ʃʰ tʰəbɾɔt͡sʰ kʰəɾkʰum jɛɾɡnɛl mɑɾdɡɔt͡sʰ sdɛpʰɑn səɾdɔv ʃənɔɾh zpʰɑʁvɑd͡z kʰjuʁ"
+ },
+ {
+  "scheme": "ipa_wa",
+  "input": "վագր աստղ հայր դուստր սանր մարդ",
+  "expected": "vɑkʰəɾ ɑsdəʁ hɑjɾ tʰusdəɾ sɑnəɾ mɑɾtʰ"
+ },
+ {
+  "scheme": "ipa_wa",
+  "input": "երգ մարդ եղբայր աղբյուր որդի ժողովուրդ անդամ օդ հոգի աղջիկ վերջ մեջ փորձ օձ դադար Հակոբ գորգ դարդ մերձ կամուրջ",
+  "expected": "jɛɾkʰ mɑɾtʰ jɛʁpʰɑjɾ ɑʁpʰjuɾ vɔɾtʰi ʒɔʁɔvuɾtʰ ɑntʰɑm otʰ hɔkʰi ɑʁt͡ʃʰiɡ vɛɾt͡ʃʰ mɛt͡ʃʰ pʰɔɾt͡sʰ ot͡sʰ tʰɑtʰɑɾ hɑɡɔpʰ kʰɔɾkʰ tʰɑɾtʰ mɛɾt͡sʰ ɡɑmuɾt͡ʃʰ"
+ },
+ {
+  "scheme": "ipa_wa",
+  "input": "Ռոբերտ Քոչարյան, Եղիազար Ընձակ Թովմաս Ոսկան ով ովքեր Գևորգ Եվգինե Չինար Ցողիկ Ռուբեն Մեր Հայրենիք Խաչատուր",
+  "expected": "ɾɔpʰɛɾd kʰɔt͡ʃʰɑɾjɑn, jɛʁiɑzɑɾ ənt͡sʰɑɡ tʰɔvmɑs vɔsɡɑn ov vɔvkʰɛɾ kʰɛvɔɾkʰ jɛvkʰinɛ t͡ʃʰinɑɾ t͡sʰɔʁiɡ ɾupʰɛn mɛɾ hɑjɾɛnikʰ χɑt͡ʃʰɑduɾ"
+ },
+ {
+  "scheme": "alalc_2011",
+  "input": "Երևան",
+  "expected": "Erevan"
+ },
+ {
+  "scheme": "alalc_2011",
+  "input": "Եղիշե Չարենց",
+  "expected": "Eghishe Chʻarentsʻ"
+ },
+ {
+  "scheme": "alalc_2011",
+  "input": "Յովհաննէս Թումանեան",
+  "expected": "Yovhannēs Tʻumanean"
+ },
+ {
+  "scheme": "alalc_2011",
+  "input": "Իւր արիւն",
+  "expected": "Iwr ariwn"
+ },
+ {
+  "scheme": "alalc_2011",
+  "input": "Աստուած",
+  "expected": "Astuats"
+ },
+ {
+  "scheme": "alalc_2011",
+  "input": "ՀԱՅԱՍՏԱՆ",
+  "expected": "HAYASTAN"
+ },
+ {
+  "scheme": "alalc_2011",
+  "input": "Սայաթ-Նովա",
+  "expected": "Sayatʻ-Nova"
+ },
+ {
+  "scheme": "alalc_2011",
+  "input": "ինչո՞ւ",
+  "expected": "inchʻu"
+ },
+ {
+  "scheme": "alalc_2011",
+  "input": "Ով",
+  "expected": "Ov"
+ },
+ {
+  "scheme": "alalc_2011",
+  "input": "եմ",
+  "expected": "em"
+ },
+ {
+  "scheme": "alalc_2011",
+  "input": "և",
+  "expected": "ev"
+ },
+ {
+  "scheme": "alalc_2011",
+  "input": "ծառայ",
+  "expected": "tsaṙay"
+ },
+ {
+  "scheme": "alalc_2011",
+  "input": "Նոյ",
+  "expected": "Noy"
+ },
+ {
+  "scheme": "alalc_2011",
+  "input": "տհաճ",
+  "expected": "thach"
+ },
+ {
+  "scheme": "alalc_2011",
+  "input": "կհ սհ",
+  "expected": "kʹh sʹh"
+ },
+ {
+  "scheme": "alalc_2011",
+  "input": "Բարեւ՝ ինչպէ՞ս ես։",
+  "expected": "Barew, inchʻpēs es."
+ },
+ {
+  "scheme": "alalc_2011",
+  "input": "ﬓ",
+  "expected": "mn"
+ },
+ {
+  "scheme": "alalc_2011",
+  "input": "Առաւօտեան ժամին փոքրիկ ճամբորդը ձիով անցաւ գիւղի աղբիւրի մօտով։ Խաչատուրը զուարթ ծիծաղով պատմեց, թէ Ֆրանսիայից ցորեն եւ շաքար է բերել։ Յովհաննէս Թումանեանի «Անուշ»ը ջերմ սիրոյ ու լեռների երգ է։",
+  "expected": "Aṙawōtean zhamin pʻokʻrik chambordě dziov antsʻaw giwghi aghbiwri mōtov. Khachʻaturě zuartʻ tsitsaghov patmetsʻ, tʻē Fransiayitsʻ tsʻoren ew shakʻar ē berel. Yovhannēs Tʻumaneani «Anush»ě jerm siroy u leṙneri erg ē."
+ },
+ {
+  "scheme": "alalc_2011",
+  "input": "Մի օր, առավոտյան ժամին, փոքրիկ ճամփորդը ձիով անցավ գյուղի աղբյուրի մոտով։ Խաչատուրը զվարթ ծիծաղով պատմեց, թե Ֆրանսիայից ցորեն և շաքար է բերել։ Ով Ստեփան",
+  "expected": "Mi ōr, aṙavotyan zhamin, pʻokʻrik champʻordě dziov antsʻav gyughi aghbyuri motov. Khachʻaturě zvartʻ tsitsaghov patmetsʻ, tʻe Fransiayitsʻ tsʻoren ev shakʻar ē berel. Ov Stepʻan"
+ },
+ {
+  "scheme": "alalc_2011",
+  "input": "Ճանաչել զիմաստութիւն եւ զխրատ, իմանալ զբանս հանճարոյ։",
+  "expected": "Chanachʻel zimastutʻiwn ew zkhrat, imanal zbans hancharoy."
+ },
+ {
+  "scheme": "alalc_2011",
+  "input": "Մեր ճամփեն խավար, մեր ճամփեն գիշեր,\nՈւ մենք անհատնում\nԷն անլույս մըթնում\nԵրկա՜ր դարերով գընում ենք դեպ վեր\nՀայոց լեռներում,\nԴըժար լեռներում։\n\nՏանում ենք հընուց մեր գանձերն անգին,\nՄեր գանձերը ծով,\nԻնչ որ դարերով\nԵրկնել է, ծընել մեր խորունկ հոգին\nՀայոց լեռներում,\nԲարձըր լեռներում։",
+  "expected": "Mer champʻen khavar, mer champʻen gisher,\nU menkʻ anhatnum\nĒn anluys mětʻnum\nErkar darerov gěnum enkʻ dep ver\nHayotsʻ leṙnerum,\nDězhar leṙnerum.\n\nTanum enkʻ hěnutsʻ mer gandzern angin,\nMer gandzerě tsov,\nInchʻ or darerov\nErknel ē, tsěnel mer khorunk hogin\nHayotsʻ leṙnerum,\nBardzěr leṙnerum."
+ },
+ {
+  "scheme": "alalc_2011",
+  "input": "Մեր ճամփեն խաւար, մեր ճամփեն գիշեր,\nՈւ մենք անհատնում\nԷն անլոյս մըթնում\nԵրկա՜ր դարերով գընում ենք դէպ վեր\nՀայոց լեռներում,\nԴըժար լեռներում։\n\nՏանում ենք հընուց մեր գանձերն անգին,\nՄեր գանձերը ծով,\nԻնչ որ դարերով\nԵրկնել է, ծընել մեր խորունկ հոգին\nՀայոց լեռներում,\nԲարձըր լեռներում։",
+  "expected": "Mer champʻen khawar, mer champʻen gisher,\nU menkʻ anhatnum\nĒn anloys mětʻnum\nErkar darerov gěnum enkʻ dēp ver\nHayotsʻ leṙnerum,\nDězhar leṙnerum.\n\nTanum enkʻ hěnutsʻ mer gandzern angin,\nMer gandzerě tsov,\nInchʻ or darerov\nErknel ē, tsěnel mer khorunk hogin\nHayotsʻ leṙnerum,\nBardzěr leṙnerum."
+ },
+ {
+  "scheme": "alalc_2011",
+  "input": "Թէ ջըլապինդ մըշակն ի՛նչպէս կը փարի\nԻր կոր մաճին, կը պատռէ լանջն հողերուն։\nԵւ սահանքին տակ արփական շողերուն\nԻ՛նչպէս կ՚ըլլան լերկ ակօսները՝ բերրի։\nԹէ շիկագոյն ցորեանն ի՛նչպէս կալին մէջ\nԿը բըրգանայ, եւ աղորիք կը մռընչեն.\nԻ՛նչպէս կ՚յորդի քաղցած խըմորը տաշտէն,\nԶոր հուսկ կ՚եփեն գեղջուկ փուռին մէջ անշէջ։",
+  "expected": "Tʻē jělapind měshakn inchʻpēs kě pʻari\nIr kor machin, kě patṙē lanjn hogherun.\nEw sahankʻin tak arpʻakan shogherun\nInchʻpēs k'ěllan lerk akōsnerě, berri.\nTʻē shikagoyn tsʻoreann inchʻpēs kalin mēj\nKě běrganay, ew aghorikʻ kě mṙěnchʻen.\nInchʻpēs k'yordi kʻaghtsʻats khěmorě tashtēn,\nZor husk k'epʻen geghjuk pʻuṙin mēj anshēj."
+ },
+ {
+  "scheme": "alalc_2011",
+  "input": "Մկրտիչ դպրոց գրքում երկնել մարտկոց Ստեփան սրտով շնորհ զբաղված գյուղ",
+  "expected": "Mkrtichʻ dprotsʻ grkʻum erknel martkotsʻ Stepʻan srtov shnorh zbaghvats gyugh"
+ },
+ {
+  "scheme": "alalc_2011",
+  "input": "վագր աստղ հայր դուստր սանր մարդ",
+  "expected": "vagr astgh hayr dustr sanr mard"
+ },
+ {
+  "scheme": "alalc_2011",
+  "input": "երգ մարդ եղբայր աղբյուր որդի ժողովուրդ անդամ օդ հոգի աղջիկ վերջ մեջ փորձ օձ դադար Հակոբ գորգ դարդ մերձ կամուրջ",
+  "expected": "erg mard eghbayr aghbyur ordi zhoghovurd andam ōd hogi aghjik verj mej pʻordz ōdz dadar Hakob gorg dard merdz kamurj"
+ },
+ {
+  "scheme": "alalc_2011",
+  "input": "Ռոբերտ Քոչարյան, Եղիազար Ընձակ Թովմաս Ոսկան ով ովքեր Գևորգ Եվգինե Չինար Ցողիկ Ռուբեն Մեր Հայրենիք Խաչատուր",
+  "expected": "Ṙobert Kʻochʻaryan, Eghiazar Ěndzak Tʻovmas Oskan ov ovkʻer Gevorg Evgine Chʻinar Tsʻoghik Ṙuben Mer Hayrenikʻ Khachʻatur"
+ },
+ {
+  "scheme": "alalc_ca_2011",
+  "input": "Երևան",
+  "expected": "Erewan"
+ },
+ {
+  "scheme": "alalc_ca_2011",
+  "input": "Եղիշե Չարենց",
+  "expected": "Eghishe Chʻarentsʻ"
+ },
+ {
+  "scheme": "alalc_ca_2011",
+  "input": "Յովհաննէս Թումանեան",
+  "expected": "Hovhannēs Tʻumanean"
+ },
+ {
+  "scheme": "alalc_ca_2011",
+  "input": "Իւր արիւն",
+  "expected": "Iwr ariwn"
+ },
+ {
+  "scheme": "alalc_ca_2011",
+  "input": "Աստուած",
+  "expected": "Astuats"
+ },
+ {
+  "scheme": "alalc_ca_2011",
+  "input": "ՀԱՅԱՍՏԱՆ",
+  "expected": "HAYASTAN"
+ },
+ {
+  "scheme": "alalc_ca_2011",
+  "input": "Սայաթ-Նովա",
+  "expected": "Sayatʻ-Nova"
+ },
+ {
+  "scheme": "alalc_ca_2011",
+  "input": "ինչո՞ւ",
+  "expected": "inchʻu"
+ },
+ {
+  "scheme": "alalc_ca_2011",
+  "input": "Ով",
+  "expected": "Ov"
+ },
+ {
+  "scheme": "alalc_ca_2011",
+  "input": "եմ",
+  "expected": "em"
+ },
+ {
+  "scheme": "alalc_ca_2011",
+  "input": "և",
+  "expected": "ew"
+ },
+ {
+  "scheme": "alalc_ca_2011",
+  "input": "ծառայ",
+  "expected": "tsaṙay"
+ },
+ {
+  "scheme": "alalc_ca_2011",
+  "input": "Նոյ",
+  "expected": "Noy"
+ },
+ {
+  "scheme": "alalc_ca_2011",
+  "input": "տհաճ",
+  "expected": "thach"
+ },
+ {
+  "scheme": "alalc_ca_2011",
+  "input": "կհ սհ",
+  "expected": "kʹh sʹh"
+ },
+ {
+  "scheme": "alalc_ca_2011",
+  "input": "Բարեւ՝ ինչպէ՞ս ես։",
+  "expected": "Barew, inchʻpēs es."
+ },
+ {
+  "scheme": "alalc_ca_2011",
+  "input": "ﬓ",
+  "expected": "mn"
+ },
+ {
+  "scheme": "alalc_ca_2011",
+  "input": "Առաւօտեան ժամին փոքրիկ ճամբորդը ձիով անցաւ գիւղի աղբիւրի մօտով։ Խաչատուրը զուարթ ծիծաղով պատմեց, թէ Ֆրանսիայից ցորեն եւ շաքար է բերել։ Յովհաննէս Թումանեանի «Անուշ»ը ջերմ սիրոյ ու լեռների երգ է։",
+  "expected": "Aṙawōtean zhamin pʻokʻrik chambordě dziov antsʻaw giwghi aghbiwri mōtov. Khachʻaturě zuartʻ tsitsaghov patmetsʻ, tʻē Fransiayitsʻ tsʻoren ew shakʻar ē berel. Hovhannēs Tʻumaneani «Anush»ě jerm siroy u leṙneri erg ē."
+ },
+ {
+  "scheme": "alalc_ca_2011",
+  "input": "Մի օր, առավոտյան ժամին, փոքրիկ ճամփորդը ձիով անցավ գյուղի աղբյուրի մոտով։ Խաչատուրը զվարթ ծիծաղով պատմեց, թե Ֆրանսիայից ցորեն և շաքար է բերել։ Ով Ստեփան",
+  "expected": "Mi ōr, aṙavotyan zhamin, pʻokʻrik champʻordě dziov antsʻav gyughi aghbyuri motov. Khachʻaturě zvartʻ tsitsaghov patmetsʻ, tʻe Fransiayitsʻ tsʻoren ew shakʻar ē berel. Ov Stepʻan"
+ },
+ {
+  "scheme": "alalc_ca_2011",
+  "input": "Ճանաչել զիմաստութիւն եւ զխրատ, իմանալ զբանս հանճարոյ։",
+  "expected": "Chanachʻel zimastutʻiwn ew zkhrat, imanal zbans hancharoy."
+ },
+ {
+  "scheme": "alalc_ca_2011",
+  "input": "Մեր ճամփեն խավար, մեր ճամփեն գիշեր,\nՈւ մենք անհատնում\nԷն անլույս մըթնում\nԵրկա՜ր դարերով գընում ենք դեպ վեր\nՀայոց լեռներում,\nԴըժար լեռներում։\n\nՏանում ենք հընուց մեր գանձերն անգին,\nՄեր գանձերը ծով,\nԻնչ որ դարերով\nԵրկնել է, ծընել մեր խորունկ հոգին\nՀայոց լեռներում,\nԲարձըր լեռներում։",
+  "expected": "Mer champʻen khavar, mer champʻen gisher,\nU menkʻ anhatnum\nĒn anluys mětʻnum\nErkar darerov gěnum enkʻ dep ver\nHayotsʻ leṙnerum,\nDězhar leṙnerum.\n\nTanum enkʻ hěnutsʻ mer gandzern angin,\nMer gandzerě tsov,\nInchʻ or darerov\nErknel ē, tsěnel mer khorunk hogin\nHayotsʻ leṙnerum,\nBardzěr leṙnerum."
+ },
+ {
+  "scheme": "alalc_ca_2011",
+  "input": "Մեր ճամփեն խաւար, մեր ճամփեն գիշեր,\nՈւ մենք անհատնում\nԷն անլոյս մըթնում\nԵրկա՜ր դարերով գընում ենք դէպ վեր\nՀայոց լեռներում,\nԴըժար լեռներում։\n\nՏանում ենք հընուց մեր գանձերն անգին,\nՄեր գանձերը ծով,\nԻնչ որ դարերով\nԵրկնել է, ծընել մեր խորունկ հոգին\nՀայոց լեռներում,\nԲարձըր լեռներում։",
+  "expected": "Mer champʻen khawar, mer champʻen gisher,\nU menkʻ anhatnum\nĒn anloys mětʻnum\nErkar darerov gěnum enkʻ dēp ver\nHayotsʻ leṙnerum,\nDězhar leṙnerum.\n\nTanum enkʻ hěnutsʻ mer gandzern angin,\nMer gandzerě tsov,\nInchʻ or darerov\nErknel ē, tsěnel mer khorunk hogin\nHayotsʻ leṙnerum,\nBardzěr leṙnerum."
+ },
+ {
+  "scheme": "alalc_ca_2011",
+  "input": "Թէ ջըլապինդ մըշակն ի՛նչպէս կը փարի\nԻր կոր մաճին, կը պատռէ լանջն հողերուն։\nԵւ սահանքին տակ արփական շողերուն\nԻ՛նչպէս կ՚ըլլան լերկ ակօսները՝ բերրի։\nԹէ շիկագոյն ցորեանն ի՛նչպէս կալին մէջ\nԿը բըրգանայ, եւ աղորիք կը մռընչեն.\nԻ՛նչպէս կ՚յորդի քաղցած խըմորը տաշտէն,\nԶոր հուսկ կ՚եփեն գեղջուկ փուռին մէջ անշէջ։",
+  "expected": "Tʻē jělapind měshakn inchʻpēs kě pʻari\nIr kor machin, kě patṙē lanjn hogherun.\nEw sahankʻin tak arpʻakan shogherun\nInchʻpēs k'ěllan lerk akōsnerě, berri.\nTʻē shikagoyn tsʻoreann inchʻpēs kalin mēj\nKě běrganay, ew aghorikʻ kě mṙěnchʻen.\nInchʻpēs k'hordi kʻaghtsʻats khěmorě tashtēn,\nZor husk k'epʻen geghjuk pʻuṙin mēj anshēj."
+ },
+ {
+  "scheme": "alalc_ca_2011",
+  "input": "Մկրտիչ դպրոց գրքում երկնել մարտկոց Ստեփան սրտով շնորհ զբաղված գյուղ",
+  "expected": "Mkrtichʻ dprotsʻ grkʻum erknel martkotsʻ Stepʻan srtov shnorh zbaghvats gyugh"
+ },
+ {
+  "scheme": "alalc_ca_2011",
+  "input": "վագր աստղ հայր դուստր սանր մարդ",
+  "expected": "vagr astgh hayr dustr sanr mard"
+ },
+ {
+  "scheme": "alalc_ca_2011",
+  "input": "երգ մարդ եղբայր աղբյուր որդի ժողովուրդ անդամ օդ հոգի աղջիկ վերջ մեջ փորձ օձ դադար Հակոբ գորգ դարդ մերձ կամուրջ",
+  "expected": "erg mard eghbayr aghbyur ordi zhoghovurd andam ōd hogi aghjik verj mej pʻordz ōdz dadar Hakob gorg dard merdz kamurj"
+ },
+ {
+  "scheme": "alalc_ca_2011",
+  "input": "Ռոբերտ Քոչարյան, Եղիազար Ընձակ Թովմաս Ոսկան ով ովքեր Գևորգ Եվգինե Չինար Ցողիկ Ռուբեն Մեր Հայրենիք Խաչատուր",
+  "expected": "Ṙobert Kʻochʻaryan, Eghiazar Ěndzak Tʻovmas Oskan ov ovkʻer Geworg Evgine Chʻinar Tsʻoghik Ṙuben Mer Hayrenikʻ Khachʻatur"
+ },
+ {
+  "scheme": "alalc_wa_2011",
+  "input": "Երևան",
+  "expected": "Erewan"
+ },
+ {
+  "scheme": "alalc_wa_2011",
+  "input": "Եղիշե Չարենց",
+  "expected": "Eghishe Chʻarentsʻ"
+ },
+ {
+  "scheme": "alalc_wa_2011",
+  "input": "Յովհաննէս Թումանեան",
+  "expected": "Hovhannēs Tʻumanean"
+ },
+ {
+  "scheme": "alalc_wa_2011",
+  "input": "Իւր արիւն",
+  "expected": "Iwr ariwn"
+ },
+ {
+  "scheme": "alalc_wa_2011",
+  "input": "Աստուած",
+  "expected": "Asduadz"
+ },
+ {
+  "scheme": "alalc_wa_2011",
+  "input": "ՀԱՅԱՍՏԱՆ",
+  "expected": "HAYASDAN"
+ },
+ {
+  "scheme": "alalc_wa_2011",
+  "input": "Սայաթ-Նովա",
+  "expected": "Sayatʻ-Nova"
+ },
+ {
+  "scheme": "alalc_wa_2011",
+  "input": "ինչո՞ւ",
+  "expected": "inchʻu"
+ },
+ {
+  "scheme": "alalc_wa_2011",
+  "input": "Ով",
+  "expected": "Ov"
+ },
+ {
+  "scheme": "alalc_wa_2011",
+  "input": "եմ",
+  "expected": "em"
+ },
+ {
+  "scheme": "alalc_wa_2011",
+  "input": "և",
+  "expected": "ew"
+ },
+ {
+  "scheme": "alalc_wa_2011",
+  "input": "ծառայ",
+  "expected": "dzaṙay"
+ },
+ {
+  "scheme": "alalc_wa_2011",
+  "input": "Նոյ",
+  "expected": "Noy"
+ },
+ {
+  "scheme": "alalc_wa_2011",
+  "input": "տհաճ",
+  "expected": "dhaj"
+ },
+ {
+  "scheme": "alalc_wa_2011",
+  "input": "կհ սհ",
+  "expected": "gʹh sʹh"
+ },
+ {
+  "scheme": "alalc_wa_2011",
+  "input": "Բարեւ՝ ինչպէ՞ս ես։",
+  "expected": "Parew, inchʻbēs es."
+ },
+ {
+  "scheme": "alalc_wa_2011",
+  "input": "ﬓ",
+  "expected": "mn"
+ },
+ {
+  "scheme": "alalc_wa_2011",
+  "input": "Առաւօտեան ժամին փոքրիկ ճամբորդը ձիով անցաւ գիւղի աղբիւրի մօտով։ Խաչատուրը զուարթ ծիծաղով պատմեց, թէ Ֆրանսիայից ցորեն եւ շաքար է բերել։ Յովհաննէս Թումանեանի «Անուշ»ը ջերմ սիրոյ ու լեռների երգ է։",
+  "expected": "Aṙawōdean zhamin pʻokʻrig jamportě tsiov antsʻaw kiwghi aghpiwri mōdov. Khachʻadurě zuartʻ dzidzaghov badmetsʻ, tʻē Fransiayitsʻ tsʻoren ew shakʻar ē perel. Hovhannēs Tʻumaneani «Anush»ě cherm siroy u leṙneri erk ē."
+ },
+ {
+  "scheme": "alalc_wa_2011",
+  "input": "Մի օր, առավոտյան ժամին, փոքրիկ ճամփորդը ձիով անցավ գյուղի աղբյուրի մոտով։ Խաչատուրը զվարթ ծիծաղով պատմեց, թե Ֆրանսիայից ցորեն և շաքար է բերել։ Ով Ստեփան",
+  "expected": "Mi ōr, aṙavodyan zhamin, pʻokʻrig jampʻortě tsiov antsʻav kyughi aghpyuri modov. Khachʻadurě zvartʻ dzidzaghov badmetsʻ, tʻe Fransiayitsʻ tsʻoren ew shakʻar ē perel. Ov Sdepʻan"
+ },
+ {
+  "scheme": "alalc_wa_2011",
+  "input": "Ճանաչել զիմաստութիւն եւ զխրատ, իմանալ զբանս հանճարոյ։",
+  "expected": "Janachʻel zimasdutʻiwn ew zkhrad, imanal zpans hanjaroy."
+ },
+ {
+  "scheme": "alalc_wa_2011",
+  "input": "Մեր ճամփեն խավար, մեր ճամփեն գիշեր,\nՈւ մենք անհատնում\nԷն անլույս մըթնում\nԵրկա՜ր դարերով գընում ենք դեպ վեր\nՀայոց լեռներում,\nԴըժար լեռներում։\n\nՏանում ենք հընուց մեր գանձերն անգին,\nՄեր գանձերը ծով,\nԻնչ որ դարերով\nԵրկնել է, ծընել մեր խորունկ հոգին\nՀայոց լեռներում,\nԲարձըր լեռներում։",
+  "expected": "Mer jampʻen khavar, mer jampʻen kisher,\nU menkʻ anhadnum\nĒn anluys mětʻnum\nErgar tarerov kěnum enkʻ teb ver\nHayotsʻ leṙnerum,\nTězhar leṙnerum.\n\nDanum enkʻ hěnutsʻ mer kantsern ankin,\nMer kantserě dzov,\nInchʻ or tarerov\nErgnel ē, dzěnel mer khorung hokin\nHayotsʻ leṙnerum,\nPartsěr leṙnerum."
+ },
+ {
+  "scheme": "alalc_wa_2011",
+  "input": "Մեր ճամփեն խաւար, մեր ճամփեն գիշեր,\nՈւ մենք անհատնում\nԷն անլոյս մըթնում\nԵրկա՜ր դարերով գընում ենք դէպ վեր\nՀայոց լեռներում,\nԴըժար լեռներում։\n\nՏանում ենք հընուց մեր գանձերն անգին,\nՄեր գանձերը ծով,\nԻնչ որ դարերով\nԵրկնել է, ծընել մեր խորունկ հոգին\nՀայոց լեռներում,\nԲարձըր լեռներում։",
+  "expected": "Mer jampʻen khawar, mer jampʻen kisher,\nU menkʻ anhadnum\nĒn anloys mětʻnum\nErgar tarerov kěnum enkʻ tēb ver\nHayotsʻ leṙnerum,\nTězhar leṙnerum.\n\nDanum enkʻ hěnutsʻ mer kantsern ankin,\nMer kantserě dzov,\nInchʻ or tarerov\nErgnel ē, dzěnel mer khorung hokin\nHayotsʻ leṙnerum,\nPartsěr leṙnerum."
+ },
+ {
+  "scheme": "alalc_wa_2011",
+  "input": "Թէ ջըլապինդ մըշակն ի՛նչպէս կը փարի\nԻր կոր մաճին, կը պատռէ լանջն հողերուն։\nԵւ սահանքին տակ արփական շողերուն\nԻ՛նչպէս կ՚ըլլան լերկ ակօսները՝ բերրի։\nԹէ շիկագոյն ցորեանն ի՛նչպէս կալին մէջ\nԿը բըրգանայ, եւ աղորիք կը մռընչեն.\nԻ՛նչպէս կ՚յորդի քաղցած խըմորը տաշտէն,\nԶոր հուսկ կ՚եփեն գեղջուկ փուռին մէջ անշէջ։",
+  "expected": "Tʻē chělabint měshagn inchʻbēs gě pʻari\nIr gor majin, gě badṙē lanchn hogherun.\nEw sahankʻin dag arpʻagan shogherun\nInchʻbēs g'ěllan lerg agōsnerě, perri.\nTʻē shigakoyn tsʻoreann inchʻbēs galin mēch\nGě pěrkanay, ew aghorikʻ gě mṙěnchʻen.\nInchʻbēs g'horti kʻaghtsʻadz khěmorě dashdēn,\nZor husg g'epʻen keghchug pʻuṙin mēch anshēch."
+ },
+ {
+  "scheme": "alalc_wa_2011",
+  "input": "Մկրտիչ դպրոց գրքում երկնել մարտկոց Ստեփան սրտով շնորհ զբաղված գյուղ",
+  "expected": "Mgrdichʻ tbrotsʻ krkʻum ergnel mardgotsʻ Sdepʻan srdov shnorh zpaghvadz kyugh"
+ },
+ {
+  "scheme": "alalc_wa_2011",
+  "input": "վագր աստղ հայր դուստր սանր մարդ",
+  "expected": "vakr asdgh hayr tusdr sanr mart"
+ },
+ {
+  "scheme": "alalc_wa_2011",
+  "input": "երգ մարդ եղբայր աղբյուր որդի ժողովուրդ անդամ օդ հոգի աղջիկ վերջ մեջ փորձ օձ դադար Հակոբ գորգ դարդ մերձ կամուրջ",
+  "expected": "erk mart eghpayr aghpyur orti zhoghovurt antam ōt hoki aghchig verch mech pʻorts ōts tatar Hagop kork tart merts gamurch"
+ },
+ {
+  "scheme": "alalc_wa_2011",
+  "input": "Ռոբերտ Քոչարյան, Եղիազար Ընձակ Թովմաս Ոսկան ով ովքեր Գևորգ Եվգինե Չինար Ցողիկ Ռուբեն Մեր Հայրենիք Խաչատուր",
+  "expected": "Ṙoperd Kʻochʻaryan, Eghiazar Ěntsag Tʻovmas Osgan ov ovkʻer Kework Evkine Chʻinar Tsʻoghig Ṙupen Mer Hayrenikʻ Khachʻadur"
+ },
+ {
+  "scheme": "iso9985_2026",
+  "input": "Ծաղկաձոր",
+  "expected": "Caġkajor"
+ },
+ {
+  "scheme": "iso9985_2026",
+  "input": "Չարենց",
+  "expected": "Č'arenc'"
+ },
+ {
+  "scheme": "iso9985_2026",
+  "input": "Օշական",
+  "expected": "Ōšakan"
+ },
+ {
+  "scheme": "iso9985_2026",
+  "input": "ճաշ թուղթ",
+  "expected": "čaš t'owġt'"
+ },
+ {
+  "scheme": "iso9985_2026",
+  "input": "Երևան",
+  "expected": "Erewan"
+ },
+ {
+  "scheme": "iso9985",
+  "input": "Ծաղկաձոր Օշական",
+  "expected": "Çaġkajor Òšakan"
+ },
+ {
+  "scheme": "alalc",
+  "input": "Եվրոպա",
+  "expected": "Evropa"
+ },
+ {
+  "scheme": "alalc",
+  "input": "եվ",
+  "expected": "eʹv"
+ },
+ {
+  "scheme": "alalc",
+  "input": "ԵՎ",
+  "expected": "EV"
+ },
+ {
+  "scheme": "alalc",
+  "input": "և",
+  "expected": "ev"
+ },
+ {
+  "scheme": "alalc",
+  "input": "Ասհակ",
+  "expected": "Asʹhak"
+ },
+ {
+  "scheme": "alalc_2011",
+  "input": "եվ",
+  "expected": "ev"
+ },
+ {
+  "scheme": "alalc_ca",
+  "input": "Յակոբ",
+  "expected": "Ḥakob"
+ },
+ {
+  "scheme": "alalc_ca_2011",
+  "input": "Յակոբ",
+  "expected": "Hakob"
+ },
+ {
+  "scheme": "alalc_ca",
+  "input": "«Բարեւ»",
+  "expected": "“Barew”"
+ },
+ {
+  "scheme": "armtr",
+  "input": "Իսթանպուլ",
+  "expected": "İstanbul"
+ },
+ {
+  "scheme": "armtr",
+  "input": "ԻՍԹԱՆՊՈՒԼ",
+  "expected": "İSTANBUL"
+ },
+ {
+  "scheme": "armtr",
+  "input": "կէօզ",
+  "expected": "göz"
+ },
+ {
+  "scheme": "armtr",
+  "input": "կիւզէլ",
+  "expected": "güzel"
+ },
+ {
+  "scheme": "armtr",
+  "input": "տաղ",
+  "expected": "dağ"
+ },
+ {
+  "scheme": "armtr",
+  "input": "եէր",
+  "expected": "yer"
+ },
+ {
+  "scheme": "armtr",
+  "input": "եօլ",
+  "expected": "yol"
+ },
+ {
+  "scheme": "armtr",
+  "input": "քըզ",
+  "expected": "kız"
+ },
+ {
+  "scheme": "armtr",
+  "input": "Թիւրքչէ",
+  "expected": "Türkçe"
+ },
+ {
+  "scheme": "armtr",
+  "input": "Էրմէնիճէ",
+  "expected": "Ermenice"
+ },
+ {
+  "scheme": "armtr",
+  "input": "ղարիփ",
+  "expected": "garip"
+ },
+ {
+  "scheme": "armtr",
+  "input": "եազըլմըշ",
+  "expected": "yazılmış"
+ },
+ {
+  "scheme": "armtr",
+  "input": "չոճուգ",
+  "expected": "çocuk"
+ },
+ {
+  "scheme": "armtr",
+  "input": "քիթափ",
+  "expected": "kitap"
+ }
+]

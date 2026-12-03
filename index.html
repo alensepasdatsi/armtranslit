@@ -3,33 +3,197 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Հայերէնէ-Լատիներէն գրադարձութիւն</title>
-  <link rel="stylesheet" href="style.css">
+  <title>Armenian–Latin Transliteration · Հայերէնէ-Լատիներէն գրադարձութիւն</title>
+  <meta name="description" content="Transliterate Armenian text to Latin script: ISO 9985, ALA-LC, Hübschmann-Meillet, BGN/PCGN, IPA and more, or your own custom scheme.">
+  <meta name="color-scheme" content="light dark">
   <link rel="icon" href="img/icon.ico" type="image/x-icon">
-  <script type="module" src="js/script.js" defer></script>
+  <link rel="stylesheet" href="style.css">
+  <script>try{var t=localStorage.getItem('armtranslit.theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
 </head>
 <body>
-  <div class="container">
-    <h1>Armenian-Latin Transliteration</h1>
-    <h2>Հայերէնէ-Լատիներէն գրադարձութիւն</h2>
+  <a class="skip" href="#input" data-i18n="skip">Skip to input</a>
 
-    <div class="form-group">
-      <label for="system">Select Transliteration System:</label>
-      <select id="system">
-        <option value="hmb">Hübschmann-Meillet-Benveniste</option>
-        <option value="it_ca_ea">In-text CA & EA (traditional orth.)</option>
-        <option value="it_wa">In-text WA</option>
-        <option value="haya">Haya</option>
-      </select>
+  <header class="top">
+    <div class="wrap top-inner">
+      <div class="brand">
+        <span class="logo" aria-hidden="true">Ա→A</span>
+        <div>
+          <h1 data-i18n="title">Armenian–Latin Transliteration</h1>
+        </div>
+      </div>
+      <div class="top-actions">
+        <div id="lang-buttons" class="lang-buttons" role="group" data-i18n-aria="lang" aria-label="Language"></div>
+        <button id="theme-btn" class="icon-btn" type="button" data-i18n-aria="theme" data-i18n-title="theme" aria-label="Toggle dark mode" title="Toggle dark mode">
+          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9z"/></svg>
+        </button>
+      </div>
     </div>
+  </header>
 
-    <div class="form-group">
-      <textarea id="input" rows="4" placeholder="Enter Armenian text here..."></textarea>
-      <button id="convert-btn">Convert</button>
-    </div>
+  <main class="wrap">
+    <!-- ============ CONVERTER ============ -->
+    <section class="card converter">
+      <div class="scheme-row">
+        <label for="picker-btn" data-i18n="scheme">Scheme</label>
+        <div class="picker" id="picker">
+          <button type="button" id="picker-btn" class="picker-btn" aria-haspopup="listbox" aria-expanded="false" aria-controls="picker-panel">
+            <span id="picker-name" class="picker-name"></span><span id="picker-short" class="chip"></span>
+            <span class="chev" aria-hidden="true">▼</span>
+          </button>
+          <div id="picker-panel" class="picker-panel" hidden>
+            <input type="search" id="picker-search" class="picker-search" data-i18n-ph="pick_search" autocomplete="off" aria-controls="picker-groups">
+            <div id="picker-groups" class="picker-groups" role="listbox" aria-labelledby="picker-btn"></div>
+            <p id="picker-none" class="muted small" data-i18n="pick_none" hidden></p>
+          </div>
+          <select id="system" hidden aria-hidden="true" tabindex="-1"></select>
+        </div>
+        <div class="quick" id="quick" role="group" aria-label="Common schemes"></div>
+        <p id="scheme-desc" class="scheme-desc"></p>
+      </div>
 
-    <h3>Result:</h3>
-    <pre id="output"></pre>
-  </div>
+      <div class="panes">
+        <div class="pane">
+          <div class="pane-head">
+            <span class="pane-title" data-i18n="armenian">Armenian</span>
+            <div class="tools">
+              <button type="button" class="btn ghost" id="kbd-btn" aria-pressed="false" aria-controls="kbd-wrap" data-i18n-title="keyboard" data-i18n-aria="keyboard">⌨<span class="kbd-label"> <span data-i18n="keyboard">Keyboard</span></span></button>
+              <button type="button" class="btn ghost" id="example-btn" data-i18n="example">Example</button>
+              <button type="button" class="btn ghost" id="clear-btn" data-i18n="clear">Clear</button>
+            </div>
+          </div>
+          <textarea id="input" class="arm" lang="hy" spellcheck="false" rows="6" data-i18n-ph="placeholder"></textarea>
+          <div class="pane-foot"><span id="count"></span></div>
+        </div>
+
+        <div class="pane">
+          <div class="pane-head">
+            <span class="pane-title" data-i18n="latin">Latin</span>
+            <div class="tools">
+              <button type="button" class="btn ghost" id="download-btn" data-i18n="download">Download</button>
+              <button type="button" class="btn primary" id="copy-btn" data-i18n="copy">Copy</button>
+            </div>
+          </div>
+          <output id="output" for="input system" aria-live="polite" lang="hy-Latn"></output>
+          <div class="pane-foot"><label class="check"><input type="checkbox" id="compare-toggle"> <span data-i18n="compare">Compare all schemes</span></label></div>
+        </div>
+      </div>
+
+      <div id="kbd-wrap" class="kbd" hidden>
+        <div class="kbd-bar">
+          <label><span data-i18n="kb_layout">Layout</span>
+            <select id="kbd-layout"></select>
+          </label>
+          <label class="check" id="kbd-phys-wrap"><input type="checkbox" id="kbd-phys"> <span data-i18n="kb_physical">Type with my keyboard</span></label>
+          <span class="muted small" data-i18n="kb_approx">Layouts are approximate.</span>
+        </div>
+        <div id="kbd" role="group" aria-label="Armenian on-screen keyboard"></div>
+      </div>
+
+      <div id="compare" class="compare" hidden>
+        <table>
+          <thead><tr><th scope="col" data-i18n="col_scheme">Scheme</th><th scope="col" data-i18n="col_result">Result</th></tr></thead>
+          <tbody id="compare-body"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- ============ TABS ============ -->
+    <nav class="tabs" role="tablist" aria-label="Sections">
+      <button role="tab" id="tab-table" aria-controls="panel-table" aria-selected="true" data-i18n="tab_table">Scheme table</button>
+      <button role="tab" id="tab-custom" aria-controls="panel-custom" aria-selected="false" tabindex="-1" data-i18n="tab_custom">Custom scheme</button>
+      <a class="tab-link" href="about.html"><span data-i18n="tab_info">Info</span> →</a>
+      <a class="tab-link" href="about.html#lib"><span data-i18n="tab_lib">Library</span> →</a>
+    </nav>
+
+    <!-- Scheme table -->
+    <section id="panel-table" role="tabpanel" aria-labelledby="tab-table" class="card">
+      <div class="panel-head">
+        <h2 id="table-title"></h2>
+        <span id="table-meta" class="meta"></span>
+      </div>
+      <div id="letter-grid" class="letter-grid"></div>
+      <h3 data-i18n="rules_h">Context rules &amp; exceptions</h3>
+      <p class="muted small" data-i18n="rules_note"></p>
+      <ul id="rule-list" class="rule-list"></ul>
+      <div id="extra-info"></div>
+    </section>
+
+    <!-- Custom scheme -->
+    <section id="panel-custom" role="tabpanel" aria-labelledby="tab-custom" class="card" hidden>
+      <div class="panel-head">
+        <h2 data-i18n="ed_h">Custom scheme</h2>
+        <span class="muted small" data-i18n="ed_note"></span>
+      </div>
+
+      <div class="ed-top">
+        <label><span data-i18n="ed_edit">Edit</span>
+          <select id="ed-pick"></select>
+        </label>
+        <label><span data-i18n="ed_name">Name</span>
+          <input id="ed-name" type="text" data-i18n-ph="ed_name_ph" maxlength="60">
+        </label>
+        <div class="ed-actions">
+          <button type="button" class="btn primary" id="ed-save" data-i18n="ed_save">Save</button>
+          <button type="button" class="btn" id="ed-new" data-i18n="ed_new">New from current</button>
+          <button type="button" class="btn danger" id="ed-delete" data-i18n="ed_delete">Delete</button>
+        </div>
+      </div>
+
+      <h3 data-i18n="ed_letters">Letters</h3>
+      <div id="ed-map" class="ed-map"></div>
+      <div class="add-row">
+        <input id="ed-add-key" class="arm" type="text" data-i18n-ph="ed_seq_ph" maxlength="4" lang="hy">
+        <button type="button" class="btn" id="ed-add-btn" data-i18n="ed_add_seq">+ Add sequence</button>
+      </div>
+
+      <h3 data-i18n="ed_rules">Context rules</h3>
+      <div class="table-scroll">
+        <table class="ed-rules">
+          <thead><tr><th data-i18n="ed_match">Match</th><th data-i18n="ed_output">Output</th><th data-i18n="ed_pos">Position</th><th data-i18n="ed_after">After</th><th data-i18n="ed_before">Before</th><th data-i18n="ed_except">Except in words</th><th></th></tr></thead>
+          <tbody id="ed-rules"></tbody>
+        </table>
+      </div>
+      <button type="button" class="btn" id="ed-rule-add" data-i18n="ed_add_rule">+ Add rule</button>
+
+      <div class="ed-two">
+        <div>
+          <h3 data-i18n="ed_words">Whole-word exceptions</h3>
+          <textarea id="ed-words" class="arm" rows="4" placeholder="խոյ = khoy" lang="hy"></textarea>
+          <p class="muted small" data-i18n-html="ed_words_note_html"></p>
+        </div>
+        <div>
+          <h3 data-i18n="ed_sep">Digraph separator</h3>
+          <label class="check"><input type="checkbox" id="ed-prime-on"> <span data-i18n="ed_sep_on"></span></label>
+          <div class="add-row">
+            <input id="ed-prime-char" type="text" maxlength="2" value="ʹ" aria-label="Separator" class="short">
+            <input id="ed-prime-dg" type="text" value="zh kh ts dz gh ch sh" aria-label="Digraphs">
+          </div>
+        </div>
+      </div>
+
+      <div class="ed-io">
+        <button type="button" class="btn" id="ed-export" data-i18n="ed_export">Export JSON</button>
+        <label class="btn" for="ed-import" data-i18n="ed_import">Import JSON</label>
+        <input type="file" id="ed-import" accept=".json,application/json" hidden>
+        <button type="button" class="btn" id="ed-share" data-i18n="ed_share">Copy share link</button>
+        <span id="ed-status" class="muted small" role="status"></span>
+      </div>
+    </section>
+
+    <!-- Info -->
+  </main>
+
+  <footer class="wrap foot muted small">
+    <span><span data-i18n-html="footer_html">Runs fully offline</span> · <a href="https://en.wikipedia.org/wiki/Romanization_of_Armenian" target="_blank" rel="noopener">Romanization of Armenian</a></span>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="lib/js/armtranslit.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/i18n-de.js"></script>
+  <script src="js/diacritics.js"></script>
+  <script src="js/guide.js"></script>
+  <script src="js/app.js"></script>
 </body>
 </html>
